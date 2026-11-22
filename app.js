@@ -895,7 +895,7 @@
     }
     if (lleno(datos['jaris.aprender'])) partes.push('tu progreso en Aprender');
     if (lleno(datos['jaris.oraculo'])) partes.push('tus preferencias del oráculo');
-    if (lleno(datos['jaris.cantar'])) partes.push('por dónde ibas en los salmos');
+    if (lleno(datos['jaris.cantar'])) partes.push('por dónde ibas en los cantos');
     if (lleno(datos['jaris.maxima'])) partes.push('tu máxima de la semana');
     if (lleno(datos['jaris.necesito'])) partes.push('tus grupos de «Cuando lo necesites»');
     if (lleno(datos['jaris.lectura'])) partes.push('por dónde vas en tus lecturas de la noche');
@@ -1653,7 +1653,7 @@
           el('p', { texto: part.zip.texto })));
       }
       sec.append(ul);
-      sec.append(el('p', { texto: 'Las partituras de los salmos del Cancionero llegarán con sus melodías.' }));
+      sec.append(el('p', { texto: 'Las partituras de los cantos llegarán con sus melodías.' }));
       nodo.append(sec);
     }
     main.replaceChildren(nodo);

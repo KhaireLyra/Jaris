@@ -37,37 +37,37 @@
     { id: 'calma', nombre: 'Calma y relajación', dioses: 'Los acompañan Hestia, Atenea e Hipnos.', textos: [
       { o: 'Cuando me invaden los nervios' }, { o: 'Cuando todo me agobia' }, { o: 'Cuando la ansiedad aprieta' },
       { o: 'Cuando los pensamientos no paran' }, { o: 'Cuando tengo miedo' }, { o: 'Con nervios' },
-      { s: 'Salmo a Hestia' }, { s: 'Salmo cuando tengo miedo' }, { h: /^pasaje de homero 27\./ }] },
+      { s: 'Canto a Hestia' }, { s: 'Canto cuando tengo miedo' }, { h: /^pasaje de homero 27\./ }] },
     { id: 'concreto', nombre: 'Ayuda con algo concreto', dioses: 'Según el tema, te acompañan Hefesto, Hécate, Apolo, Asclepio, Atenea o Dike.',
       pregunta: '¿Con qué necesitas ayuda?', temas: [
       { id: 'reto', nombre: 'Un reto o un obstáculo', textos: [{ o: 'Ante un reto o un obstáculo' }] },
       { id: 'decision', nombre: 'Una decisión difícil', textos: [{ o: 'Ante una decisión difícil' }, { h: /^pasaje de homero 2\./ }] },
       { id: 'espera', nombre: 'Esperar un resultado', textos: [{ o: 'Al esperar un resultado' }] },
       { id: 'salud', nombre: 'Mi salud', textos: [{ o: 'Antes de una cita médica o una prueba' }, { o: 'En la enfermedad' }] },
-      { id: 'saludotra', nombre: 'La salud de otra persona', textos: [{ o: 'Por una persona enferma' }, { s: 'Salmo por alguien enfermo' }] },
+      { id: 'saludotra', nombre: 'La salud de otra persona', textos: [{ o: 'Por una persona enferma' }, { s: 'Canto por alguien enfermo' }] },
       { id: 'discusion', nombre: 'Una discusión o un enfado', textos: [{ o: 'Ante una discusión o un enfado' }] },
       { id: 'injusticia', nombre: 'Una injusticia', textos: [{ o: 'Ante una injusticia' }] }] },
     { id: 'estudios', nombre: 'Estudios, exámenes y consejo', dioses: 'Los acompaña Atenea, con Mnemósine, Hermes y Hefesto.', textos: [
       { o: 'Antes de estudiar o de un examen' }, { o: 'Antes de un examen' }, { o: 'Al bloquearse' },
       { o: 'Al no saber cómo hacer algo' }, { o: 'Antes de hablar en público' }, { o: 'Al terminar, pase lo que pase' },
-      { o: 'Al empezar un curso o una etapa nueva' }, { s: 'Salmo a Atenea' }] },
+      { o: 'Al empezar un curso o una etapa nueva' }, { s: 'Canto a Atenea' }] },
     { id: 'buenosdias', nombre: 'Buenos días', dioses: 'Los acompañan Helios y Hestia.', textos: [
       { o: 'Al saludar al Sol' }, { o: 'Al empezar el día' }, { o: 'Al abrir la puerta por la mañana' },
       { h: /^himno homerico 31\./ }] },
     { id: 'proyecto', nombre: 'Un trabajo o proyecto que estás creando', dioses: 'Los acompañan Hestia, Apolo, Hefesto y las Musas.', textos: [
       { o: 'Antes de hacer música o crear' }, { o: 'Antes de trabajar con el ordenador o con herramientas' }, { o: 'Al bloquearse' },
-      { o: 'Al terminar un trabajo' }, { s: 'Salmo a Apolo' }, { s: 'Salmo a Hestia' }, { s: 'Salmo a las Musas' },
+      { o: 'Al terminar un trabajo' }, { s: 'Canto a Apolo' }, { s: 'Canto a Hestia' }, { s: 'Canto a las Musas' },
       { o: 'La oración de la siembra' }, { h: /^pasaje de homero 20\./ }] },
     { id: 'gracias', nombre: 'Dar las gracias', dioses: 'Se las das a los dioses de tu casa; la oración de Pletón es para Zeus y todos los dioses.', textos: [
       { o: 'Para dar las gracias por un regalo' }, { o: 'Al recibir una buena noticia' },
-      { o: 'La oración de Pletón' }, { s: 'Salmo para dar las gracias' }, { h: /^pasaje de homero 24\./ }] },
+      { o: 'La oración de Pletón' }, { s: 'Canto para dar las gracias' }, { h: /^pasaje de homero 24\./ }] },
     { id: 'triste', nombre: 'Estoy triste o en una mala época', dioses: 'Los acompañan Perséfone, Atenea y Hefesto.', textos: [
       { o: 'Cuando estoy triste' }, { o: 'En una mala época' }, { o: 'Cuando dudo de mí' },
-      { o: 'Cuando me frustro porque algo no me sale' }, { s: 'Salmo en una mala época' }, { h: /^pasaje de homero 5\./ }, { h: /^pasaje de homero 11\./ }] },
+      { o: 'Cuando me frustro porque algo no me sale' }, { s: 'Canto en una mala época' }, { h: /^pasaje de homero 5\./ }, { h: /^pasaje de homero 11\./ }] },
     { id: 'personas', nombre: 'Por alguien que quiero', dioses: 'Los acompañan Zeus, Hera, Hestia, Asclepio, Hermes y Ártemis.', textos: [
       { o: 'Por la familia' }, { o: 'Por una amistad' }, { o: 'Por una persona enferma' }, { o: 'Por los difuntos' },
       { o: 'Por los antepasados' }, { o: 'Por los animales y las mascotas' }, { o: 'Cuando muere un animal querido' },
-      { s: 'Salmo por alguien enfermo' }, { h: /^pasaje de homero 6\./ }, { h: /^pasaje de homero 17\./ }, { h: /^pasaje de homero 18\./ }] }
+      { s: 'Canto por alguien enfermo' }, { h: /^pasaje de homero 6\./ }, { h: /^pasaje de homero 17\./ }, { h: /^pasaje de homero 18\./ }] }
   ];
 
   const MARCAS = new RegExp('[\\u0300-\\u036f]', 'g');   // tildes y otras marcas, para comparar sin ellas

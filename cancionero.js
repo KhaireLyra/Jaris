@@ -41,13 +41,13 @@
 
   /* ---------- Portada del Cancionero: #/cancionero ---------- */
   function portada(a) {
-    const el = a.el, raiz = el('div', { class: 'cancionero' }, el('h1', { texto: 'Cancionero' }));
+    const el = a.el, raiz = el('div', { class: 'cancionero' }, el('h1', { texto: 'Cantos a los dioses' }));
     datos.intro.forEach(function (t) { raiz.append(el('p', { texto: t })); });
-    raiz.append(el('p', { texto: 'Cada salmo tiene su texto, la antífona marcada y un modo para cantarlo verso a verso, con letra grande.' }));
+    raiz.append(el('p', { texto: 'Cada canto tiene su texto, la antífona marcada y un modo para cantarlo verso a verso, con letra grande.' }));
     (datos.apartados || []).forEach(function (ap) {
       const lista = datos.salmos.filter(function (s) { return s.apartado === ap; });
       raiz.append(el('h2', { texto: ap }));
-      if (!lista.length) { raiz.append(el('p', { texto: 'Todavía no hay salmos en este apartado.' })); return; }
+      if (!lista.length) { raiz.append(el('p', { texto: 'Todavía no hay cantos en este apartado.' })); return; }
       const ul = el('ul', { class: 'canc-lista' });
       lista.forEach(function (s) {
         ul.append(el('li', {}, el('a', { href: '#/cancionero/' + s.n }, s.titulo), s.cuando ? '. ' + s.cuando : ''));
@@ -55,7 +55,7 @@
       raiz.append(ul);
     });
     if (datos.sobreGriego) raiz.append(el('h2', { texto: 'Sobre el griego' }), parrafo(el, [datos.sobreGriego]));
-    return { nodo: raiz, titulo: 'Cancionero' };
+    return { nodo: raiz, titulo: 'Cantos a los dioses' };
   }
 
   /* ---------- Un salmo: #/cancionero/N ---------- */
@@ -85,7 +85,7 @@
     raiz.append(el('h2', { texto: 'Antífona' }),
       el('p', { class: 'buz-ayuda', texto: 'Se canta al principio, entre estrofa y estrofa, y al final.' }),
       parrafo(el, s.antifona, 'canc-antifona'));
-    raiz.append(el('h2', { texto: 'El salmo' }));
+    raiz.append(el('h2', { texto: 'El canto' }));
     let e = 0;
     s.partes.forEach(function (p) {
       if (p.tipo === 'antifona') {
@@ -107,8 +107,8 @@
     const i = datos.salmos.indexOf(s), pasar = el('ul', { class: 'botones' });
     if (i > 0) pasar.append(el('li', {}, el('a', { class: 'boton secundario', href: '#/cancionero/' + datos.salmos[i - 1].n }, 'Anterior: ' + datos.salmos[i - 1].titulo)));
     if (i < datos.salmos.length - 1) pasar.append(el('li', {}, el('a', { class: 'boton secundario', href: '#/cancionero/' + datos.salmos[i + 1].n }, 'Siguiente: ' + datos.salmos[i + 1].titulo)));
-    pasar.append(el('li', {}, el('a', { class: 'boton secundario', href: '#/cancionero' }, 'Volver al Cancionero')));
-    raiz.append(el('nav', { 'aria-label': 'Salmos' }, pasar));
+    pasar.append(el('li', {}, el('a', { class: 'boton secundario', href: '#/cancionero' }, 'Volver a los Cantos')));
+    raiz.append(el('nav', { 'aria-label': 'Cantos' }, pasar));
     return { nodo: raiz, titulo: s.titulo };
   }
 
@@ -150,13 +150,13 @@
     }
     anterior.addEventListener('click', function () { if (pos > 0) { pos--; pintar(true); } });
     siguiente.addEventListener('click', function () {
-      if (pos < versos.length - 1) { pos++; pintar(true); } else a.avisar('Has llegado al final del salmo. Pulsa «Volver al principio» para empezar otra vez.');
+      if (pos < versos.length - 1) { pos++; pintar(true); } else a.avisar('Has llegado al final del canto. Pulsa «Volver al principio» para empezar otra vez.');
     });
     principio.addEventListener('click', function () { pos = 0; pintar(true); siguiente.focus(); });
     raiz.append(donde, verso, el('div', { class: 'buz-botones' }, anterior, siguiente, principio));
     const final = s.final.length ? s.final[0] : null;
     if (final) raiz.append(el('h2', { texto: 'Para cerrar' }), parrafo(el, final));
-    raiz.append(el('p', {}, el('a', { href: '#/cancionero/' + s.n }, 'Salir del modo cantar y ver todo el salmo')));
+    raiz.append(el('p', {}, el('a', { href: '#/cancionero/' + s.n }, 'Salir del modo cantar y ver todo el canto')));
     pintar(false);
     return { nodo: raiz, titulo: 'Cantar: ' + s.titulo };
   }
@@ -165,7 +165,7 @@
     await cargar(a);
     if (partes[1]) {
       const s = salmoPorNumero(partes[1]);
-      if (!s) { const r = portada(a); a.avisar('No encuentro ese salmo.'); return r; }
+      if (!s) { const r = portada(a); a.avisar('No encuentro ese canto.'); return r; }
       return partes[2] === 'cantar' ? cantar(s, a) : salmo(s, a);
     }
     return portada(a);

@@ -231,7 +231,7 @@
         const salmos = await window.JarisCancionero.salmosDe(null, function (s) {
           return (s.dioses || []).some(function (x) { return norm(clave(x)) === w; }) || nombra(s.titulo + ' ' + s.cuando);
         });
-        poner('Salmos del Cancionero', salmos.map(function (s) { return enlace({ cap: 'cancionero', a: s.id, titulo: s.titulo }, false); }), 'salmo del Cancionero');
+        poner('Cantos a los dioses', salmos.map(function (s) { return enlace({ cap: 'cancionero', a: s.id, titulo: s.titulo }, false); }), 'canto (apéndice A8)');
       } catch (e) { /* sin Cancionero: no pasa nada */ }
     }
     /* Audios (audios.json): para escucharlos, el enlace lleva a su texto; para descargarlos, a la pantalla Audios */

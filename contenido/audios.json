@@ -6,7 +6,13 @@
    "cap": "ch022",
    "capTitulo": "Capítulo 15. Himnos homéricos",
    "audios": [
+    "himnos-homericos/h01",
+    "himnos-homericos/h02",
+    "himnos-homericos/h03",
+    "himnos-homericos/h04",
+    "himnos-homericos/h05",
     "himnos-homericos/h06",
+    "himnos-homericos/h07",
     "himnos-homericos/h08",
     "himnos-homericos/h09",
     "himnos-homericos/h10",
@@ -34,7 +40,7 @@
     "himnos-homericos/h32",
     "himnos-homericos/h33"
    ],
-   "bytes": 52282622
+   "bytes": 353538452
   },
   {
    "id": "himnos-orficos",
@@ -131,7 +137,7 @@
     "himnos-orficos/o86",
     "himnos-orficos/o87"
    ],
-   "bytes": 178079446
+   "bytes": 178423222
   },
   {
    "id": "himnos-de-proclo",
@@ -147,7 +153,7 @@
     "himnos-de-proclo/p6",
     "himnos-de-proclo/p7"
    ],
-   "bytes": 28347335
+   "bytes": 28649312
   },
   {
    "id": "oraciones",
@@ -186,6 +192,7 @@
     "oraciones/r029",
     "oraciones/r030",
     "oraciones/r031",
+    "oraciones/r031b",
     "oraciones/r032",
     "oraciones/r033",
     "oraciones/r034",
@@ -201,8 +208,10 @@
     "oraciones/r043",
     "oraciones/r044",
     "oraciones/r045",
+    "oraciones/r045b",
     "oraciones/r046",
     "oraciones/r047",
+    "oraciones/r047b",
     "oraciones/r048",
     "oraciones/r049",
     "oraciones/r050",
@@ -215,6 +224,7 @@
     "oraciones/r057",
     "oraciones/r058",
     "oraciones/r059",
+    "oraciones/r059b",
     "oraciones/r060",
     "oraciones/r061",
     "oraciones/r062",
@@ -223,6 +233,7 @@
     "oraciones/r065",
     "oraciones/r066",
     "oraciones/r067",
+    "oraciones/r067b",
     "oraciones/r068",
     "oraciones/r069",
     "oraciones/r070",
@@ -241,6 +252,7 @@
     "oraciones/r083",
     "oraciones/r084",
     "oraciones/r085",
+    "oraciones/r085b",
     "oraciones/r086",
     "oraciones/r087",
     "oraciones/r088",
@@ -262,7 +274,7 @@
     "oraciones/r104",
     "oraciones/r105"
    ],
-   "bytes": 44708398
+   "bytes": 48257126
   },
   {
    "id": "oraciones-de-bolsillo",
@@ -285,9 +297,19 @@
     "oraciones-de-bolsillo/b13",
     "oraciones-de-bolsillo/b14",
     "oraciones-de-bolsillo/b15",
-    "oraciones-de-bolsillo/b16"
+    "oraciones-de-bolsillo/b16",
+    "oraciones-de-bolsillo/b17",
+    "oraciones-de-bolsillo/b18",
+    "oraciones-de-bolsillo/b19",
+    "oraciones-de-bolsillo/b20",
+    "oraciones-de-bolsillo/b21",
+    "oraciones-de-bolsillo/b22",
+    "oraciones-de-bolsillo/b23",
+    "oraciones-de-bolsillo/b24",
+    "oraciones-de-bolsillo/b25",
+    "oraciones-de-bolsillo/b26"
    ],
-   "bytes": 2452014
+   "bytes": 4202646
   },
   {
    "id": "frases-en-griego",
@@ -338,7 +360,7 @@
     "frases-en-griego/g40",
     "frases-en-griego/g41"
    ],
-   "bytes": 2255963
+   "bytes": 2253995
   },
   {
    "id": "musica-antigua",
@@ -381,9 +403,133 @@
     "como-recitar-y-cantar-los-himnos/himno-a-hestia-completo-formula-suave"
    ],
    "bytes": 3484396
+  },
+  {
+   "id": "himnos-de-calimaco",
+   "titulo": "Himnos de Calímaco",
+   "cap": "ch024",
+   "capTitulo": "Capítulo 17. Himnos de Calímaco",
+   "audios": [
+    "himnos-de-calimaco/c1",
+    "himnos-de-calimaco/c2",
+    "himnos-de-calimaco/c3",
+    "himnos-de-calimaco/c4",
+    "himnos-de-calimaco/c5",
+    "himnos-de-calimaco/c6"
+   ],
+   "bytes": 157656550
+  },
+  {
+   "id": "versos-de-oro-de-pitagoras",
+   "titulo": "Versos de oro de Pitágoras",
+   "cap": "ch032",
+   "capTitulo": "Capítulo 24. Los versos de oro de Pitágoras",
+   "audios": [
+    "versos-de-oro-de-pitagoras/v01"
+   ],
+   "bytes": 10256761
+  },
+  {
+   "id": "cantos-a-los-dioses",
+   "titulo": "Cantos a los dioses",
+   "cap": "cancionero",
+   "capTitulo": "Cantos a los dioses",
+   "audios": [
+    "cantos-a-los-dioses/s01",
+    "cantos-a-los-dioses/s02",
+    "cantos-a-los-dioses/s03",
+    "cantos-a-los-dioses/s04",
+    "cantos-a-los-dioses/s05",
+    "cantos-a-los-dioses/s06",
+    "cantos-a-los-dioses/s07",
+    "cantos-a-los-dioses/s08",
+    "cantos-a-los-dioses/s09",
+    "cantos-a-los-dioses/s10",
+    "cantos-a-los-dioses/s11",
+    "cantos-a-los-dioses/s12",
+    "cantos-a-los-dioses/s13",
+    "cantos-a-los-dioses/s14",
+    "cantos-a-los-dioses/s15",
+    "cantos-a-los-dioses/s16",
+    "cantos-a-los-dioses/s17",
+    "cantos-a-los-dioses/s18",
+    "cantos-a-los-dioses/s19",
+    "cantos-a-los-dioses/s20"
+   ],
+   "bytes": 81985639
   }
  ],
  "audios": [
+  {
+   "id": "himnos-homericos/h01",
+   "bloque": "himnos-homericos",
+   "archivo": "audios/himnos-homericos/h01.mp3",
+   "titulo": "Himno homérico 1. A Dioniso",
+   "version": "",
+   "cap": "ch022",
+   "a": "himno-1.-a-dioniso",
+   "dioses": [
+    "Dioniso"
+   ],
+   "bytes": 7304924,
+   "huella": "d49a36d1f8"
+  },
+  {
+   "id": "himnos-homericos/h02",
+   "bloque": "himnos-homericos",
+   "archivo": "audios/himnos-homericos/h02.mp3",
+   "titulo": "Himno homérico 2. A Deméter",
+   "version": "",
+   "cap": "ch022",
+   "a": "himno-2.-a-deméter",
+   "dioses": [
+    "Deméter"
+   ],
+   "bytes": 75348679,
+   "huella": "db568d97f6"
+  },
+  {
+   "id": "himnos-homericos/h03",
+   "bloque": "himnos-homericos",
+   "archivo": "audios/himnos-homericos/h03.mp3",
+   "titulo": "Himno homérico 3. A Apolo",
+   "version": "",
+   "cap": "ch022",
+   "a": "himno-3.-a-apolo",
+   "dioses": [
+    "Apolo"
+   ],
+   "bytes": 80184467,
+   "huella": "12fd83e64f"
+  },
+  {
+   "id": "himnos-homericos/h04",
+   "bloque": "himnos-homericos",
+   "archivo": "audios/himnos-homericos/h04.mp3",
+   "titulo": "Himno homérico 4. A Hermes",
+   "version": "",
+   "cap": "ch022",
+   "a": "himno-4.-a-hermes",
+   "dioses": [
+    "Hermes"
+   ],
+   "bytes": 86343096,
+   "huella": "38a7c7e562"
+  },
+  {
+   "id": "himnos-homericos/h05",
+   "bloque": "himnos-homericos",
+   "archivo": "audios/himnos-homericos/h05.mp3",
+   "titulo": "Himno homérico 5. A Afrodita",
+   "version": "",
+   "cap": "ch022",
+   "a": "himno-5.-a-afrodita",
+   "dioses": [
+    "Afrodita"
+   ],
+   "bytes": 42382149,
+   "huella": "f61b343c16"
+  },
   {
    "id": "himnos-homericos/h06",
    "bloque": "himnos-homericos",
@@ -395,8 +541,22 @@
    "dioses": [
     "Afrodita"
    ],
-   "bytes": 3088761,
-   "huella": "642921c2bb"
+   "bytes": 3084581,
+   "huella": "a9721849c9"
+  },
+  {
+   "id": "himnos-homericos/h07",
+   "bloque": "himnos-homericos",
+   "archivo": "audios/himnos-homericos/h07.mp3",
+   "titulo": "Himno homérico 7. A Dioniso (Dioniso y los piratas)",
+   "version": "",
+   "cap": "ch022",
+   "a": "himno-7.-a-dioniso-dioniso-y-los-piratas",
+   "dioses": [
+    "Dioniso"
+   ],
+   "bytes": 9623553,
+   "huella": "8e4d4ab556"
   },
   {
    "id": "himnos-homericos/h08",
@@ -409,8 +569,8 @@
    "dioses": [
     "Ares"
    ],
-   "bytes": 2757528,
-   "huella": "d09b7f1206"
+   "bytes": 2781561,
+   "huella": "6cc3072edf"
   },
   {
    "id": "himnos-homericos/h09",
@@ -423,8 +583,8 @@
    "dioses": [
     "Ártemis"
    ],
-   "bytes": 1374084,
-   "huella": "01795961d4"
+   "bytes": 1377218,
+   "huella": "773d581197"
   },
   {
    "id": "himnos-homericos/h10",
@@ -437,8 +597,8 @@
    "dioses": [
     "Afrodita"
    ],
-   "bytes": 909104,
-   "huella": "a37bba6415"
+   "bytes": 897610,
+   "huella": "822ca5e8bd"
   },
   {
    "id": "himnos-homericos/h11",
@@ -491,8 +651,8 @@
    "cap": "ch022",
    "a": "himno-14.-a-la-madre-de-los-dioses",
    "dioses": [],
-   "bytes": 948810,
-   "huella": "740fbe55ac"
+   "bytes": 979112,
+   "huella": "4bb2abdd58"
   },
   {
    "id": "himnos-homericos/h15",
@@ -505,8 +665,8 @@
    "dioses": [
     "Heracles"
    ],
-   "bytes": 1428418,
-   "huella": "e2079a6a3a"
+   "bytes": 1371994,
+   "huella": "c08f527f65"
   },
   {
    "id": "himnos-homericos/h16",
@@ -519,8 +679,8 @@
    "dioses": [
     "Asclepio"
    ],
-   "bytes": 758639,
-   "huella": "dd09703806"
+   "bytes": 756549,
+   "huella": "bc83a9357c"
   },
   {
    "id": "himnos-homericos/h17",
@@ -561,8 +721,8 @@
    "dioses": [
     "Pan"
    ],
-   "bytes": 7640337,
-   "huella": "0b3892cbfb"
+   "bytes": 7646606,
+   "huella": "36668b4d43"
   },
   {
    "id": "himnos-homericos/h20",
@@ -589,8 +749,8 @@
    "dioses": [
     "Apolo"
    ],
-   "bytes": 788941,
-   "huella": "8b86f7da13"
+   "bytes": 782671,
+   "huella": "60ba58f31f"
   },
   {
    "id": "himnos-homericos/h22",
@@ -617,8 +777,8 @@
    "dioses": [
     "Crono"
    ],
-   "bytes": 756549,
-   "huella": "24e987d5a6"
+   "bytes": 768043,
+   "huella": "abcce26eaa"
   },
   {
    "id": "himnos-homericos/h24",
@@ -631,8 +791,8 @@
    "dioses": [
     "Hestia"
    ],
-   "bytes": 725202,
-   "huella": "ffea9b8f1d"
+   "bytes": 715798,
+   "huella": "fd31f78291"
   },
   {
    "id": "himnos-homericos/h25",
@@ -646,8 +806,8 @@
     "Apolo",
     "Las Musas"
    ],
-   "bytes": 971798,
-   "huella": "3edcf9d333"
+   "bytes": 981202,
+   "huella": "23ddf18a02"
   },
   {
    "id": "himnos-homericos/h26",
@@ -674,8 +834,8 @@
    "dioses": [
     "Ártemis"
    ],
-   "bytes": 3323863,
-   "huella": "a52954bb3d"
+   "bytes": 3333267,
+   "huella": "041131b6ec"
   },
   {
    "id": "himnos-homericos/h28",
@@ -688,8 +848,8 @@
    "dioses": [
     "Atenea"
    ],
-   "bytes": 2985316,
-   "huella": "297f3b8089"
+   "bytes": 2997855,
+   "huella": "a372460bb1"
   },
   {
    "id": "himnos-homericos/h29",
@@ -703,8 +863,8 @@
     "Hermes",
     "Hestia"
    ],
-   "bytes": 2275830,
-   "huella": "e450a80fa5"
+   "bytes": 2285235,
+   "huella": "f3eefe0649"
   },
   {
    "id": "himnos-homericos/h30",
@@ -715,8 +875,8 @@
    "cap": "ch022",
    "a": "himno-30.-a-la-tierra-madre-de-todos",
    "dioses": [],
-   "bytes": 3014573,
-   "huella": "ba9837feac"
+   "bytes": 3023977,
+   "huella": "3852f20230"
   },
   {
    "id": "himnos-homericos/h31",
@@ -729,8 +889,8 @@
    "dioses": [
     "Helios"
    ],
-   "bytes": 3362524,
-   "huella": "3ebef8ad80"
+   "bytes": 3391781,
+   "huella": "bafc09c45f"
   },
   {
    "id": "himnos-homericos/h32",
@@ -743,8 +903,8 @@
    "dioses": [
     "Selene"
    ],
-   "bytes": 3286247,
-   "huella": "dd4964385c"
+   "bytes": 3291471,
+   "huella": "77f31fd7c6"
   },
   {
    "id": "himnos-homericos/h33",
@@ -757,8 +917,8 @@
    "dioses": [
     "Los Dioscuros"
    ],
-   "bytes": 2914263,
-   "huella": "f1f9f3a5c2"
+   "bytes": 2913218,
+   "huella": "ce8eb6baf7"
   },
   {
    "id": "himnos-orficos/o00",
@@ -771,8 +931,8 @@
    "dioses": [
     "Las Musas"
    ],
-   "bytes": 7025937,
-   "huella": "c3944e51d1"
+   "bytes": 7015488,
+   "huella": "4790a1c63e"
   },
   {
    "id": "himnos-orficos/o01",
@@ -799,8 +959,8 @@
    "dioses": [
     "Ártemis"
    ],
-   "bytes": 2320761,
-   "huella": "837b69b0ce"
+   "bytes": 2327030,
+   "huella": "804518c62e"
   },
   {
    "id": "himnos-orficos/o03",
@@ -827,8 +987,8 @@
    "dioses": [
     "Urano"
    ],
-   "bytes": 1516190,
-   "huella": "234ba9944d"
+   "bytes": 1501561,
+   "huella": "ef23ac2929"
   },
   {
    "id": "himnos-orficos/o05",
@@ -863,8 +1023,8 @@
    "cap": "ch023",
    "a": "a-las-estrellas",
    "dioses": [],
-   "bytes": 1961316,
-   "huella": "1cbbf9ac0b"
+   "bytes": 1952957,
+   "huella": "91acb8c932"
   },
   {
    "id": "himnos-orficos/o08",
@@ -903,8 +1063,8 @@
    "cap": "ch023",
    "a": "a-fisis-la-naturaleza",
    "dioses": [],
-   "bytes": 5175422,
-   "huella": "369cb18cd9"
+   "bytes": 5199455,
+   "huella": "a076e4a8fb"
   },
   {
    "id": "himnos-orficos/o11",
@@ -931,8 +1091,8 @@
    "dioses": [
     "Heracles"
    ],
-   "bytes": 2719912,
-   "huella": "a117aa6f2a"
+   "bytes": 2705284,
+   "huella": "91d0eeb256"
   },
   {
    "id": "himnos-orficos/o13",
@@ -973,8 +1133,8 @@
    "dioses": [
     "Zeus"
    ],
-   "bytes": 1917430,
-   "huella": "7ce8fdbebe"
+   "bytes": 1909071,
+   "huella": "c8fd753800"
   },
   {
    "id": "himnos-orficos/o16",
@@ -987,8 +1147,8 @@
    "dioses": [
     "Hera"
    ],
-   "bytes": 1453496,
-   "huella": "eb1139da53"
+   "bytes": 1476484,
+   "huella": "16dadae3fd"
   },
   {
    "id": "himnos-orficos/o17",
@@ -1001,8 +1161,8 @@
    "dioses": [
     "Poseidón"
    ],
-   "bytes": 1708451,
-   "huella": "f1d66b12c5"
+   "bytes": 1719945,
+   "huella": "5981fc08a5"
   },
   {
    "id": "himnos-orficos/o18",
@@ -1015,8 +1175,8 @@
    "dioses": [
     "Hades"
    ],
-   "bytes": 3090851,
-   "huella": "eb73454d89"
+   "bytes": 3115928,
+   "huella": "44edd1e51e"
   },
   {
    "id": "himnos-orficos/o19",
@@ -1029,8 +1189,8 @@
    "dioses": [
     "Zeus"
    ],
-   "bytes": 3649871,
-   "huella": "ec6b9f3c4f"
+   "bytes": 3673904,
+   "huella": "63905a8da5"
   },
   {
    "id": "himnos-orficos/o20",
@@ -1067,8 +1227,8 @@
    "cap": "ch023",
    "a": "al-mar-tetis",
    "dioses": [],
-   "bytes": 1492157,
-   "huella": "b42a7ab2a5"
+   "bytes": 1521414,
+   "huella": "d5b813acf5"
   },
   {
    "id": "himnos-orficos/o23",
@@ -1079,8 +1239,8 @@
    "cap": "ch023",
    "a": "a-nereo",
    "dioses": [],
-   "bytes": 1208990,
-   "huella": "930fad4706"
+   "bytes": 1250786,
+   "huella": "d36c508da0"
   },
   {
    "id": "himnos-orficos/o24",
@@ -1091,8 +1251,8 @@
    "cap": "ch023",
    "a": "a-las-nereidas",
    "dioses": [],
-   "bytes": 1940418,
-   "huella": "6f475dcd90"
+   "bytes": 1946688,
+   "huella": "f474a31f16"
   },
   {
    "id": "himnos-orficos/o25",
@@ -1103,8 +1263,8 @@
    "cap": "ch023",
    "a": "a-proteo",
    "dioses": [],
-   "bytes": 1605006,
-   "huella": "97862b5dae"
+   "bytes": 1593512,
+   "huella": "1fa0158519"
   },
   {
    "id": "himnos-orficos/o26",
@@ -1117,8 +1277,8 @@
    "dioses": [
     "Gea"
    ],
-   "bytes": 1863096,
-   "huella": "17a18251ea"
+   "bytes": 1887128,
+   "huella": "282095b615"
   },
   {
    "id": "himnos-orficos/o27",
@@ -1171,8 +1331,8 @@
    "dioses": [
     "Dioniso"
    ],
-   "bytes": 1708451,
-   "huella": "d8f3f414e9"
+   "bytes": 1728304,
+   "huella": "11869e870c"
   },
   {
    "id": "himnos-orficos/o31",
@@ -1183,8 +1343,8 @@
    "cap": "ch023",
    "a": "a-los-curetes",
    "dioses": [],
-   "bytes": 1214214,
-   "huella": "e02b6a76ed"
+   "bytes": 1199586,
+   "huella": "ab99d7fa87"
   },
   {
    "id": "himnos-orficos/o32",
@@ -1197,8 +1357,8 @@
    "dioses": [
     "Atenea"
    ],
-   "bytes": 2901724,
-   "huella": "76c94aa900"
+   "bytes": 2887096,
+   "huella": "227d612310"
   },
   {
    "id": "himnos-orficos/o33",
@@ -1253,8 +1413,8 @@
    "dioses": [
     "Ártemis"
    ],
-   "bytes": 2846345,
-   "huella": "838c934990"
+   "bytes": 2855749,
+   "huella": "8485ba5d6a"
   },
   {
    "id": "himnos-orficos/o37",
@@ -1289,8 +1449,8 @@
    "cap": "ch023",
    "a": "a-coribante",
    "dioses": [],
-   "bytes": 1508875,
-   "huella": "e239b90520"
+   "bytes": 1549626,
+   "huella": "dc0745e03d"
   },
   {
    "id": "himnos-orficos/o40",
@@ -1303,8 +1463,8 @@
    "dioses": [
     "Deméter"
    ],
-   "bytes": 3391781,
-   "huella": "cb6e72e049"
+   "bytes": 3381332,
+   "huella": "89cbb65a18"
   },
   {
    "id": "himnos-orficos/o41",
@@ -1353,8 +1513,8 @@
    "cap": "ch023",
    "a": "a-sémele",
    "dioses": [],
-   "bytes": 1554851,
-   "huella": "1c0b3e84e9"
+   "bytes": 1540222,
+   "huella": "73489d03f6"
   },
   {
    "id": "himnos-orficos/o45",
@@ -1374,7 +1534,7 @@
    "id": "himnos-orficos/o46",
    "bloque": "himnos-orficos",
    "archivo": "audios/himnos-orficos/o46.mp3",
-   "titulo": "Himno órfico 46. A Dioniso licnites (el de la cuna)",
+   "titulo": "Himno órfico 46. A Dioniso Licnites (el de la cuna)",
    "version": "",
    "cap": "ch023",
    "a": "a-dioniso-licnites-el-de-la-cuna",
@@ -1407,8 +1567,8 @@
    "cap": "ch023",
    "a": "a-sabacio",
    "dioses": [],
-   "bytes": 919553,
-   "huella": "49eb351117"
+   "bytes": 1078377,
+   "huella": "bb3eaed032"
   },
   {
    "id": "himnos-orficos/o49",
@@ -1419,8 +1579,8 @@
    "cap": "ch023",
    "a": "a-hipta",
    "dioses": [],
-   "bytes": 1048075,
-   "huella": "eea29c367a"
+   "bytes": 1093006,
+   "huella": "7e7e78040d"
   },
   {
    "id": "himnos-orficos/o50",
@@ -1433,8 +1593,8 @@
    "dioses": [
     "Dioniso"
    ],
-   "bytes": 1949822,
-   "huella": "54cf871004"
+   "bytes": 1976990,
+   "huella": "a0ae97a811"
   },
   {
    "id": "himnos-orficos/o51",
@@ -1487,8 +1647,8 @@
    "cap": "ch023",
    "a": "a-sileno-a-los-sátiros-y-a-las-bacantes",
    "dioses": [],
-   "bytes": 1776369,
-   "huella": "0a3cf34e5d"
+   "bytes": 1787863,
+   "huella": "e233aa600f"
   },
   {
    "id": "himnos-orficos/o55",
@@ -1513,8 +1673,8 @@
    "cap": "ch023",
    "a": "a-adonis",
    "dioses": [],
-   "bytes": 2067896,
-   "huella": "d3d85dc99f"
+   "bytes": 2076255,
+   "huella": "ef9aa27004"
   },
   {
    "id": "himnos-orficos/o57",
@@ -1527,8 +1687,8 @@
    "dioses": [
     "Hermes"
    ],
-   "bytes": 1757561,
-   "huella": "1f3c719380"
+   "bytes": 1759651,
+   "huella": "e54146e6c7"
   },
   {
    "id": "himnos-orficos/o58",
@@ -1593,8 +1753,8 @@
    "cap": "ch023",
    "a": "a-dike-la-justicia",
    "dioses": [],
-   "bytes": 1764875,
-   "huella": "9672ec2bdc"
+   "bytes": 1725169,
+   "huella": "ad764f75b6"
   },
   {
    "id": "himnos-orficos/o63",
@@ -1605,8 +1765,8 @@
    "cap": "ch023",
    "a": "a-dikaiosyne-la-rectitud",
    "dioses": [],
-   "bytes": 2440924,
-   "huella": "be63606abf"
+   "bytes": 2428386,
+   "huella": "64c670a096"
   },
   {
    "id": "himnos-orficos/o64",
@@ -1671,8 +1831,8 @@
    "cap": "ch023",
    "a": "a-higía-la-salud",
    "dioses": [],
-   "bytes": 2005202,
-   "huella": "ef84e7d12d"
+   "bytes": 2014606,
+   "huella": "7ead215460"
   },
   {
    "id": "himnos-orficos/o69",
@@ -1683,8 +1843,8 @@
    "cap": "ch023",
    "a": "a-las-erinias",
    "dioses": [],
-   "bytes": 2183879,
-   "huella": "aa0f8720bf"
+   "bytes": 2148353,
+   "huella": "2bfa8c2a1e"
   },
   {
    "id": "himnos-orficos/o70",
@@ -1695,8 +1855,8 @@
    "cap": "ch023",
    "a": "a-las-euménides-las-benévolas",
    "dioses": [],
-   "bytes": 1743977,
-   "huella": "0a11da4141"
+   "bytes": 1748157,
+   "huella": "6b6c1b293e"
   },
   {
    "id": "himnos-orficos/o71",
@@ -1714,15 +1874,15 @@
    "id": "himnos-orficos/o72",
    "bloque": "himnos-orficos",
    "archivo": "audios/himnos-orficos/o72.mp3",
-   "titulo": "Himno órfico 72. A Tique (la fortuna)",
+   "titulo": "Himno órfico 72. A Tique (la Fortuna)",
    "version": "",
    "cap": "ch023",
    "a": "a-tique-la-fortuna",
    "dioses": [
     "Tique"
    ],
-   "bytes": 1500516,
-   "huella": "f84bfbd99b"
+   "bytes": 1490067,
+   "huella": "2e03ba2631"
   },
   {
    "id": "himnos-orficos/o73",
@@ -1786,7 +1946,7 @@
     "Mnemósine"
    ],
    "bytes": 1502606,
-   "huella": "1370367d33"
+   "huella": "4bbba052c2"
   },
   {
    "id": "himnos-orficos/o78",
@@ -1799,8 +1959,8 @@
    "dioses": [
     "Eos"
    ],
-   "bytes": 1937284,
-   "huella": "61194ccd59"
+   "bytes": 1914296,
+   "huella": "77122bf2b1"
   },
   {
    "id": "himnos-orficos/o79",
@@ -1873,8 +2033,8 @@
    "dioses": [
     "Hestia"
    ],
-   "bytes": 1276908,
-   "huella": "9b9b3a8678"
+   "bytes": 1296761,
+   "huella": "520143ee81"
   },
   {
    "id": "himnos-orficos/o85",
@@ -1887,8 +2047,8 @@
    "dioses": [
     "Hipnos"
    ],
-   "bytes": 1507830,
-   "huella": "5c74dc739d"
+   "bytes": 1504696,
+   "huella": "79d0ff1cc7"
   },
   {
    "id": "himnos-orficos/o86",
@@ -1899,8 +2059,8 @@
    "cap": "ch023",
    "a": "a-oneiro-el-sueño-que-se-sueña",
    "dioses": [],
-   "bytes": 2767977,
-   "huella": "076b63d401"
+   "bytes": 2783651,
+   "huella": "2319ff2469"
   },
   {
    "id": "himnos-orficos/o87",
@@ -1913,8 +2073,8 @@
    "dioses": [
     "Tánatos"
    ],
-   "bytes": 1678149,
-   "huella": "05b5b9a23c"
+   "bytes": 1681284,
+   "huella": "da65a5f28b"
   },
   {
    "id": "himnos-de-proclo/p1",
@@ -1927,8 +2087,8 @@
    "dioses": [
     "Helios"
    ],
-   "bytes": 7395830,
-   "huella": "a325c1c7d1"
+   "bytes": 7437626,
+   "huella": "e57028e2e1"
   },
   {
    "id": "himnos-de-proclo/p2",
@@ -1941,8 +2101,8 @@
    "dioses": [
     "Afrodita"
    ],
-   "bytes": 3099210,
-   "huella": "484f1a826a"
+   "bytes": 3215194,
+   "huella": "81a6331a0d"
   },
   {
    "id": "himnos-de-proclo/p3",
@@ -1955,8 +2115,8 @@
    "dioses": [
     "Las Musas"
    ],
-   "bytes": 2702149,
-   "huella": "156c51e454"
+   "bytes": 2705284,
+   "huella": "9df76e2bea"
   },
   {
    "id": "himnos-de-proclo/p4",
@@ -1967,8 +2127,8 @@
    "cap": "ch025",
    "a": "himno-4.-himno-común-a-los-dioses",
    "dioses": [],
-   "bytes": 2259112,
-   "huella": "089a677864"
+   "bytes": 2263292,
+   "huella": "a19167acd9"
   },
   {
    "id": "himnos-de-proclo/p5",
@@ -1981,8 +2141,8 @@
    "dioses": [
     "Afrodita"
    ],
-   "bytes": 2319716,
-   "huella": "8df027c36a"
+   "bytes": 2318671,
+   "huella": "1c089f4d1b"
   },
   {
    "id": "himnos-de-proclo/p6",
@@ -2009,8 +2169,8 @@
    "dioses": [
     "Atenea"
    ],
-   "bytes": 7886932,
-   "huella": "e3595826f0"
+   "bytes": 8024859,
+   "huella": "9b17bdd682"
   },
   {
    "id": "oraciones/r001",
@@ -2021,8 +2181,8 @@
    "cap": "ch010",
    "a": "al-lavarse-las-manos-antes-de-rezar",
    "dioses": [],
-   "bytes": 309332,
-   "huella": "bd2b03def1"
+   "bytes": 339635,
+   "huella": "fab781a6b6"
   },
   {
    "id": "oraciones/r002",
@@ -2069,8 +2229,8 @@
    "cap": "ch010",
    "a": "al-empezar-el-día",
    "dioses": [],
-   "bytes": 475471,
-   "huella": "332f7a25a8"
+   "bytes": 514132,
+   "huella": "a0152c7435"
   },
   {
    "id": "oraciones/r006",
@@ -2083,8 +2243,8 @@
    "dioses": [
     "Helios"
    ],
-   "bytes": 294704,
-   "huella": "c52d616cab"
+   "bytes": 265447,
+   "huella": "e49535f07c"
   },
   {
    "id": "oraciones/r007",
@@ -2171,8 +2331,8 @@
    "dioses": [
     "Atenea"
    ],
-   "bytes": 717888,
-   "huella": "81dbaa4512"
+   "bytes": 663553,
+   "huella": "40e91b2a6f"
   },
   {
    "id": "oraciones/r014",
@@ -2207,8 +2367,8 @@
    "cap": "ch010",
    "a": "antes-de-dormir",
    "dioses": [],
-   "bytes": 485920,
-   "huella": "6c286afeca"
+   "bytes": 477561,
+   "huella": "288ce74337"
   },
   {
    "id": "oraciones/r017",
@@ -2279,8 +2439,8 @@
    "cap": "ch010",
    "a": "en-tiempos-de-duda-o-de-silencio",
    "dioses": [],
-   "bytes": 562198,
-   "huella": "09ac58416d"
+   "bytes": 528761,
+   "huella": "c165b55cce"
   },
   {
    "id": "oraciones/r023",
@@ -2363,8 +2523,8 @@
    "cap": "ch010",
    "a": "antes-de-hacer-música-o-crear",
    "dioses": [],
-   "bytes": 465022,
-   "huella": "ebf33852fe"
+   "bytes": 452484,
+   "huella": "585c487dc6"
   },
   {
    "id": "oraciones/r030",
@@ -2389,6 +2549,18 @@
    "dioses": [],
    "bytes": 392924,
    "huella": "c03a1bbaa6"
+  },
+  {
+   "id": "oraciones/r031b",
+   "bloque": "oraciones",
+   "archivo": "audios/oraciones/r031b.mp3",
+   "titulo": "Al conseguir algo",
+   "version": "",
+   "cap": "ch010",
+   "a": "al-conseguir-algo",
+   "dioses": [],
+   "bytes": 334410,
+   "huella": "2b351cc1b1"
   },
   {
    "id": "oraciones/r032",
@@ -2495,8 +2667,8 @@
    "cap": "ch010",
    "a": "después-de-comer",
    "dioses": [],
-   "bytes": 407553,
-   "huella": "9bea314f73"
+   "bytes": 408598,
+   "huella": "73c29fef17"
   },
   {
    "id": "oraciones/r040",
@@ -2519,8 +2691,8 @@
    "cap": "ch010",
    "a": "al-entrar-en-una-casa-nueva",
    "dioses": [],
-   "bytes": 584141,
-   "huella": "a568d47f38"
+   "bytes": 564288,
+   "huella": "c202602434"
   },
   {
    "id": "oraciones/r042",
@@ -2571,6 +2743,18 @@
    "huella": "2698003cb4"
   },
   {
+   "id": "oraciones/r045b",
+   "bloque": "oraciones",
+   "archivo": "audios/oraciones/r045b.mp3",
+   "titulo": "Antes de una operación",
+   "version": "",
+   "cap": "ch010",
+   "a": "antes-de-una-operación",
+   "dioses": [],
+   "bytes": 683406,
+   "huella": "b85274a8ec"
+  },
+  {
    "id": "oraciones/r046",
    "bloque": "oraciones",
    "archivo": "audios/oraciones/r046.mp3",
@@ -2579,8 +2763,8 @@
    "cap": "ch010",
    "a": "antes-de-dormir-en-la-enfermedad",
    "dioses": [],
-   "bytes": 552794,
-   "huella": "17a09c5036"
+   "bytes": 482786,
+   "huella": "35e49c4c25"
   },
   {
    "id": "oraciones/r047",
@@ -2593,6 +2777,18 @@
    "dioses": [],
    "bytes": 369937,
    "huella": "5b337a31f0"
+  },
+  {
+   "id": "oraciones/r047b",
+   "bloque": "oraciones",
+   "archivo": "audios/oraciones/r047b.mp3",
+   "titulo": "Cuando alguien se ha curado",
+   "version": "",
+   "cap": "ch010",
+   "a": "cuando-alguien-se-ha-curado",
+   "dioses": [],
+   "bytes": 351128,
+   "huella": "d96d517dd6"
   },
   {
    "id": "oraciones/r048",
@@ -2617,8 +2813,8 @@
    "dioses": [
     "Asclepio"
    ],
-   "bytes": 1045986,
-   "huella": "96fca9ccec"
+   "bytes": 978067,
+   "huella": "8d0908b240"
   },
   {
    "id": "oraciones/r050",
@@ -2629,8 +2825,8 @@
    "cap": "ch010",
    "a": "himno-a-telesforo-el-que-trae-el-buen-final-atenas",
    "dioses": [],
-   "bytes": 1215259,
-   "huella": "4eb728bdf2"
+   "bytes": 1231977,
+   "huella": "22ad8b71c8"
   },
   {
    "id": "oraciones/r051",
@@ -2713,8 +2909,8 @@
    "cap": "ch010",
    "a": "cuando-los-pensamientos-no-paran",
    "dioses": [],
-   "bytes": 736696,
-   "huella": "070af1bff7"
+   "bytes": 564288,
+   "huella": "7cab9711f0"
   },
   {
    "id": "oraciones/r058",
@@ -2725,8 +2921,8 @@
    "cap": "ch010",
    "a": "cuando-me-frustro-porque-algo-no-me-sale",
    "dioses": [],
-   "bytes": 571602,
-   "huella": "61d853e4c3"
+   "bytes": 555928,
+   "huella": "d57e4d0e36"
   },
   {
    "id": "oraciones/r059",
@@ -2737,8 +2933,20 @@
    "cap": "ch010",
    "a": "cuando-dudo-de-mí",
    "dioses": [],
-   "bytes": 319781,
-   "huella": "7f359e094f"
+   "bytes": 375161,
+   "huella": "4ded7443ea"
+  },
+  {
+   "id": "oraciones/r059b",
+   "bloque": "oraciones",
+   "archivo": "audios/oraciones/r059b.mp3",
+   "titulo": "Cuando no tengo ganas de nada",
+   "version": "",
+   "cap": "ch010",
+   "a": "cuando-no-tengo-ganas-de-nada",
+   "dioses": [],
+   "bytes": 782671,
+   "huella": "9c3e6bcefd"
   },
   {
    "id": "oraciones/r060",
@@ -2764,7 +2972,7 @@
     "Zeus"
    ],
    "bytes": 455618,
-   "huella": "bc9fc0e9f3"
+   "huella": "0bf3cf18bf"
   },
   {
    "id": "oraciones/r062",
@@ -2839,6 +3047,18 @@
    "huella": "bb379b686b"
   },
   {
+   "id": "oraciones/r067b",
+   "bloque": "oraciones",
+   "archivo": "audios/oraciones/r067b.mp3",
+   "titulo": "Cuando estoy feliz",
+   "version": "",
+   "cap": "ch010",
+   "a": "cuando-estoy-feliz",
+   "dioses": [],
+   "bytes": 564288,
+   "huella": "7f7111208d"
+  },
+  {
    "id": "oraciones/r068",
    "bloque": "oraciones",
    "archivo": "audios/oraciones/r068.mp3",
@@ -2859,8 +3079,8 @@
    "cap": "ch010",
    "a": "cuando-no-puedo-dormir",
    "dioses": [],
-   "bytes": 440990,
-   "huella": "923ca460d6"
+   "bytes": 436810,
+   "huella": "adb569a443"
   },
   {
    "id": "oraciones/r070",
@@ -2931,8 +3151,8 @@
    "cap": "ch010",
    "a": "para-dar-las-gracias-por-un-regalo",
    "dioses": [],
-   "bytes": 327096,
-   "huella": "a90895cd6b"
+   "bytes": 279030,
+   "huella": "dd312cdd82"
   },
   {
    "id": "oraciones/r076",
@@ -2979,8 +3199,8 @@
    "cap": "ch010",
    "a": "las-tres-libaciones-de-la-comida",
    "dioses": [],
-   "bytes": 556973,
-   "huella": "675af56e8f"
+   "bytes": 978067,
+   "huella": "5124ec419e"
   },
   {
    "id": "oraciones/r080",
@@ -2991,8 +3211,8 @@
    "cap": "ch010",
    "a": "por-el-amor",
    "dioses": [],
-   "bytes": 357398,
-   "huella": "0fcedb19a3"
+   "bytes": 341724,
+   "huella": "9cd1a99c0c"
   },
   {
    "id": "oraciones/r081",
@@ -3015,8 +3235,8 @@
    "cap": "ch010",
    "a": "por-una-boda",
    "dioses": [],
-   "bytes": 379341,
-   "huella": "8c0665b142"
+   "bytes": 369937,
+   "huella": "9a69a7e807"
   },
   {
    "id": "oraciones/r083",
@@ -3053,6 +3273,18 @@
    "dioses": [],
    "bytes": 298884,
    "huella": "6873010eb8"
+  },
+  {
+   "id": "oraciones/r085b",
+   "bloque": "oraciones",
+   "archivo": "audios/oraciones/r085b.mp3",
+   "titulo": "Por un animal querido, enfermo o en el veterinario",
+   "version": "",
+   "cap": "ch010",
+   "a": "por-un-animal-querido-enfermo-o-en-el-veterinario",
+   "dioses": [],
+   "bytes": 884026,
+   "huella": "2148a5199c"
   },
   {
    "id": "oraciones/r086",
@@ -3099,8 +3331,8 @@
    "cap": "ch010",
    "a": "antes-de-una-entrevista-o-una-prueba-importante",
    "dioses": [],
-   "bytes": 329186,
-   "huella": "57f1bb6996"
+   "bytes": 298884,
+   "huella": "d63ae0046a"
   },
   {
    "id": "oraciones/r090",
@@ -3183,8 +3415,8 @@
    "cap": "ch010",
    "a": "por-el-mundo-y-la-naturaleza",
    "dioses": [],
-   "bytes": 285300,
-   "huella": "33c0c8f7ec"
+   "bytes": 284255,
+   "huella": "5e3b051fc7"
   },
   {
    "id": "oraciones/r097",
@@ -3293,8 +3525,8 @@
    "cap": "ch010",
    "a": "en-año-nuevo-noumenia-de-hekatombaion",
    "dioses": [],
-   "bytes": 261267,
-   "huella": "62204265c1"
+   "bytes": 239324,
+   "huella": "da9ff10994"
   },
   {
    "id": "oraciones-de-bolsillo/b01",
@@ -3491,6 +3723,128 @@
    "huella": "f79b20aadb"
   },
   {
+   "id": "oraciones-de-bolsillo/b17",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b17.mp3",
+   "titulo": "Antes de pedir algo a los dioses",
+   "version": "",
+   "cap": "ch052",
+   "a": "antes-de-pedir-algo-a-los-dioses",
+   "dioses": [],
+   "bytes": 181855,
+   "huella": "c4d2371caa"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b18",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b18.mp3",
+   "titulo": "Al salir de casa, con Atenea",
+   "version": "",
+   "cap": "ch052",
+   "a": "al-salir-de-casa-con-atenea-1",
+   "dioses": [
+    "Atenea"
+   ],
+   "bytes": 89904,
+   "huella": "aec1aecbc5"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b19",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b19.mp3",
+   "titulo": "Cuando todo te agobia",
+   "version": "",
+   "cap": "ch052",
+   "a": "cuando-todo-te-agobia-1",
+   "dioses": [],
+   "bytes": 359488,
+   "huella": "9c718f2809"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b20",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b20.mp3",
+   "titulo": "Cuando no sientes a los dioses",
+   "version": "",
+   "cap": "ch052",
+   "a": "cuando-no-sientes-a-los-dioses",
+   "dioses": [],
+   "bytes": 180810,
+   "huella": "1d2ade776d"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b21",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b21.mp3",
+   "titulo": "Antes de una operación",
+   "version": "",
+   "cap": "ch052",
+   "a": "antes-de-una-operación-1",
+   "dioses": [],
+   "bytes": 222606,
+   "huella": "2501ec6163"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b22",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b22.mp3",
+   "titulo": "Por un animal querido, enfermo o en el veterinario",
+   "version": "",
+   "cap": "ch052",
+   "a": "por-un-animal-querido-enfermo-o-en-el-veterinario-1",
+   "dioses": [],
+   "bytes": 173496,
+   "huella": "ad683d805f"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b23",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b23.mp3",
+   "titulo": "Cuando no tienes ganas de nada",
+   "version": "",
+   "cap": "ch052",
+   "a": "cuando-no-tienes-ganas-de-nada",
+   "dioses": [],
+   "bytes": 167226,
+   "huella": "99ad700409"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b24",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b24.mp3",
+   "titulo": "Cuando estás feliz",
+   "version": "",
+   "cap": "ch052",
+   "a": "cuando-estás-feliz",
+   "dioses": [],
+   "bytes": 131700,
+   "huella": "0d921e8c26"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b25",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b25.mp3",
+   "titulo": "Al conseguir algo",
+   "version": "",
+   "cap": "ch052",
+   "a": "al-conseguir-algo-1",
+   "dioses": [],
+   "bytes": 124386,
+   "huella": "c37a89b769"
+  },
+  {
+   "id": "oraciones-de-bolsillo/b26",
+   "bloque": "oraciones-de-bolsillo",
+   "archivo": "audios/oraciones-de-bolsillo/b26.mp3",
+   "titulo": "Cuando alguien se ha curado",
+   "version": "",
+   "cap": "ch052",
+   "a": "cuando-alguien-se-ha-curado-1",
+   "dioses": [],
+   "bytes": 119161,
+   "huella": "9ac417d116"
+  },
+  {
    "id": "frases-en-griego/g00",
    "bloque": "frases-en-griego",
    "archivo": "audios/frases-en-griego/g00.mp3",
@@ -3499,8 +3853,8 @@
    "cap": "ch011",
    "a": "",
    "dioses": [],
-   "bytes": 1684964,
-   "huella": "02c47362e8"
+   "bytes": 1682996,
+   "huella": "33e6106210"
   },
   {
    "id": "frases-en-griego/g01",
@@ -4359,10 +4713,373 @@
    ],
    "bytes": 1431819,
    "huella": "345e21023b"
+  },
+  {
+   "id": "himnos-de-calimaco/c1",
+   "bloque": "himnos-de-calimaco",
+   "archivo": "audios/himnos-de-calimaco/c1.mp3",
+   "titulo": "A Zeus",
+   "version": "",
+   "cap": "ch024",
+   "a": "himno-1.-a-zeus",
+   "dioses": [
+    "Zeus"
+   ],
+   "bytes": 14171994,
+   "huella": "8c079f9c1f"
+  },
+  {
+   "id": "himnos-de-calimaco/c2",
+   "bloque": "himnos-de-calimaco",
+   "archivo": "audios/himnos-de-calimaco/c2.mp3",
+   "titulo": "A Apolo",
+   "version": "",
+   "cap": "ch024",
+   "a": "himno-2.-a-apolo",
+   "dioses": [
+    "Apolo"
+   ],
+   "bytes": 16418524,
+   "huella": "c8987bde6e"
+  },
+  {
+   "id": "himnos-de-calimaco/c3",
+   "bloque": "himnos-de-calimaco",
+   "archivo": "audios/himnos-de-calimaco/c3.mp3",
+   "titulo": "A Ártemis",
+   "version": "",
+   "cap": "ch024",
+   "a": "himno-3.-a-ártemis",
+   "dioses": [
+    "Ártemis"
+   ],
+   "bytes": 39592271,
+   "huella": "1ce469f0f9"
+  },
+  {
+   "id": "himnos-de-calimaco/c4",
+   "bloque": "himnos-de-calimaco",
+   "archivo": "audios/himnos-de-calimaco/c4.mp3",
+   "titulo": "A Delos",
+   "version": "",
+   "cap": "ch024",
+   "a": "himno-4.-a-delos",
+   "dioses": [],
+   "bytes": 47472892,
+   "huella": "0a6534dd3b"
+  },
+  {
+   "id": "himnos-de-calimaco/c5",
+   "bloque": "himnos-de-calimaco",
+   "archivo": "audios/himnos-de-calimaco/c5.mp3",
+   "titulo": "El baño de Palas (a Atenea)",
+   "version": "",
+   "cap": "ch024",
+   "a": "himno-5.-el-baño-de-palas-a-atenea",
+   "dioses": [
+    "Atenea"
+   ],
+   "bytes": 19314981,
+   "huella": "85a91215d1"
+  },
+  {
+   "id": "himnos-de-calimaco/c6",
+   "bloque": "himnos-de-calimaco",
+   "archivo": "audios/himnos-de-calimaco/c6.mp3",
+   "titulo": "A Deméter",
+   "version": "",
+   "cap": "ch024",
+   "a": "himno-6.-a-deméter",
+   "dioses": [
+    "Deméter"
+   ],
+   "bytes": 20685888,
+   "huella": "2d1135cf11"
+  },
+  {
+   "id": "versos-de-oro-de-pitagoras/v01",
+   "bloque": "versos-de-oro-de-pitagoras",
+   "archivo": "audios/versos-de-oro-de-pitagoras/v01.mp3",
+   "titulo": "El poema",
+   "version": "",
+   "cap": "ch032",
+   "a": "el-poema",
+   "dioses": [],
+   "bytes": 10256761,
+   "huella": "70570e7fc8"
+  },
+  {
+   "id": "cantos-a-los-dioses/s01",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s01.mp3",
+   "titulo": "Canto a Atenea",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-1",
+   "dioses": [
+    "Atenea"
+   ],
+   "bytes": 3843177,
+   "huella": "aa7af49450"
+  },
+  {
+   "id": "cantos-a-los-dioses/s02",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s02.mp3",
+   "titulo": "Canto a Hestia",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-2",
+   "dioses": [
+    "Hestia"
+   ],
+   "bytes": 3889153,
+   "huella": "34f57bba5a"
+  },
+  {
+   "id": "cantos-a-los-dioses/s03",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s03.mp3",
+   "titulo": "Canto a Apolo",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-3",
+   "dioses": [
+    "Apolo"
+   ],
+   "bytes": 3919455,
+   "huella": "4b8154c7b8"
+  },
+  {
+   "id": "cantos-a-los-dioses/s04",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s04.mp3",
+   "titulo": "Canto de la Noumenia",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-4",
+   "dioses": [
+    "Hestia",
+    "Hécate",
+    "Selene"
+   ],
+   "bytes": 3992598,
+   "huella": "89beca355f"
+  },
+  {
+   "id": "cantos-a-los-dioses/s05",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s05.mp3",
+   "titulo": "Canto a Hermes",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-5",
+   "dioses": [
+    "Hermes"
+   ],
+   "bytes": 4214116,
+   "huella": "01b450f677"
+  },
+  {
+   "id": "cantos-a-los-dioses/s06",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s06.mp3",
+   "titulo": "Canto a Ártemis",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-6",
+   "dioses": [
+    "Ártemis"
+   ],
+   "bytes": 4269496,
+   "huella": "716b35add6"
+  },
+  {
+   "id": "cantos-a-los-dioses/s07",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s07.mp3",
+   "titulo": "Canto al Agathos Daimon",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-7",
+   "dioses": [],
+   "bytes": 3980059,
+   "huella": "dbef639b6d"
+  },
+  {
+   "id": "cantos-a-los-dioses/s08",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s08.mp3",
+   "titulo": "Canto a Poseidón",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-8",
+   "dioses": [
+    "Poseidón"
+   ],
+   "bytes": 4139928,
+   "huella": "416d9656cc"
+  },
+  {
+   "id": "cantos-a-los-dioses/s09",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s09.mp3",
+   "titulo": "Canto a las Musas",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-9",
+   "dioses": [
+    "Las Musas"
+   ],
+   "bytes": 4216206,
+   "huella": "d57a85c697"
+  },
+  {
+   "id": "cantos-a-los-dioses/s10",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s10.mp3",
+   "titulo": "Canto del Deipnon",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-10",
+   "dioses": [
+    "Hécate"
+   ],
+   "bytes": 4391749,
+   "huella": "62c730d164"
+  },
+  {
+   "id": "cantos-a-los-dioses/s11",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s11.mp3",
+   "titulo": "Canto al despertar",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-11",
+   "dioses": [],
+   "bytes": 4035439,
+   "huella": "c9ccb94380"
+  },
+  {
+   "id": "cantos-a-los-dioses/s12",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s12.mp3",
+   "titulo": "Canto antes de dormir",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-12",
+   "dioses": [],
+   "bytes": 4220386,
+   "huella": "b57a71a218"
+  },
+  {
+   "id": "cantos-a-los-dioses/s13",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s13.mp3",
+   "titulo": "Canto cuando tengo miedo",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-13",
+   "dioses": [],
+   "bytes": 4101267,
+   "huella": "1e9549af10"
+  },
+  {
+   "id": "cantos-a-los-dioses/s14",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s14.mp3",
+   "titulo": "Canto en una mala época",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-14",
+   "dioses": [],
+   "bytes": 4096043,
+   "huella": "c9cc08d2ec"
+  },
+  {
+   "id": "cantos-a-los-dioses/s15",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s15.mp3",
+   "titulo": "Canto por alguien enfermo",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-15",
+   "dioses": [],
+   "bytes": 4482655,
+   "huella": "913a9223d3"
+  },
+  {
+   "id": "cantos-a-los-dioses/s16",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s16.mp3",
+   "titulo": "Canto para dar las gracias",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-16",
+   "dioses": [],
+   "bytes": 3937218,
+   "huella": "c535400571"
+  },
+  {
+   "id": "cantos-a-los-dioses/s17",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s17.mp3",
+   "titulo": "Canto a Zeus",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-17",
+   "dioses": [
+    "Zeus"
+   ],
+   "bytes": 4185904,
+   "huella": "7e5f9b2160"
+  },
+  {
+   "id": "cantos-a-los-dioses/s18",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s18.mp3",
+   "titulo": "Canto a Deméter y Perséfone",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-18",
+   "dioses": [
+    "Deméter",
+    "Perséfone",
+    "Pan"
+   ],
+   "bytes": 4186949,
+   "huella": "e7c22b7d01"
+  },
+  {
+   "id": "cantos-a-los-dioses/s19",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s19.mp3",
+   "titulo": "Canto a Dioniso",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-19",
+   "dioses": [
+    "Dioniso"
+   ],
+   "bytes": 4000957,
+   "huella": "18dad1fb04"
+  },
+  {
+   "id": "cantos-a-los-dioses/s20",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s20.mp3",
+   "titulo": "Canto por los difuntos",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-20",
+   "dioses": [],
+   "bytes": 3882884,
+   "huella": "cc7e6c61dc"
   }
  ],
  "dioses": {
   "Afrodita": [
+   "himnos-homericos/h05",
    "himnos-homericos/h06",
    "himnos-homericos/h10",
    "himnos-orficos/o55",
@@ -4371,6 +5088,7 @@
    "frases-en-griego/g27"
   ],
   "Apolo": [
+   "himnos-homericos/h03",
    "himnos-homericos/h21",
    "himnos-homericos/h25",
    "himnos-orficos/o34",
@@ -4383,7 +5101,9 @@
    "musica-antigua/himno-de-limenio-segundo-himno-delfico-lento",
    "musica-antigua/himno-de-limenio-segundo-himno-delfico-normal",
    "musica-antigua/himno-de-limenio-segundo-himno-delfico-practica-verso-a-verso",
-   "musica-antigua/himno-de-limenio-version-completa-con-las-secciones-8-y-9-compuestas"
+   "musica-antigua/himno-de-limenio-version-completa-con-las-secciones-8-y-9-compuestas",
+   "himnos-de-calimaco/c2",
+   "cantos-a-los-dioses/s03"
   ],
   "Ares": [
    "himnos-homericos/h08",
@@ -4394,7 +5114,9 @@
    "himnos-homericos/h27",
    "himnos-orficos/o02",
    "himnos-orficos/o36",
-   "frases-en-griego/g25"
+   "frases-en-griego/g25",
+   "himnos-de-calimaco/c3",
+   "cantos-a-los-dioses/s06"
   ],
   "Asclepio": [
    "himnos-homericos/h16",
@@ -4407,19 +5129,27 @@
    "himnos-orficos/o32",
    "himnos-de-proclo/p7",
    "oraciones/r013",
+   "oraciones-de-bolsillo/b18",
    "frases-en-griego/g23",
-   "frases-en-griego/g39"
+   "frases-en-griego/g39",
+   "himnos-de-calimaco/c5",
+   "cantos-a-los-dioses/s01"
   ],
   "Crono": [
    "himnos-homericos/h23",
    "himnos-orficos/o13"
   ],
   "Deméter": [
+   "himnos-homericos/h02",
    "himnos-homericos/h13",
    "himnos-orficos/o40",
-   "frases-en-griego/g28"
+   "frases-en-griego/g28",
+   "himnos-de-calimaco/c6",
+   "cantos-a-los-dioses/s18"
   ],
   "Dioniso": [
+   "himnos-homericos/h01",
+   "himnos-homericos/h07",
    "himnos-homericos/h26",
    "himnos-orficos/o30",
    "himnos-orficos/o45",
@@ -4428,7 +5158,8 @@
    "himnos-orficos/o50",
    "himnos-orficos/o52",
    "himnos-orficos/o53",
-   "frases-en-griego/g30"
+   "frases-en-griego/g30",
+   "cantos-a-los-dioses/s19"
   ],
   "Eos": [
    "himnos-orficos/o78",
@@ -4447,7 +5178,9 @@
    "himnos-orficos/o01",
    "himnos-de-proclo/p6",
    "oraciones/r103",
-   "frases-en-griego/g32"
+   "frases-en-griego/g32",
+   "cantos-a-los-dioses/s04",
+   "cantos-a-los-dioses/s10"
   ],
   "Hefesto": [
    "himnos-homericos/h20",
@@ -4475,11 +5208,13 @@
    "himnos-orficos/o12"
   ],
   "Hermes": [
+   "himnos-homericos/h04",
    "himnos-homericos/h18",
    "himnos-homericos/h29",
    "himnos-orficos/o28",
    "himnos-orficos/o57",
-   "frases-en-griego/g26"
+   "frases-en-griego/g26",
+   "cantos-a-los-dioses/s05"
   ],
   "Hestia": [
    "himnos-homericos/h24",
@@ -4489,7 +5224,9 @@
    "frases-en-griego/g20",
    "frases-en-griego/g37",
    "como-recitar-y-cantar-los-himnos/himno-a-hestia-voz-sintetica-recitando-con-bordon",
-   "como-recitar-y-cantar-los-himnos/himno-a-hestia-completo-formula-suave"
+   "como-recitar-y-cantar-los-himnos/himno-a-hestia-completo-formula-suave",
+   "cantos-a-los-dioses/s02",
+   "cantos-a-los-dioses/s04"
   ],
   "Hipnos": [
    "himnos-orficos/o85",
@@ -4506,7 +5243,8 @@
    "himnos-orficos/o00",
    "himnos-orficos/o76",
    "himnos-de-proclo/p3",
-   "frases-en-griego/g36"
+   "frases-en-griego/g36",
+   "cantos-a-los-dioses/s09"
   ],
   "Las ninfas": [
    "himnos-orficos/o51"
@@ -4536,22 +5274,26 @@
   ],
   "Pan": [
    "himnos-homericos/h19",
-   "himnos-orficos/o11"
+   "himnos-orficos/o11",
+   "cantos-a-los-dioses/s18"
   ],
   "Perséfone": [
-   "himnos-orficos/o29"
+   "himnos-orficos/o29",
+   "cantos-a-los-dioses/s18"
   ],
   "Poseidón": [
    "himnos-homericos/h22",
    "himnos-orficos/o17",
-   "frases-en-griego/g29"
+   "frases-en-griego/g29",
+   "cantos-a-los-dioses/s08"
   ],
   "Rea": [
    "himnos-orficos/o14"
   ],
   "Selene": [
    "himnos-homericos/h32",
-   "himnos-orficos/o09"
+   "himnos-orficos/o09",
+   "cantos-a-los-dioses/s04"
   ],
   "Tánatos": [
    "himnos-orficos/o87"
@@ -4569,8 +5311,10 @@
    "oraciones/r061",
    "frases-en-griego/g08",
    "frases-en-griego/g09",
-   "frases-en-griego/g21"
+   "frases-en-griego/g21",
+   "himnos-de-calimaco/c1",
+   "cantos-a-los-dioses/s17"
   ]
  },
- "bytes": 385401024
+ "bytes": 942498949
 }

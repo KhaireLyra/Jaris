@@ -3,10 +3,10 @@
  "subtitulo": "Antología del helenismo",
  "autora": "Khaire Lyra",
  "edicion": "Segunda edición, 2026",
- "fecha": "2026-11-19",
- "fechaTexto": "19 de noviembre de 2026",
+ "fecha": "2026-11-22",
+ "fechaTexto": "22 de noviembre de 2026",
  "portada": {
-  "imagen": "img/file182.jpg",
+  "imagen": "img/file179.jpg",
   "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
   "ancho": 848,
   "alto": 1264,
@@ -347,7 +347,7 @@
     },
     {
      "cap": "ch056",
-     "titulo": "Apéndice A8. Cancionero",
+     "titulo": "Apéndice A8. Cantos a los dioses",
      "hijos": []
     },
     {
@@ -667,7 +667,7 @@
   },
   {
    "cap": "ch056",
-   "titulo": "Apéndice A8. Cancionero",
+   "titulo": "Apéndice A8. Cantos a los dioses",
    "parte": "Apéndices"
   },
   {
@@ -1700,7 +1700,7 @@
    "a": "a-dioniso-basareo-el-de-las-fiestas-cada-tres-años"
   },
   {
-   "t": "Himno órfico 46. A Dioniso licnites (el de la cuna)",
+   "t": "Himno órfico 46. A Dioniso Licnites (el de la cuna)",
    "cap": "ch023",
    "a": "a-dioniso-licnites-el-de-la-cuna"
   },
@@ -1830,7 +1830,7 @@
    "a": "a-melínoe"
   },
   {
-   "t": "Himno órfico 72. A Tique (la fortuna)",
+   "t": "Himno órfico 72. A Tique (la Fortuna)",
    "cap": "ch023",
    "a": "a-tique-la-fortuna"
   },
@@ -2117,6 +2117,23 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-11-21",
+   "fechaTexto": "21 de noviembre de 2026",
+   "cambios": [
+    "Revisadas otra vez con el griego todas las traducciones: los himnos homéricos, órficos, de Proclo y de Calímaco, la Teogonía, Trabajos y días, los Versos de oro, Salustio y el mito de Er.",
+    "Los textos más difíciles empiezan ahora con «En pocas palabras:»: una o dos frases sencillas que te cuentan de qué va lo que viene. Están en Salustio, Proclo, la Teogonía, Trabajos y días, los Versos de oro y Calímaco.",
+    "El Cancionero se llama ahora «Cantos a los dioses», y los salmos, «cantos». Hay cuatro nuevos: a Zeus, a Deméter y Perséfone, a Dioniso y por los difuntos. Los otros dieciséis están repasados para que suenen más naturales y se puedan cantar, recitar o rezar frente al altar, a solas o en grupo.",
+    "Pregunta nueva en las Preguntas frecuentes: «¿Cómo sé cuál es mi démon? ¿Es lo mismo que mi dios protector?».",
+    "El glosario tiene 66 palabras más: ahora son 166.",
+    "Varias oraciones del capítulo 6 están retocadas para que suenen más cercanas, como «Al empezar el día», «Al saludar al sol» o «Cuando los pensamientos no paran».",
+    "Ejemplos sencillos nuevos donde las ideas eran más difíciles: el calendario, Eleusis, el mito de Er, los modos de la música y algunas preguntas frecuentes.",
+    "En la semana 2 de «Tus primeras cuatro semanas», los pasos completos para rezar.",
+    "«Evoé» y «démones» se escriben ya igual en todo el libro, y algunas pronunciaciones son más fáciles de leer.",
+    "Curiosidad nueva en el capítulo 31: de dónde viene la palabra «rapsodia», y qué tiene que ver con Queen.",
+    "Los audios de los textos que han cambiado se grabarán de nuevo. Hasta entonces, algunos pueden no coincidir del todo con el texto."
+   ]
+  },
+  {
    "fecha": "2026-11-19",
    "fechaTexto": "19 de noviembre de 2026",
    "cambios": [
@@ -2292,5 +2309,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "e8ba4375b5bd"
+ "version": "ba20b23bc84a"
 }

@@ -482,7 +482,7 @@
       }));
     caja.append(el('h2', { texto: 'Por tipo' }));
     for (const b of d.bloques) {
-      caja.append(grupo('h3', b.titulo, b.audios, b.cap ? el('a', { href: b.cap === 'cancionero' ? '#/cancionero' : '#/leer/' + b.cap }, b.cap === 'cancionero' ? 'Ver el Cancionero' : 'Ver en el libro', el('span', { class: 'solo-lector', texto: ': ' + b.capTitulo })) : null));
+      caja.append(grupo('h3', b.titulo, b.audios, b.cap ? el('a', { href: b.cap === 'cancionero' ? '#/cancionero' : '#/leer/' + b.cap }, b.cap === 'cancionero' ? 'Ver los Cantos' : 'Ver en el libro', el('span', { class: 'solo-lector', texto: ': ' + b.capTitulo })) : null));
     }
     caja.append(el('h2', { texto: 'Por dios' }),
       el('p', { texto: 'Todos los audios de cada dios juntos: himnos, oraciones, frases en griego y música.' }));

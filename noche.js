@@ -184,7 +184,7 @@
       '¿Recuerdas un día en que te habría venido bien?', '¿Qué palabra o frase te quedas?'],
     alma: ['¿Qué te hace pensar esta lectura sobre la vida?', '¿Qué te ha dado calma y qué te ha dejado preguntas?',
       '¿Qué te llevas de esta lectura?'],
-    salmo: ['¿Qué verso de este salmo te gustaría cantar mañana?', '¿Qué parte te sale del corazón?'],
+    salmo: ['¿Qué verso de este canto te gustaría cantar mañana?', '¿Qué parte te sale del corazón?'],
     libro: ['¿Qué te gustaría probar de lo que has leído?', '¿Qué has aprendido esta noche?',
       '¿Hay algo que quieras apuntar para no olvidarlo?'],
   };
