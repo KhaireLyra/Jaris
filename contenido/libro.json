@@ -3,10 +3,10 @@
  "subtitulo": "Antología del helenismo",
  "autora": "Khaire Lyra",
  "edicion": "Segunda edición, 2026",
- "fecha": "2026-11-22",
- "fechaTexto": "22 de noviembre de 2026",
+ "fecha": "2026-12-08",
+ "fechaTexto": "8 de diciembre de 2026",
  "portada": {
-  "imagen": "img/file179.jpg",
+  "imagen": "img/file182.jpg",
   "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
   "ancho": 848,
   "alto": 1264,
@@ -1268,7 +1268,7 @@
    "a": "la-oración-de-crises-el-modelo-de-oración-griega"
   },
   {
-   "t": "Pasaje de Homero 6. Héctor reza por su hijo",
+   "t": "Héctor reza por su hijo",
    "cap": "ch026",
    "a": "héctor-reza-por-su-hijo"
   },
@@ -1278,7 +1278,7 @@
    "a": "aquiles-reza-a-zeus-de-dodona"
   },
   {
-   "t": "Pasaje de Homero 13. Telémaco reza junto al mar",
+   "t": "Telémaco reza junto al mar",
    "cap": "ch026",
    "a": "telémaco-reza-junto-al-mar"
   },
@@ -1830,7 +1830,7 @@
    "a": "a-melínoe"
   },
   {
-   "t": "Himno órfico 72. A Tique (la Fortuna)",
+   "t": "Himno órfico 72. A Tique (la fortuna)",
    "cap": "ch023",
    "a": "a-tique-la-fortuna"
   },
@@ -1865,9 +1865,9 @@
    "a": "a-eos-la-aurora"
   },
   {
-   "t": "Himno órfico 79. A Themis",
+   "t": "Himno órfico 79. A Temis",
    "cap": "ch023",
-   "a": "a-themis"
+   "a": "a-temis"
   },
   {
    "t": "Himno órfico 80. A Bóreas (el viento del norte)",
@@ -1920,17 +1920,17 @@
    "a": "himno-2.-a-apolo"
   },
   {
-   "t": "Himno de Calímaco 3. A Ártemis",
+   "t": "Himno 3. A Ártemis",
    "cap": "ch024",
    "a": "himno-3.-a-ártemis"
   },
   {
-   "t": "Himno de Calímaco 4. A Delos",
+   "t": "Himno 4. A Delos",
    "cap": "ch024",
    "a": "himno-4.-a-delos"
   },
   {
-   "t": "Himno de Calímaco 5. El baño de Palas (a Atenea)",
+   "t": "Himno 5. El baño de Palas (a Atenea)",
    "cap": "ch024",
    "a": "himno-5.-el-baño-de-palas-a-atenea"
   },
@@ -2000,7 +2000,7 @@
    "a": "como-las-hojas"
   },
   {
-   "t": "Pasaje de Homero 6. Héctor reza por su hijo",
+   "t": "Héctor reza por su hijo",
    "cap": "ch026",
    "a": "héctor-reza-por-su-hijo"
   },
@@ -2035,7 +2035,7 @@
    "a": "zeus-y-la-culpa-de-los-hombres"
   },
   {
-   "t": "Pasaje de Homero 13. Telémaco reza junto al mar",
+   "t": "Telémaco reza junto al mar",
    "cap": "ch026",
    "a": "telémaco-reza-junto-al-mar"
   },
@@ -2116,6 +2116,24 @@
   }
  ],
  "novedades": [
+  {
+   "fecha": "2026-12-08",
+   "fechaTexto": "8 de diciembre de 2026",
+   "cambios": [
+    "Botón «Volver» arriba de cada capítulo: te lleva a la pantalla de antes y al mismo apartado donde estabas, no al principio.",
+    "El índice se abre con el foco en el capítulo que estabas leyendo, para no tener que recorrerlo entero.",
+    "«En este capítulo», debajo del título: una lista plegable con los apartados del capítulo (los himnos, las oraciones, los ritos...), para saltar de uno a otro sin pasar por el índice.",
+    "«Seguir leyendo», en la portada, te lleva ahora al apartado donde lo dejaste.",
+    "En los ritos, las fiestas y las oraciones, donde se dice «himno órfico 15» o «himno homérico 11», hay un botón «Leer aquí el himno»: se abre ahí mismo, sin salir del rito, y se cierra con «Cerrar el himno».",
+    "La pronunciación («se dice...») sale ahora solo la primera vez que aparece cada palabra en el libro. Para las demás veces está el glosario.",
+    "Revisados todos los himnos, la Teogonía, Trabajos y días, los pasajes de Homero y las oraciones antiguas, para que suenen naturales al leerlos en voz alta y valgan para cualquier persona, sea cual sea su género.",
+    "Completados los versos que faltaban en algunos himnos (están entre corchetes y lo dice su nota).",
+    "Las fiestas del capítulo 10 tienen ahora su propio título: se puede saltar de mes en mes y de fiesta en fiesta.",
+    "Cada imagen va ahora al principio de su apartado, nunca en medio del texto.",
+    "Oración nueva en el libro de bolsillo: «Para calmarte, con las manos».",
+    "Los audios de los textos que han cambiado se harán de nuevo. Hasta entonces, algunos pueden no coincidir del todo con el texto."
+   ]
+  },
   {
    "fecha": "2026-11-21",
    "fechaTexto": "21 de noviembre de 2026",
@@ -2309,5 +2327,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "ba20b23bc84a"
+ "version": "0051ea5459bb"
 }

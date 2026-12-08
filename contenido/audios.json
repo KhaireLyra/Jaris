@@ -1874,7 +1874,7 @@
    "id": "himnos-orficos/o72",
    "bloque": "himnos-orficos",
    "archivo": "audios/himnos-orficos/o72.mp3",
-   "titulo": "Himno órfico 72. A Tique (la Fortuna)",
+   "titulo": "Himno órfico 72. A Tique (la fortuna)",
    "version": "",
    "cap": "ch023",
    "a": "a-tique-la-fortuna",
@@ -1966,11 +1966,13 @@
    "id": "himnos-orficos/o79",
    "bloque": "himnos-orficos",
    "archivo": "audios/himnos-orficos/o79.mp3",
-   "titulo": "Himno órfico 79. A Themis",
+   "titulo": "Himno órfico 79. A Temis",
    "version": "",
    "cap": "ch023",
-   "a": "a-themis",
-   "dioses": [],
+   "a": "a-temis",
+   "dioses": [
+    "Temis"
+   ],
    "bytes": 1742932,
    "huella": "fa1e1bfeee"
   },
@@ -3556,10 +3558,10 @@
    "id": "oraciones-de-bolsillo/b03",
    "bloque": "oraciones-de-bolsillo",
    "archivo": "audios/oraciones-de-bolsillo/b03.mp3",
-   "titulo": "Para calmarte, con la respiración",
+   "titulo": "Para calmarte con la respiración",
    "version": "",
    "cap": "ch052",
-   "a": "para-calmarte-con-la-respiración",
+   "a": "",
    "dioses": [],
    "bytes": 268581,
    "huella": "a6ff3760ba"
@@ -5297,6 +5299,9 @@
   ],
   "Tánatos": [
    "himnos-orficos/o87"
+  ],
+  "Temis": [
+   "himnos-orficos/o79"
   ],
   "Tique": [
    "himnos-orficos/o72"

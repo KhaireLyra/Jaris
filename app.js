@@ -42,6 +42,153 @@
     return capitulosLeidos.get(cap);
   }
 
+  /* ---------- Volver a donde estabas (8 dic 2026) ----------
+     - Se recuerda, para cada capítulo, el último apartado leído (el título que queda arriba al leer).
+     - «Volver» te lleva a la pantalla anterior y al mismo apartado, no al principio.
+     - El índice se abre con el foco en el capítulo que estabas leyendo.
+     - «Seguir leyendo», en la portada, va al apartado, no solo al capítulo. */
+  let capActual = null, capActualAntes = null;
+  function posiciones() { return recuperar('jaris.posiciones') || {}; }
+  function apartadoVisible() {
+    const art = main.querySelector('article.capitulo');
+    if (!art) return null;
+    // Primero, el apartado donde está el foco (si el lector lo ha movido); si no, el último título que ha pasado por arriba.
+    const enfoque = document.activeElement && document.activeElement.closest ? document.activeElement.closest('article.capitulo section[id]') : null;
+    if (enfoque && enfoque.closest('article.capitulo') === art && document.activeElement !== art.querySelector('h1')) return enfoque;
+    let ultimo = null;
+    art.querySelectorAll('section[id]').forEach(function (s) {
+      const h = s.querySelector('h1, h2, h3, h4, h5, h6');
+      if (h && h.getBoundingClientRect().top <= 80) ultimo = s;
+    });
+    return ultimo;
+  }
+  function guardarPosicion() {
+    if (!capActual) return;
+    const s = apartadoVisible();
+    const todas = posiciones();
+    if (s) {
+      const h = s.querySelector('h1, h2, h3, h4, h5, h6');
+      todas[capActual] = { id: s.id, titulo: h ? h.textContent.trim() : '' };
+    } else delete todas[capActual];
+    guardar('jaris.posiciones', todas);
+    const ultimo = recuperar('jaris.ultimo');
+    if (ultimo && ultimo.cap === capActual) {
+      ultimo.apartado = todas[capActual] || null;
+      guardar('jaris.ultimo', ultimo);
+    }
+  }
+  let esperaPosicion = null;
+  window.addEventListener('scroll', function () {
+    clearTimeout(esperaPosicion);
+    esperaPosicion = setTimeout(guardarPosicion, 400);
+  }, { passive: true });
+  document.addEventListener('focusin', function () { if (capActual) { clearTimeout(esperaPosicion); esperaPosicion = setTimeout(guardarPosicion, 400); } });
+
+  /* Pila de pantallas de esta sesión, para saber si se está volviendo atrás. */
+  function pila() { try { return JSON.parse(sessionStorage.getItem('jaris.pila')) || []; } catch (e) { return []; } }
+  function ponerPila(p) { try { sessionStorage.setItem('jaris.pila', JSON.stringify(p.slice(-50))); } catch (e) { /* nada */ } }
+  let volviendo = false;
+  function apuntarRuta(h) {
+    const p = pila();
+    if (p.length >= 2 && p[p.length - 2] === h) { p.pop(); volviendo = true; }
+    else if (p[p.length - 1] !== h) { p.push(h); volviendo = false; }
+    else volviendo = false;
+    ponerPila(p);
+  }
+  function botonVolver() {
+    const p = pila();
+    if (p.length < 2) return null;
+    const b = el('button', { type: 'button', class: 'boton secundario volver', texto: 'Volver' });
+    b.addEventListener('click', function () { guardarPosicion(); history.back(); });
+    return b;
+  }
+
+  /* ---------- «Leer aquí el himno» (8 dic 2026) ----------
+     Donde un rito, una fiesta o una oración dice «himno órfico 15» u «homérico 11 y 28», debajo sale un botón
+     que abre el himno ahí mismo, sin ir a buscarlo. El himno se toma del capítulo de himnos (está escrito en un
+     solo sitio), y se cierra con «Cerrar el himno». */
+  const FAMILIAS = [
+    { clave: 'homerico', nombre: 'homérico', capitulo: /Himnos homéricos/, titulo: /^Himno (\d+)\./ },
+    { clave: 'orfico', nombre: 'órfico', capitulo: /Himnos órficos/, titulo: /^(\d+)\./ },
+    { clave: 'proclo', nombre: 'de Proclo', capitulo: /Himnos de Proclo/, titulo: /^Himno (\d+)\./ },
+    { clave: 'calimaco', nombre: 'de Calímaco', capitulo: /Himnos de Calímaco/, titulo: /^Himno (\d+)\./ }
+  ];
+  function familiaDe(palabra) {
+    const p = palabra.toLowerCase();
+    if (p.indexOf('homéric') === 0) return FAMILIAS[0];
+    if (p.indexOf('órfic') === 0) return FAMILIAS[1];
+    if (p === 'proclo') return FAMILIAS[2];
+    if (p === 'calímaco') return FAMILIAS[3];
+    return null;
+  }
+  function himnosCitados(texto) {
+    const res = [], vistos = new Set();
+    function poner(f, n) { const k = f.clave + n; if (!vistos.has(k)) { vistos.add(k); res.push({ familia: f, numero: n }); } }
+    let m;
+    const r1 = /(homéric|órfic)[oa]s?\s+(\d+(?:\s*(?:,|y|o)\s*\d+)*)/gi;
+    while ((m = r1.exec(texto))) { const f = familiaDe(m[1]); (m[2].match(/\d+/g) || []).forEach(function (n) { poner(f, n); }); }
+    const r2 = /(homéric|órfic)[oa]s?\s+a\s[^.;:]{1,120}/gi;      // «himnos órficos a Deméter (40), Hera (16) y Tique (72)»
+    while ((m = r2.exec(texto))) { const f = familiaDe(m[1]); (m[0].match(/\((\d+)\)/g) || []).forEach(function (x) { poner(f, x.replace(/\D/g, '')); }); }
+    const r3 = /himnos?\s+(\d+)\s+de\s+(Proclo|Calímaco)/gi;
+    while ((m = r3.exec(texto))) poner(familiaDe(m[2]), m[1]);
+    return res;
+  }
+  const himnosHechos = new Map();
+  async function seccionHimno(familia, numero) {
+    const c = libro.capitulos.find(function (x) { return familia.capitulo.test(x.titulo); });
+    if (!c) return null;
+    if (!himnosHechos.has(c.cap)) {
+      const caja = document.createElement('div');
+      caja.innerHTML = await capitulo(c.cap);
+      himnosHechos.set(c.cap, caja);
+    }
+    const caja = himnosHechos.get(c.cap);
+    for (const s of caja.querySelectorAll('section')) {
+      const h = s.querySelector(':scope > h1, :scope > h2, :scope > h3');
+      const m = h && h.textContent.trim().match(familia.titulo);
+      if (m && m[1] === String(numero)) return { seccion: s, cap: c.cap };
+    }
+    return null;
+  }
+  function ponerHimnosAqui(articulo, cap) {
+    const c = libro.capitulos.find(function (x) { return x.cap === cap; });
+    if (!c || /Himnos |textos en griego/i.test(c.titulo)) return;
+    articulo.querySelectorAll('p, li').forEach(function (bloque) {
+      if (bloque.querySelector('ul, ol')) return;        // las listas de dentro ya tendrán su botón
+      const citados = himnosCitados(bloque.textContent);
+      if (!citados.length) return;
+      const grupo = el('div', { class: 'himnos-aqui' });
+      citados.forEach(function (x) {
+        const nombre = 'el himno ' + x.familia.nombre + ' ' + x.numero;
+        const boton = el('button', { type: 'button', class: 'boton secundario', 'aria-expanded': 'false', texto: 'Leer aquí ' + nombre });
+        const zona = el('div', { class: 'himno-aqui', hidden: 'hidden' });
+        boton.addEventListener('click', async function () {
+          if (boton.getAttribute('aria-expanded') === 'true') {
+            zona.hidden = true; zona.replaceChildren(); boton.setAttribute('aria-expanded', 'false'); return;
+          }
+          let encontrado = null;
+          try { encontrado = await seccionHimno(x.familia, x.numero); } catch (e) { encontrado = null; }
+          if (!encontrado) { avisar('No encuentro ' + nombre + '.'); return; }
+          const copia = encontrado.seccion.cloneNode(true);
+          copia.querySelectorAll('[id]').forEach(function (n) { n.removeAttribute('id'); });
+          copia.removeAttribute('id');
+          // Los títulos del himno, un nivel por debajo del apartado en el que se abre
+          copia.querySelectorAll('h1, h2, h3, h4').forEach(function (h) {
+            const nuevo = el('h' + Math.min(6, Number(h.tagName[1]) + 2)); nuevo.innerHTML = h.innerHTML; h.replaceWith(nuevo);
+          });
+          const cerrar = el('button', { type: 'button', class: 'boton secundario', texto: 'Cerrar el himno' });
+          cerrar.addEventListener('click', function () { zona.hidden = true; zona.replaceChildren(); boton.setAttribute('aria-expanded', 'false'); boton.focus(); });
+          zona.replaceChildren(copia, el('p', {}, el('a', { href: '#/leer/' + encontrado.cap + '/' + encodeURIComponent(encontrado.seccion.id), texto: 'Abrir ' + nombre + ' en su capítulo' })), cerrar);
+          zona.hidden = false;
+          boton.setAttribute('aria-expanded', 'true');
+          enfocar(zona.querySelector('h3, h4, h5, h6') || zona);
+        });
+        grupo.append(el('div', {}, boton, zona));
+      });
+      bloque.after(grupo);
+    });
+  }
+
   function ponerTitulo(t) { document.title = t ? t + ' · Jaris' : 'Jaris. Antología del helenismo'; }
   function marcarMenu(ruta) {
     document.querySelectorAll('.cabecera nav a').forEach(function (a) {
@@ -86,7 +233,9 @@
     const ultimo = recuperar('jaris.ultimo');
     const botones = el('ul', { class: 'botones' });
     if (ultimo && ultimo.cap) {
-      botones.append(el('li', {}, el('a', { class: 'boton', href: '#/leer/' + ultimo.cap }, 'Seguir leyendo: ' + ultimo.titulo)));
+      const ap = ultimo.apartado && ultimo.apartado.id ? ultimo.apartado : null;
+      botones.append(el('li', {}, el('a', { class: 'boton', href: '#/leer/' + ultimo.cap + (ap ? '/' + encodeURIComponent(ap.id) : '') },
+        'Seguir leyendo: ' + ultimo.titulo + (ap && ap.titulo ? ', en «' + ap.titulo + '»' : ''))));
     }
     botones.append(
       el('li', {}, el('a', { class: 'boton' + (ultimo ? ' secundario' : ''), href: '#/leer/' + libro.primero }, 'Empezar a leer')),
@@ -135,14 +284,22 @@
   }
 
   function indice() {
+    const ultimo = recuperar('jaris.ultimo');
+    const actual = capActualAntes || (ultimo && ultimo.cap) || null;
+    const arbol = lista(libro.arbol);
+    let destino = null;
+    if (actual) {
+      destino = arbol.querySelector('a[href="#/leer/' + actual + '"]');
+      if (destino) destino.setAttribute('aria-current', 'location');
+    }
     const pantalla = el('div', { class: 'indice' },
       el('h1', { texto: 'Índice' }),
-      el('p', { texto: 'Todas las partes del libro y sus capítulos. Cada parte es una lista con sus capítulos dentro.' }),
-      lista(libro.arbol));
+      el('p', { texto: 'Todas las partes del libro y sus capítulos. Cada parte es una lista con sus capítulos dentro.' + (destino ? ' El foco está en el capítulo que estabas leyendo.' : '') }),
+      arbol);
     main.replaceChildren(pantalla);
     ponerTitulo('Índice');
     marcarMenu('#/indice');
-    terminar(null);
+    terminar(destino);
   }
 
   async function leer(cap, ancla, rutaMenu) {
@@ -165,6 +322,7 @@
     if (window.JarisAudios) { try { await window.JarisAudios.ponerBotones(articulo, cap); } catch (e) { /* sin audios: se lee igual */ } }
     /* Botones de favoritos debajo de cada oración, himno y rito (favoritos.js, paso 4b) */
     if (window.JarisFavoritos) { try { window.JarisFavoritos.ponerBotones(articulo, cap); } catch (e) { /* se lee igual */ } }
+    try { ponerHimnosAqui(articulo, cap); } catch (e) { /* se lee igual */ }
     if (mio !== turno) return;
     const nodo = buscarNodo(libro.arbol, cap);
     if (nodo && nodo.hijos && nodo.hijos.length) {
@@ -176,11 +334,35 @@
     if (siguiente) pasar.append(el('li', {}, el('a', { href: '#/leer/' + siguiente.cap, rel: 'next' }, el('span', { class: 'etiqueta', texto: 'Siguiente:' }), ' ' + siguiente.titulo)));
     const buzon = el('p', { class: 'enlace-buzon' }, '¿Has visto una errata o tienes una idea? ',
       el('a', { href: '#/buzon/' + cap }, 'Escribir al buzón sobre este capítulo'));
+    /* «En este capítulo»: los apartados del capítulo, para saltar sin pasar por el índice. */
+    const titulo1 = articulo.querySelector('h1');
+    const apartados = [];
+    articulo.querySelectorAll('section[id]').forEach(function (s) {
+      const h = s.querySelector(':scope > h2, :scope > h3');
+      if (h && !/^Notas\b/i.test(h.textContent.trim()) && s.parentElement && s.parentElement.closest('section[id]') !== null && s.parentElement.closest('article.capitulo')) apartados.push({ id: s.id, texto: h.textContent.trim(), nivel: h.tagName });
+    });
+    if (apartados.length >= 3 && titulo1) {
+      const plegable = el('details', { class: 'en-este-capitulo' }, el('summary', { texto: 'En este capítulo (' + apartados.length + ' apartados)' }));
+      const ul = el('ul');
+      apartados.forEach(function (a) {
+        ul.append(el('li', { class: a.nivel === 'H3' ? 'subapartado' : null }, el('a', { href: '#/leer/' + cap + '/' + encodeURIComponent(a.id), texto: a.texto })));
+      });
+      plegable.append(ul);
+      titulo1.after(plegable);
+    }
+    const volver = botonVolver();
+    if (volver && titulo1) titulo1.after(volver);
     main.replaceChildren(articulo, buzon, el('nav', { class: 'pasar', 'aria-label': 'Pasar de capítulo' }, pasar));
     ponerTitulo(c.titulo);
     marcarMenu(rutaMenu || '');
-    if (!rutaMenu) guardar('jaris.ultimo', { cap: cap, titulo: c.titulo });
+    capActual = cap;
+    if (!rutaMenu) guardar('jaris.ultimo', { cap: cap, titulo: c.titulo, apartado: (posiciones()[cap] || null) });
     let destino = null;
+    /* Si se vuelve atrás a este capítulo, al apartado donde estabas. */
+    if (!ancla && volviendo && posiciones()[cap]) {
+      const s = document.getElementById(posiciones()[cap].id);
+      if (s) destino = s.querySelector('h1, h2, h3, h4, h5, h6') || s;
+    }
     if (ancla) {
       const objetivo = document.getElementById(ancla);
       if (objetivo) destino = objetivo.matches('section') ? (objetivo.querySelector('h1, h2, h3, h4, h5, h6') || objetivo) : objetivo;
@@ -1671,7 +1853,10 @@
   function irA() {
     const h = location.hash || '#/';
     if (h.indexOf('#/') !== 0) return;
+    apuntarRuta(h);
+    if (!/^#\/(leer|oraciones|himnos|ritos)(\/|$)/.test(h)) capActual = null;
     const partes = h.slice(2).split('/').map(function (t) { try { return decodeURIComponent(t); } catch (e) { return t; } });
+    if (capActual) capActualAntes = capActual;
     if (partes[0] !== 'novedades') ultimaRuta = h;   // para volver aquí al cerrar «Novedades»
     switch (partes[0]) {
       case '': return portada();
@@ -2006,6 +2191,9 @@
 
   /* ---------- Arranque ---------- */
   window.addEventListener('hashchange', irA);
+  window.addEventListener('pagehide', guardarPosicion);
+  /* Antes de irse de un capítulo, se apunta el apartado en el que estaba (el hashchange llega tarde). */
+  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href^="#/"]')) guardarPosicion(); }, true);
   traer('contenido/libro.json').then(function (datos) {
     libro = datos;
     if (window.JarisFavoritos) window.JarisFavoritos.iniciar({ el: el, avisar: avisar, libro: libro });

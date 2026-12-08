@@ -453,3 +453,15 @@ select { min-height: 2.75rem; }
 
 /* Dedicatoria de la portada (sesión C8, 10 nov 2026) */
 .portada .dedicatoria p.firma { text-align: right; font-style: italic; }
+
+/* 8 dic 2026: «Volver» y «En este capítulo» */
+.capitulo .volver { margin: 0.5em 0 0.25em; }
+.en-este-capitulo { margin: 0.5em 0 1.25em; padding: 0.5em 0.75em; border: 1px solid currentColor; border-radius: 0.5em; }
+.en-este-capitulo summary { cursor: pointer; font-weight: 600; }
+.en-este-capitulo ul { margin: 0.5em 0 0; }
+.en-este-capitulo li.subapartado { margin-left: 1.25em; }
+
+/* 8 dic 2026: «Leer aquí el himno» */
+.himnos-aqui { margin: 0.25em 0 0.75em; }
+.himnos-aqui > div { margin: 0.25em 0; }
+.himno-aqui { margin: 0.5em 0 1em; padding: 0.5em 0.75em; border-left: 4px solid currentColor; }
