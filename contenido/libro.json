@@ -41,7 +41,7 @@
   "titulo": "Qué cambia en la segunda edición",
   "parrafos": [
    "Si ya tenías la primera edición de Jaris, esto es lo nuevo. Los capítulos siguen en el mismo orden y con los mismos números, y todos conservan su título menos uno: el capítulo 19, que ha crecido y se llama ahora «Teogonía y pasajes de Homero». Todo lo que sabías encontrar sigue en su sitio.",
-   "Para encontrar las cosas más rápido. El capítulo 1, «Qué leer en cada momento», es ahora una guía rápida: empieza diciendo por dónde empezar si es tu primera vez, y después reúne las oraciones del día a día, los himnos, los ritos, el Cancionero y la música, antes de las situaciones de siempre. Cada oración, himno, pasaje de Homero, rito y salmo tiene ahora un código entre paréntesis debajo de su título, como (Oración 12) o (Himno órfico 84), que se busca en un momento, también con una línea braille. Los índices de oraciones, himnos y ritos dicen en cada línea el código, el título, el capítulo y la página. Todo es igual en el libro y en la aplicación.",
+   "Para encontrar las cosas más rápido. El capítulo 1, «Qué leer en cada momento», es ahora una guía rápida: empieza diciendo por dónde empezar si es tu primera vez, y después reúne las oraciones del día a día, los himnos, los ritos, los cantos a los dioses y la música, antes de las situaciones de siempre. Cada oración, himno, pasaje de Homero, rito y salmo tiene ahora un código entre paréntesis debajo de su título, como (Oración 12) o (Himno órfico 84), que se busca en un momento, también con una línea braille. Los índices de oraciones, himnos y ritos dicen en cada línea el código, el título, el capítulo y la página. Todo es igual en el libro y en la aplicación.",
    "Textos nuevos. Oraciones nuevas en el capítulo 6: tres a Eos para despertar, tres a la Noche para acostarse, y otras como «Danos lo bueno», «Al salir de casa, con Atenea», «En tiempos de duda o de silencio», «La oración de la serenidad, al estilo helénico» y «Guíame, Zeus». El capítulo 19 termina ahora con veintiocho pasajes de la Ilíada y la Odisea para rezar y para pensar. El capítulo 25 tiene una parte nueva, «El año del campo», con la oración de la siembra. Hay preguntas frecuentes nuevas en el capítulo 4: si el helenismo tiene un libro sagrado y por qué algunas oraciones cristianas se parecen tanto a las griegas.",
    "Otras maneras de ser helenista. Al final del capítulo 27 hay un apartado nuevo sobre las distintas ramas del helenismo y lo que piensa cada una de la muerte y del más allá. La reencarnación se presenta como una postura más, no como la única.",
    "La música. Los capítulos 30, 31 y 32 están reescritos para que se entiendan con o sin conocimientos de música, y con lector de pantalla: cada melodía va nota a nota, con su figura, su compás y su cuerda; primero va cómo se dicen las palabras griegas y después el griego. Están pensados para una lira arpa de dieciséis cuerdas como las que se venden hoy. El Epitafio de Seikilos se puede cantar también en español.",
@@ -2191,7 +2191,7 @@
    "cambios": [
     "Ya está la segunda edición de Jaris. Textos nuevos que también lees aquí: veintiocho pasajes de la Ilíada y la Odisea al final del capítulo 19 (que ahora se llama «Teogonía y pasajes de Homero»), «El año del campo» en el capítulo 25, oraciones nuevas en el capítulo 6, preguntas frecuentes nuevas en el capítulo 4 y los capítulos de música (30 a 32) reescritos nota a nota para una lira de dieciséis cuerdas.",
     "Cuatro ilustraciones nuevas: Telémaco junto al mar y Héctor con su hijo, en los pasajes de Homero, y la oración de la siembra y la vendimia, en «El año del campo».",
-    "El capítulo 1, «Qué leer en cada momento», es ahora una guía rápida: por dónde empezar, las oraciones del día a día, los himnos, los ritos, el Cancionero y la música, y después las situaciones de siempre.",
+    "El capítulo 1, «Qué leer en cada momento», es ahora una guía rápida: por dónde empezar, las oraciones del día a día, los himnos, los ritos, los cantos a los dioses y la música, y después las situaciones de siempre.",
     "Cada oración, himno, pasaje de Homero, rito y salmo tiene un código debajo de su título, como (Oración 12) o (Himno órfico 84). Búscalo con el paréntesis de cerrar, «Oración 12)», y llegas enseguida. Son los mismos que en el libro.",
     "Los índices de oraciones, himnos y ritos dicen en cada línea el código, el título y el capítulo, ordenados por grupos.",
     "El himno del día de «Hoy» puede ser también uno de los pasajes de Homero del capítulo 19.",
@@ -2327,5 +2327,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "0051ea5459bb"
+ "version": "8d28b1c46e22"
 }

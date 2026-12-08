@@ -416,7 +416,7 @@
   }
   /* En pocas palabras: el nombre sin la pronunciación (para la lista del mes). */
   const CORTOS = { 1: 'Noumenia', 2: 'Agathos Daimon', 3: 'Atenea', 5: 'Horkos y las Erinias', 6: 'Ártemis', 7: 'Apolo',
-    15: 'Luna llena, Atenea', 16: 'Ártemis', ultimo: 'Deipnon de Hécate' };
+    15: 'Luna llena, Selene', 16: 'Ártemis', ultimo: 'Deipnon de Hécate' };
   function resumenCelebracion(c) {
     if (c.titulo) return c.titulo.replace(/\s*\(se dice [^)]*\)/g, '');
     return c.corto || c.texto;

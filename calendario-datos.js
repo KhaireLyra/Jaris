@@ -14,7 +14,7 @@
     { dia: 7, texto: 'Nacimiento de Apolo' },
     { dia: 8, texto: 'Poseidón y Teseo' },
     { dia: 9, texto: 'Rea, Helios y las Musas', nota: 'costumbre moderna' },
-    { dia: 15, texto: 'Luna llena: Atenea', nota: 'costumbre moderna' },
+    { dia: 15, texto: 'Luna llena: Selene (y, para algunos, Ártemis y Hécate)', nota: 'costumbre moderna' },
     { dia: 16, texto: 'Ártemis', nota: 'dudoso como día de cada mes' },
     { dia: 21, texto: 'Atenea', nota: 'costumbre moderna' },
     { dia: 22, texto: 'Atenea', nota: 'costumbre moderna' },

@@ -2,49 +2,49 @@
  {
   "titulo": "El libro entero, en EPUB",
   "texto": "Para el móvil, la tableta o un lector de libros electrónicos. Es el más cómodo con lector de pantalla.",
-  "bytes": 22458083,
+  "bytes": 22458170,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro.epub",
   "nombre": "Jaris-libro.epub"
  },
  {
   "titulo": "El libro entero, en PDF para leer en pantalla",
   "texto": "Para leerlo en el ordenador o en la tableta.",
-  "bytes": 26678944,
+  "bytes": 27005559,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-para-leer-en-pantalla.pdf",
   "nombre": "Jaris-libro-para-leer-en-pantalla.pdf"
  },
  {
   "titulo": "El libro entero, en PDF para imprimir",
   "texto": "En A4 y a doble cara, para imprimirlo en casa.",
-  "bytes": 40867694,
+  "bytes": 41351573,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-para-imprimir.pdf",
   "nombre": "Jaris-libro-para-imprimir.pdf"
  },
  {
   "titulo": "El libro de bolsillo, en EPUB",
   "texto": "Las oraciones cortas y los ritos de cada día, con los cantos a los dioses al final.",
-  "bytes": 1121815,
+  "bytes": 1121780,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-de-bolsillo.epub",
   "nombre": "Jaris-libro-de-bolsillo.epub"
  },
  {
   "titulo": "El libro de bolsillo, en PDF para imprimir",
   "texto": "Sin los cantos. Se imprime en «Folleto» y queda un librito.",
-  "bytes": 227468,
+  "bytes": 226313,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-de-bolsillo.pdf",
   "nombre": "Jaris-libro-de-bolsillo.pdf"
  },
  {
   "titulo": "El libro de bolsillo con los cantos, en PDF para imprimir",
   "texto": "Con los cantos a los dioses al final. También se imprime en «Folleto».",
-  "bytes": 468031,
+  "bytes": 465263,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-de-bolsillo-con-los-cantos.pdf",
   "nombre": "Jaris-libro-de-bolsillo-con-los-cantos.pdf"
  },
  {
   "titulo": "Todos los libros juntos, en un ZIP",
   "texto": "Los seis libros de arriba en un solo archivo. En el iPhone se abre tocándolo en la app Archivos; en Android, con Files de Google.",
-  "bytes": 91822035,
+  "bytes": 92628658,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-todos-los-libros.zip",
   "nombre": "Jaris-todos-los-libros.zip"
  }
