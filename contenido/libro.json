@@ -3,8 +3,8 @@
  "subtitulo": "Antología del helenismo",
  "autora": "Khaire Lyra",
  "edicion": "Segunda edición, 2026",
- "fecha": "2026-12-08",
- "fechaTexto": "8 de diciembre de 2026",
+ "fecha": "2026-12-10",
+ "fechaTexto": "10 de diciembre de 2026",
  "portada": {
   "imagen": "img/file182.jpg",
   "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
@@ -1263,6 +1263,21 @@
    "a": "en-año-nuevo-noumenia-de-hekatombaion"
   },
   {
+   "t": "Para pedir un sueño que te guíe",
+   "cap": "ch010",
+   "a": "para-pedir-un-sueño-que-te-guíe"
+  },
+  {
+   "t": "Con las cuentas del collar o la pulsera",
+   "cap": "ch010",
+   "a": "con-las-cuentas-del-collar-o-la-pulsera"
+  },
+  {
+   "t": "Al final de la vida",
+   "cap": "ch010",
+   "a": "al-final-de-la-vida"
+  },
+  {
    "t": "Pasaje de Homero 1. La oración de Crises, el modelo de oración griega",
    "cap": "ch026",
    "a": "la-oración-de-crises-el-modelo-de-oración-griega"
@@ -1830,7 +1845,7 @@
    "a": "a-melínoe"
   },
   {
-   "t": "Himno órfico 72. A Tique (la fortuna)",
+   "t": "Himno órfico 72. A Tique (la Fortuna)",
    "cap": "ch023",
    "a": "a-tique-la-fortuna"
   },
@@ -2327,5 +2342,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "8d28b1c46e22"
+ "version": "be8aab4253c4"
 }

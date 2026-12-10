@@ -1,8 +1,14 @@
 {
  "intro": [
-  "Cantos de Khaire Lyra para cantar, recitar o rezar frente al altar, a solas o en grupo, a capela o con el instrumento que tengas.",
-  "Cada canto puede ser una ofrenda de voz para los dioses, también mientras se hace la libación. Ya los griegos llamaban así a sus poemas: la Ilíada empieza con un «Canta, diosa...».",
-  "Todos tienen la misma forma: una antífona (en griego, «voz que responde») que se canta al principio, entre estrofa y estrofa, y al final. Las melodías llegarán en una edición próxima; mientras tanto, cada canto se puede recitar o cantar con las fórmulas sencillas del capítulo 31, «Cómo recitar y cantar los himnos»."
+  "Estos son cantos de Khaire Lyra para cantar, recitar o rezar ante el altar: a solas o en grupo, sin música o con el instrumento que tengas.",
+  "Cada uno reúne lo mejor de los himnos y las oraciones de este libro sobre un dios o un momento de la vida, con rima asonante (solo riman las vocales), para que se pueda cantar.",
+  "Hay cantos para los dioses y los días del mes, para momentos de la vida y para las grandes fiestas del año.",
+  "Un canto es también una ofrenda: puedes decirlo, por ejemplo, mientras haces la libación.",
+  "Los griegos ya llamaban «canto» a sus poemas: la Ilíada empieza con «Canta, diosa...».",
+  "Todos tienen la misma forma: empiezan con una antífona (en griego, «voz que responde»), que se repite entre estrofa y estrofa y al final.",
+  "Las melodías llegarán en una próxima edición. Mientras tanto, puedes recitarlos o cantarlos con las fórmulas sencillas del capítulo 31, «Cómo recitar y cantar los himnos».",
+  "En la aplicación Jaris, los cantos tienen su propio apartado en el menú, con un modo para cantarlos verso a verso.",
+  "Al final de cada canto, una nota dice de dónde sale cada estrofa, por si quieres ir al original. Los números de verso son los del griego (apéndice A5, «Los textos en griego»). En las traducciones del libro los versos no llevan número, pero cada texto termina con una línea «Referencia» que dice de qué versos sale."
  ],
  "apartados": [
   "Fiestas y ritos",
@@ -1357,7 +1363,7 @@
      "tipo": "estrofa",
      "versos": [
       "Nyx, madre antigua, cúbreme",
-      "con tu manto de estrellas, que no me sienta solo;",
+      "con tu manto de estrellas, que a tu lado reposo;",
       "que la mente se calle y el cuerpo descanse,",
       "que se apague el ruido de todo."
      ]
@@ -2291,5 +2297,5 @@
    "vozGriega": "Χαίρετε"
   }
  ],
- "sobreGriego": "Cada canto va en español y se cierra con una frase corta en griego (\"Χαῖρε\" y el nombre), siempre con su pronunciación y su traducción, para que la pueda decir cualquier helenista. La \"z\" de la pronunciación es como la de \"zapato\" tal como se dice en España (la letra θ), no una \"s\" (capítulo 7); la \"j\", suave, como una \"h\" aspirada (la letra χ)."
+ "sobreGriego": "Cada canto termina con una frase corta en griego («Χαῖρε» y el nombre del dios), con su pronunciación y su traducción, para que cualquiera la pueda decir. En la pronunciación, la «z» suena como en «zapato», tal como se dice en España (es la letra θ), y no como una «s» (capítulo 7). La «j» es suave, como una «h» aspirada (la letra χ)."
 }
