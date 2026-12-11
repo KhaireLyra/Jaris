@@ -2,28 +2,28 @@
  {
   "titulo": "El libro entero, en EPUB",
   "texto": "Para el móvil, la tableta o un lector de libros electrónicos. Es el más cómodo con lector de pantalla.",
-  "bytes": 22472341,
+  "bytes": 22494477,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro.epub",
   "nombre": "Jaris-libro.epub"
  },
  {
   "titulo": "El libro entero, en PDF para leer en pantalla",
   "texto": "Para leerlo en el ordenador o en la tableta.",
-  "bytes": 27006337,
+  "bytes": 27144525,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-para-leer-en-pantalla.pdf",
   "nombre": "Jaris-libro-para-leer-en-pantalla.pdf"
  },
  {
   "titulo": "El libro entero, en PDF para imprimir",
   "texto": "En A4 y a doble cara, para imprimirlo en casa.",
-  "bytes": 41351824,
+  "bytes": 41474990,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-para-imprimir.pdf",
   "nombre": "Jaris-libro-para-imprimir.pdf"
  },
  {
   "titulo": "El libro de bolsillo, en EPUB",
   "texto": "Las oraciones cortas y los ritos de cada día, con los cantos a los dioses al final.",
-  "bytes": 1121788,
+  "bytes": 1121794,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-de-bolsillo.epub",
   "nombre": "Jaris-libro-de-bolsillo.epub"
  },
@@ -37,14 +37,14 @@
  {
   "titulo": "El libro de bolsillo con los cantos, en PDF para imprimir",
   "texto": "Con los cantos a los dioses al final. También se imprime en «Folleto».",
-  "bytes": 465282,
+  "bytes": 465242,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-de-bolsillo-con-los-cantos.pdf",
   "nombre": "Jaris-libro-de-bolsillo-con-los-cantos.pdf"
  },
  {
   "titulo": "Todos los libros juntos, en un ZIP",
   "texto": "Los seis libros de arriba en un solo archivo. En el iPhone se abre tocándolo en la app Archivos; en Android, con Files de Google.",
-  "bytes": 92643885,
+  "bytes": 92927341,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-todos-los-libros.zip",
   "nombre": "Jaris-todos-los-libros.zip"
  }

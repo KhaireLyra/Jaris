@@ -5,7 +5,9 @@
   "Hay cantos para los dioses y los días del mes, para momentos de la vida y para las grandes fiestas del año.",
   "Un canto es también una ofrenda: puedes decirlo, por ejemplo, mientras haces la libación.",
   "Los griegos ya llamaban «canto» a sus poemas: la Ilíada empieza con «Canta, diosa...».",
-  "Todos tienen la misma forma: empiezan con una antífona (en griego, «voz que responde»), que se repite entre estrofa y estrofa y al final.",
+  "Los himnos antiguos no tenían estrofas ni rima: los rapsodas los recitaban canturreando sobre pocas notas, y en los peanes una voz cantaba y el grupo respondía con un estribillo. Estos cantos juntan las dos cosas: estrofas para canturrear y un efimnio para cantar entre todas las voces.",
+  "Van en el orden del mes: primero Hestia, que recibe la primera ofrenda; después, los días del mes, desde la Noumenia hasta el Deipnon; luego, los dioses que no tienen un día del mes ni una gran fiesta en Atenas, en el orden de sus fichas del capítulo 13; después, los momentos de la vida; y al final, las grandes fiestas del año, en el orden del calendario ateniense.",
+  "Todos tienen la misma forma: empiezan con un efimnio (en griego, «lo que se canta sobre el himno»): un estribillo que se repite entre estrofa y estrofa y al final, como en los peanes antiguos, donde una voz cantaba la estrofa y el grupo respondía.",
   "Las melodías llegarán en una próxima edición. Mientras tanto, puedes recitarlos o cantarlos con las fórmulas sencillas del capítulo 31, «Cómo recitar y cantar los himnos».",
   "En la aplicación Jaris, los cantos tienen su propio apartado en el menú, con un modo para cantarlos verso a verso.",
   "Al final de cada canto, una nota dice de dónde sale cada estrofa, por si quieres ir al original. Los números de verso son los del griego (apéndice A5, «Los textos en griego»). En las traducciones del libro los versos no llevan número, pero cada texto termina con una línea «Referencia» que dice de qué versos sale."
@@ -13,140 +15,13 @@
  "apartados": [
   "Fiestas y ritos",
   "Días del mes",
+  "Otros dioses",
   "Momentos de la vida"
  ],
  "salmos": [
   {
    "n": 1,
    "id": "salmo-1",
-   "titulo": "Canto a Atenea",
-   "fuente": "a partir de los himnos homéricos 11 y 28, el himno órfico 32 y el himno de Proclo 7",
-   "himno": {
-    "tipo": "homérico",
-    "n": 11
-   },
-   "himnos": [
-    {
-     "tipo": "homérico",
-     "n": 11
-    },
-    {
-     "tipo": "homérico",
-     "n": 28
-    },
-    {
-     "tipo": "órfico",
-     "n": 32
-    },
-    {
-     "tipo": "de Proclo",
-     "n": 7
-    }
-   ],
-   "cuando": "Para el día 3 de cada mes, las fiestas de Atenea (como las Calquias, a final de Pyanepsion) o cuando se necesite sabiduría y valor.",
-   "apartado": "Días del mes",
-   "dias": [
-    3
-   ],
-   "dioses": [
-    "Atenea"
-   ],
-   "antifona": [
-    "Jaris a ti, Palas Atenea:",
-    "danos sabiduría y valor."
-   ],
-   "partes": [
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Empiezo a cantar a Palas Atenea,",
-      "la de ojos brillantes, sabia y clara;",
-      "recibe con agrado este canto mío,",
-      "que el viento no se lleve mis palabras."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Saltaste de la cabeza de Zeus",
-      "con armas de oro, agitando la lanza;",
-      "tembló el Olimpo, la tierra dio un grito,",
-      "y el Sol paró sus caballos en su marcha."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Tú abriste las puertas de la sabiduría,",
-      "madre de las artes, amiga de quien trabaja;",
-      "pon en nuestras manos tu ingenio y tu arte",
-      "en lo pequeño de cada jornada."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Hiciste brotar el olivo en la colina",
-      "y diste a tu ciudad nombre y templanza;",
-      "guardiana de las ciudades, guarda nuestra tierra",
-      "cuando salimos, cuando volvemos a casa."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Tú, que haces brillar una luz pura,",
-      "da claridad a nuestra mente cansada;",
-      "líbranos de los males, danos la paz,",
-      "salud y abundancia, y una vida en calma."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Salve, diosa, hija de Zeus el de la égida:",
-      "danos buena suerte y alegría en el alma."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    }
-   ],
-   "final": [
-    [
-     "Para cerrar, la forma corta, igual en todos los cantos:",
-     "Χαῖρε, Ἀθηνᾶ (jére, aziná): \"salve, Atenea\"."
-    ],
-    [
-     "Y, si se quiere, el último verso del himno homérico 11 en griego antiguo:",
-     "Χαῖρε, θεά, δὸς δ' ἄμμι τύχην εὐδαιμονίην τε.",
-     "Se pronuncia más o menos: jére, zeá, dos d'ámmi tíjin evdemoníin te.",
-     "Significa: \"Salve, diosa, danos buena suerte y felicidad.\""
-    ],
-    [
-     "De dónde sale cada estrofa: la primera, del himno homérico 28 (versos 1 y 2) y del himno de Proclo 7 (versos 1 a 6). La segunda, el nacimiento de Atenea, del himno homérico 28 (versos 4 a 16). La tercera, del himno órfico 32 (versos 8 y 14) y del de Proclo 7 (versos 7, 19 y 20). La cuarta, el olivo, del himno de Proclo 7 (versos 21 a 26) y del homérico 11. La quinta, del de Proclo 7 (versos 31 a 34) y del órfico 32 (versos 13, 16 y 17). El saludo final, del homérico 11 y del homérico 28 (verso 17). \"La de ojos brillantes\" traduce la palabra griega \"glaukopis\"."
-    ]
-   ],
-   "vozGriega": "Χαίρε, θεά, δος δε άμμι τύχην ευδαιμονίην τε."
-  },
-  {
-   "n": 2,
-   "id": "salmo-2",
    "titulo": "Canto a Hestia",
    "fuente": "a partir de los himnos homéricos 24 y 29 y el himno órfico 84",
    "himno": {
@@ -168,14 +43,14 @@
     }
    ],
    "cuando": "Para cualquier día, al empezar y al terminar una ofrenda, y para pedir calma y protección para el hogar.",
-   "apartado": "Fiestas y ritos",
+   "apartado": "Días del mes",
    "dias": [],
    "dioses": [
     "Hestia"
    ],
    "antifona": [
     "Jaris a ti, Hestia del hogar:",
-    "danos calma y cuida de nosotros."
+    "danos calma y protege esta casa."
    ],
    "partes": [
     {
@@ -184,7 +59,7 @@
       "Hestia, hija del poderoso Crono,",
       "guardiana del centro, llama eterna;",
       "en las casas de dioses y de humanos",
-      "tienes tu sitio para siempre, reina."
+      "tienes tu lugar de honor para siempre, reina."
      ]
     },
     {
@@ -196,7 +71,7 @@
       "Sin ti no se empieza ningún banquete:",
       "a ti la primera y la última ofrenda.",
       "Tú cuidas el fuego del templo de Delfos,",
-      "y de tu pelo el aceite gotea."
+      "y de tus cabellos el aceite gotea."
      ]
     },
     {
@@ -231,7 +106,7 @@
      "versos": [
       "Sonríe y recibe lo que te ofrecemos,",
       "trae salud, calma y una vida buena;",
-      "cuida a la gente que queremos",
+      "cuida a las personas que queremos",
       "y da tu járis a esta canción nuestra."
      ]
     },
@@ -264,126 +139,8 @@
    "vozGriega": "Χαίρε, Εστία"
   },
   {
-   "n": 3,
-   "id": "salmo-3",
-   "titulo": "Canto a Apolo",
-   "fuente": "a partir de los himnos homéricos 21 y 25 y el himno órfico 34",
-   "himno": {
-    "tipo": "homérico",
-    "n": 21
-   },
-   "himnos": [
-    {
-     "tipo": "homérico",
-     "n": 21
-    },
-    {
-     "tipo": "homérico",
-     "n": 25
-    },
-    {
-     "tipo": "órfico",
-     "n": 34
-    }
-   ],
-   "cuando": "Para el día 7 de cada mes, las fiestas de Apolo y antes de hacer música o crear.",
-   "apartado": "Días del mes",
-   "dias": [
-    7
-   ],
-   "dioses": [
-    "Apolo"
-   ],
-   "antifona": [
-    "Jaris a ti, Febo Apolo:",
-    "danos luz, salud e inspiración."
-   ],
-   "partes": [
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Febo Apolo, de cabellos de oro,",
-      "señor del arco y señor de la lira;",
-      "a ti te canta el cisne junto al río,",
-      "batiendo las alas, con voz clara y viva."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Por ti y las Musas hay en la tierra",
-      "cantores, músicos y poesía;",
-      "y a ti el poeta te canta siempre",
-      "el primero y el último cada día."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Tú ves el cielo sin fin desde lo alto,",
-      "la tierra feliz y la noche tranquila;",
-      "tienes el ojo que lo ve todo",
-      "y das tu luz a todo el que te mira."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Tú afinas el cielo como una cítara:",
-      "el invierno, en la nota grave y fría,",
-      "el verano en la aguda, y en el modo dórico",
-      "la flor de primavera, la más querida."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Peán, sanador, que das la prosperidad,",
-      "escucha nuestra voz, que hoy te suplica:",
-      "pon armonía en lo que creamos",
-      "y en el cuerpo, salud y alegría."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    },
-    {
-     "tipo": "estrofa",
-     "versos": [
-      "Salve, señor: con mi canto te busco;",
-      "ven, Febo, y sonríe a nuestra vida."
-     ]
-    },
-    {
-     "tipo": "antifona"
-    }
-   ],
-   "final": [
-    [
-     "Para cerrar, en griego:",
-     "Χαῖρε, ἄναξ (jére, ánax): \"salve, señor\"."
-    ],
-    [
-     "De dónde sale cada estrofa: la primera, del himno homérico 21 (versos 1 y 2) y del órfico 34 (versos 6 y 9). La segunda, del homérico 25 (versos 2 a 5) y del homérico 21 (versos 3 y 4): los cantores empezaban y terminaban con Apolo. La tercera, del órfico 34 (versos 8 y 11 a 15). La cuarta, del órfico 34 (versos 16 a 23): Apolo afina el universo como una lira, la \"música de las esferas\". La quinta, del órfico 34 (versos 1, 2 y 10); \"Peán\" es Apolo como sanador. El saludo final, del homérico 21 (verso 5)."
-    ]
-   ],
-   "vozGriega": "Χαίρε, άναξ"
-  },
-  {
-   "n": 4,
-   "id": "salmo-4",
+   "n": 2,
+   "id": "salmo-2",
    "titulo": "Canto de la Noumenia",
    "fuente": "a partir del himno homérico 32 y los himnos órficos 9, a Selene; 1, a Hécate; y 84, a Hestia",
    "himno": {
@@ -465,7 +222,7 @@
       "Hestia, la primera en cada ofrenda,",
       "enciende de nuevo la llama que nos junta;",
       "que tu fuego nos acompañe todo el mes",
-      "y que en esta casa haya calor y dulzura."
+      "y que esta casa nunca se quede a oscuras."
      ]
     },
     {
@@ -474,10 +231,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Gracias por el mes que se termina,",
+      "Gracias por el mes que ya ha pasado,",
       "por lo que nos dio y por la buena fortuna;",
       "danos fuerza para el mes que empieza,",
-      "ven bondadosa, brillando, doncella pura."
+      "ven, doncella bondadosa, de luz pura."
      ]
     },
     {
@@ -486,7 +243,7 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Salve, reina de blancos brazos, Selene divina,",
+      "Salve, diosa de blancos brazos, Selene brillante,",
       "benévola, de hermosas trenzas: salve, luna."
      ]
     },
@@ -504,6 +261,245 @@
     ]
    ],
    "vozGriega": "Χαίρε, Σελήνη"
+  },
+  {
+   "n": 3,
+   "id": "salmo-3",
+   "titulo": "Canto al Agathos Daimon",
+   "fuente": "a partir del himno órfico 73 y del rito del día 2",
+   "himno": {
+    "tipo": "órfico",
+    "n": 73
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 73
+    }
+   ],
+   "cuando": "Para el día 2 de cada mes, con la libación al buen espíritu de la casa, y para dar gracias por la buena suerte.",
+   "apartado": "Días del mes",
+   "dias": [
+    2
+   ],
+   "dioses": [],
+   "antifona": [
+    "Jaris a ti, buen espíritu de la casa:",
+    "que no nos falte la buena fortuna."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Agathos Daimon, buen espíritu,",
+      "compañero de la Buena Fortuna, te llamo;",
+      "guía de esta casa, acércate:",
+      "te saludo con la copa en la mano."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Vierto para ti lo mejor de mi mesa,",
+      "el primer sorbo, como en los banquetes de antaño;",
+      "tú que entras rebosante en una casa",
+      "y das la riqueza a quien vive a tu lado."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "En tus manos están las llaves",
+      "de la alegría y la pena, de todo lo humano;",
+      "aparta de esta casa las lágrimas,",
+      "y lo que hace daño, que pase de largo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Gracias por la suerte de este mes,",
+      "por la comida en la mesa, por cada regalo;",
+      "que nos siga acompañando la buena fortuna",
+      "en la salud, en la casa y en todo el año."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Buen espíritu, quédate a nuestro lado,",
+      "guarda a la familia y a quienes hemos amado;",
+      "y que el final de la vida, cuando llegue,",
+      "llegue en paz, sereno y sin sobresalto."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, buen espíritu, salve, Buena Fortuna:",
+      "que esta casa siga en vuestras manos."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἀγαθὲ Δαῖμον (jére, agazé démon): \"salve, buen espíritu\"."
+    ],
+    [
+     "Nota: \"Agathos Daimon\" se dice \"agazós démon\"; al hablarle directamente, en griego cambia a \"agazé démon\", como \"Ártemis\" pasa a \"Ártemi\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el canto sigue el rito del día 2 (rito 6): la primera estrofa es la llamada (paso 3) con el verso 1 del himno órfico 73; la segunda, la libación (paso 5) con el verso 4 del órfico, \"das la riqueza cuando entras rebosante en una casa\"; la tercera, los versos 6 a 8 del órfico, \"en ti están las llaves de la pena y de la alegría\"; la cuarta, las gracias por la suerte del mes (paso 6); la quinta, el verso 9 del órfico; y el saludo final, el cierre del rito (paso 7). Se puede cantar mientras se hace el rito."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Αγαθέ Δαίμον"
+  },
+  {
+   "n": 4,
+   "id": "salmo-4",
+   "titulo": "Canto a Atenea",
+   "fuente": "a partir de los himnos homéricos 11 y 28, el himno órfico 32 y el himno de Proclo 7",
+   "himno": {
+    "tipo": "homérico",
+    "n": 11
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 11
+    },
+    {
+     "tipo": "homérico",
+     "n": 28
+    },
+    {
+     "tipo": "órfico",
+     "n": 32
+    },
+    {
+     "tipo": "de Proclo",
+     "n": 7
+    }
+   ],
+   "cuando": "Para el día 3 de cada mes, las fiestas de Atenea (como las Calquias, a final de Pyanepsion) o cuando se necesite sabiduría y valor.",
+   "apartado": "Días del mes",
+   "dias": [
+    3
+   ],
+   "dioses": [
+    "Atenea"
+   ],
+   "antifona": [
+    "Jaris a ti, Palas Atenea:",
+    "danos sabiduría y valor."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Empiezo a cantar a Palas Atenea,",
+      "la de ojos brillantes, sabia y sensata;",
+      "recibe con agrado este canto mío,",
+      "que el viento no se lleve mis palabras."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Saltaste de la cabeza de Zeus",
+      "con armas de oro, agitando la lanza;",
+      "tembló el Olimpo, la tierra dio un grito,",
+      "y el Sol detuvo sus caballos en plena marcha."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú abriste las puertas de la sabiduría,",
+      "madre de las artes, amiga de quien trabaja;",
+      "pon en nuestras manos tu ingenio y tu oficio",
+      "en lo pequeño de cada jornada."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hiciste brotar el olivo en la colina",
+      "y a tu ciudad le diste tu nombre y su fama;",
+      "protectora de ciudades, guarda nuestra tierra",
+      "cuando salimos, cuando volvemos a casa."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú, que haces brillar una luz pura,",
+      "da claridad a nuestra mente cansada;",
+      "líbranos de los males, danos la paz,",
+      "salud y abundancia, y una vida en calma."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, diosa, hija de Zeus el de la égida:",
+      "danos buena suerte y alegría en el alma."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, la forma corta, igual en todos los cantos:",
+     "Χαῖρε, Ἀθηνᾶ (jére, aziná): \"salve, Atenea\"."
+    ],
+    [
+     "Y, si se quiere, el último verso del himno homérico 11 en griego antiguo:",
+     "Χαῖρε, θεά, δὸς δ' ἄμμι τύχην εὐδαιμονίην τε.",
+     "Se pronuncia más o menos: jére, zeá, dos d'ámmi tíjin evdemoníin te.",
+     "Significa: \"Salve, diosa, danos buena suerte y felicidad.\""
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del himno homérico 28 (versos 1 y 2) y del himno de Proclo 7 (versos 1 a 6). La segunda, el nacimiento de Atenea, del himno homérico 28 (versos 4 a 16). La tercera, del himno órfico 32 (versos 8 y 14) y del de Proclo 7 (versos 7, 19 y 20). La cuarta, el olivo, del himno de Proclo 7 (versos 21 a 26) y del homérico 11. La quinta, del de Proclo 7 (versos 31 a 34) y del órfico 32 (versos 13, 16 y 17). El saludo final, del homérico 11 y del homérico 28 (verso 17). \"La de ojos brillantes\" traduce la palabra griega \"glaukopis\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, θεά, δος δε άμμι τύχην ευδαιμονίην τε."
   },
   {
    "n": 5,
@@ -570,8 +566,8 @@
      "versos": [
       "Enodios, señor de los que viajan,",
       "Propileo, que guardas la puerta y el camino;",
-      "cuando salimos, ven con nosotros,",
-      "y al volver, tráenos a casa tranquilos."
+      "cuando salimos, camina a nuestro lado,",
+      "y al volver, tráenos a casa sin peligro."
      ]
     },
     {
@@ -583,7 +579,7 @@
       "Tú llevas en la mano la vara de la paz,",
       "ayudas en las tareas y en el oficio;",
       "en los días difíciles, en las necesidades,",
-      "estás al lado de quien se siente perdido."
+      "le das la mano a quien te pide auxilio."
      ]
     },
     {
@@ -614,8 +610,7 @@
    ],
    "final": [
     [
-     "Títulos: Logios, \"el de la palabra\"; Eriunio, \"el que trae beneficios\"; Enodios, \"el de los caminos\";",
-     "Propileo, \"el de la entrada\"; Psicopompo, \"el que guía las almas\"."
+     "Títulos: Logios, \"el de la palabra\"; Eriunio, \"el que trae beneficios\"; Enodios, \"el de los caminos\"; Propileo, \"el de la entrada\"; Psicopompo, \"el que guía las almas\"."
     ],
     [
      "Para cerrar, en griego:",
@@ -630,6 +625,356 @@
   {
    "n": 6,
    "id": "salmo-6",
+   "titulo": "Canto a Afrodita",
+   "fuente": "a partir de los himnos homéricos 6 y 10, el himno órfico 55 y el himno 2 de Proclo",
+   "himno": {
+    "tipo": "homérico",
+    "n": 6
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 6
+    },
+    {
+     "tipo": "homérico",
+     "n": 10
+    },
+    {
+     "tipo": "órfico",
+     "n": 55
+    },
+    {
+     "tipo": "órfico",
+     "n": 2
+    }
+   ],
+   "cuando": "Para el día 4 de cada mes y las Afrodisias; en las bodas; para pedir por el amor de pareja, de familia y de amistad, para hacer las paces y para aprender a cuidarse.",
+   "apartado": "Días del mes",
+   "dias": [
+    4
+   ],
+   "dioses": [
+    "Afrodita"
+   ],
+   "antifona": [
+    "Jaris a ti, Afrodita, la que ama la sonrisa:",
+    "llena de amor y de belleza nuestra vida."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Naciste de la espuma, y el viento del oeste",
+      "te llevó sobre las olas hasta Chipre, a la orilla;",
+      "allí las Horas te vistieron con ropas inmortales",
+      "y pusieron una corona de oro en tu cabeza divina."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "De ti nace el amor que nos acerca a los dioses",
+      "y el que nos hace amar la tierra que nos cobija;",
+      "de ti, el que une a las parejas y a las familias,",
+      "y el de la amistad, que nos cuida y nos anima."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te alegras con las fiestas y las veladas,",
+      "y das gracia y encanto a quien te lo pida;",
+      "pon en mi voz un canto que enamore,",
+      "y que haya belleza en todo lo que diga."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Enséñame a quererme y a cuidarme,",
+      "a crear belleza y a encontrarla escondida;",
+      "tú, que alejas la vejez, guarda joven el corazón,",
+      "y que el paso de los años no apague mi alegría."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Madre de Eros, el amor con alas,",
+      "haz que la armonía pueda más que la ira;",
+      "te ofrezco rosas, mirto y perfume,",
+      "y todo el amor que siento, sin medida."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, diosa celeste, nacida en Chipre:",
+      "me acordaré de ti en mis cantos cada día."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἀφροδίτη (jére, afrodíti): \"salve, Afrodita\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, de su epíteto Philommeides, \"la que ama la sonrisa\" (ficha de Afrodita, capítulo 13, y órfico 55, verso 1). La primera, del himno homérico 6 (versos 1 a 8): el soplo del Céfiro la lleva sobre las olas, \"en la espuma\", hasta Chipre, y las Horas la visten \"con ropas inmortales\" y le ponen \"una corona bien labrada, hermosa, de oro\". La segunda, del himno 2 de Proclo (versos 3 a 12), que habla de tres clases de amor que nacen de Afrodita: el que lleva a las almas hacia lo divino, el que nos hace amar la vida en la tierra y el de la pareja y la familia; el amor de la amistad es composición de esta antología. La tercera, del órfico 55 (versos 2, 8 y 9): \"amiga de las veladas\", \"que te alegras en las fiestas\", \"reina que das la gracia\"; y del homérico 10 (versos 2, 3 y 5): \"dame un canto que enamore\". La cuarta, de sus ofrendas de hoy, \"cuidarse, hacer algo bello\" (ficha de Afrodita), y de Afrodita Ambologera, \"la que aleja la vejez\", que tenía una estatua en Esparta (Pausanias 3.18.1); lo demás es composición de esta antología. La quinta, de Eros, hijo de Afrodita según muchos poetas antiguos (en la Teogonía de Hesíodo, en cambio, Eros es uno de los primeros dioses, anterior a ella, versos 116 a 122); de la armonía, que es también el nombre de su hija Harmonía (Teogonía 933-937); y de sus ofrendas (rosas, mirto, perfumes; ficha de Afrodita). El saludo final, de sus epítetos Ourania, \"la celeste\", y Kyprogenes, \"nacida en Chipre\", y del final del homérico 10: \"Y yo me acordaré de ti también en otro canto\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Αφροδίτη"
+  },
+  {
+   "n": 7,
+   "id": "salmo-7",
+   "titulo": "Canto a Eros",
+   "fuente": "a partir del himno órfico 58, el mito de Eros y Psique y el Banquete de Platón",
+   "himno": {
+    "tipo": "órfico",
+    "n": 58
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 58
+    }
+   ],
+   "cuando": "Para el día 4 de cada mes, junto a Afrodita; al empezar una relación, para pedir un amor sano y sincero, y con flores, poemas o música.",
+   "apartado": "Días del mes",
+   "dias": [
+    4
+   ],
+   "dioses": [
+    "Afrodita",
+    "Eros"
+   ],
+   "antifona": [
+    "Jaris a ti, Eros, hijo de Afrodita:",
+    "que tu flecha nos traiga un amor que no hiera."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Joven alado, de carrera de fuego,",
+      "llevas flechas de oro, que enamoran, y de plomo, que alejan;",
+      "juegas con dioses y mortales,",
+      "y nadie se te resiste en el cielo ni en la tierra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tienes las llaves de todo lo que existe;",
+      "llevas el timón de la vida, que por ti se renueva;",
+      "tú unes lo que estaba separado:",
+      "haces que dos almas se encuentren y se quieran."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te enamoraste de Psique, que en griego es «el alma»;",
+      "os separasteis, y ella superó cada prueba",
+      "hasta encontrarte de nuevo; Zeus la hizo diosa,",
+      "y desde entonces la unión del amor y el alma es eterna."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Dame un amor sano, que cuide y que acompañe;",
+      "aparta de mí el deseo que hace daño y nada respeta;",
+      "enséñame a encontrar lo bello en cada persona",
+      "y, a través de ello, la belleza verdadera."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco una rosa, un poema y una canción,",
+      "el día cuatro, junto a tu madre, en la misma ofrenda;",
+      "te pido por cada amor que empieza:",
+      "que sea de verdad, que dure y que crezca."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Eros, grande y puro:",
+      "acompáñame siempre con una intención sincera."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἔρως (jére, éros): \"salve, Eros\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio y todo el canto siguen a los poetas que hacen a Eros hijo de Afrodita (en la Teogonía de Hesíodo, en cambio, es uno de los primeros dioses, nacido al principio del mundo, versos 116 a 122; ficha de Eros, capítulo 13). La primera, del órfico 58 (versos 2 y 3): \"fuerte con el arco, alado, de carrera de fuego\", \"que juega con los dioses y con los hombres mortales\"; y de las Metamorfosis del poeta latino Ovidio (1.468-471, el mito de Apolo y Dafne): Eros tiene dos clases de flechas, las de oro, afiladas, que hacen enamorarse, y las de plomo, sin punta, que hacen huir del amor. La segunda, del órfico 58 (versos 4 a 8): \"que tienes las llaves de todo: del éter del cielo, del mar, de la tierra\", \"porque solo tú gobiernas el timón de todas estas cosas\"; unir lo separado es la idea de Hesíodo, para quien Eros es la fuerza que une todas las cosas. La tercera, del mito de Eros y Psique (capítulo 22, \"Mitos (tercera parte)\"), que cuenta el escritor latino Apuleyo: Psique, cuyo nombre significa \"alma\", pierde a Eros, supera las pruebas de Afrodita, lo encuentra de nuevo, y Zeus la hace inmortal. La cuarta, del órfico 58 (versos 9 y 10): \"acompaña a los iniciados con pensamientos puros, y aparta de ellos los impulsos malos y fuera de lugar\"; y del Banquete de Platón, donde Eros es el deseo que lleva al alma desde lo bello hasta la belleza misma. La quinta, de sus ofrendas (flores, poemas, música) y del día 4 de cada mes, en que se le honra junto a Afrodita (ficha de Eros). El saludo final, del órfico 58 (verso 1): \"invoco al grande, al puro\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Έρως"
+  },
+  {
+   "n": 8,
+   "id": "salmo-8",
+   "titulo": "Canto a Heracles",
+   "fuente": "a partir del himno homérico 15 y el himno órfico 12",
+   "himno": {
+    "tipo": "homérico",
+    "n": 15
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 15
+    },
+    {
+     "tipo": "órfico",
+     "n": 12
+    }
+   ],
+   "cuando": "Para el día 4 de cada mes, junto a Hermes, Afrodita y Eros; ante una prueba larga o difícil, al hacer ejercicio o deporte, y para proteger la casa.",
+   "apartado": "Días del mes",
+   "dias": [
+    4
+   ],
+   "dioses": [
+    "Afrodita",
+    "Hermes",
+    "Eros",
+    "Heracles"
+   ],
+   "antifona": [
+    "Jaris a ti, Heracles, héroe y dios:",
+    "dame fuerza para cada prueba."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tu madre fue una mortal, Alcmena,",
+      "y tu padre, Zeus; naciste en Tebas;",
+      "los romanos te llamaron Hércules,",
+      "pero tu nombre griego quiere decir «gloria de Hera»."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Recorriste la tierra y el mar",
+      "cumpliendo doce trabajos, y pasaste muchas penas;",
+      "pero no te rendiste: los hiciste uno a uno,",
+      "con paciencia, con valor y con fuerza."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Al final subiste al Olimpo y te hiciste dios,",
+      "y ahora vives feliz con Hebe, la Juventud, tu compañera;",
+      "fuiste mortal y llegaste tan alto",
+      "que nos recuerdas que el esfuerzo lleva hasta las estrellas."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando tenga por delante algo largo y difícil,",
+      "ayúdame a ir paso a paso, sin pensar en todo lo que queda;",
+      "y cuando me canse y quiera dejarlo,",
+      "recuérdame que tú también te cansaste, y que la meta se acerca."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "En la entrada de las casas se escribía tu nombre:",
+      "«Aquí vive Heracles: que no entre ningún mal por esta puerta»;",
+      "te ofrezco incienso y nueces: guarda mi hogar",
+      "y aleja de él la enfermedad y la tristeza."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Heracles, el de la bella victoria:",
+      "danos virtud y una vida plena."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἡράκλεις (jére, iráklis): \"salve, Heracles\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, de Píndaro, que lo llama \"héroe dios\" (Nemea 3.22), porque recibía culto como héroe y como dios a la vez (ficha de Heracles, capítulo 13). La primera, del himno homérico 15 (versos 1 a 3): \"Alcmena lo dio a luz en Tebas, tras unirse con el hijo de Crono\"; su nombre, Herakles, significa \"gloria de Hera\"; Hércules es su nombre latino. La segunda, del homérico 15 (versos 4 a 6): \"por la tierra inmensa y por el mar anduvo errante cumpliendo los encargos del rey Euristeo, y sufrió muchas penas\"; y de la ficha: era el modelo del esfuerzo, el que supera las pruebas una a una. La tercera, del homérico 15 (versos 7 y 8): \"ahora vive feliz en la hermosa morada del Olimpo nevado, y tiene por esposa a Hebe\" (la Juventud); lo de llegar hasta las estrellas es composición de esta antología. La cuarta es composición de esta antología, a partir de la ficha: rezarle para tener fuerza ante las dificultades, superando los obstáculos uno a uno. La quinta, de la ficha: en la puerta de las casas se escribía \"Aquí vive el glorioso Heracles, hijo de Zeus; que no entre ningún mal\"; de sus ofrendas según Labrys (nueces, incienso), y del órfico 12 (versos 14 y 15): \"ven trayendo todos los remedios contra las enfermedades, expulsa las desgracias\". El saludo final, de su epíteto Kallinikos, \"el de la bella victoria\", y del homérico 15 (verso 9): \"danos virtud y prosperidad\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ηράκλεις"
+  },
+  {
+   "n": 9,
+   "id": "salmo-9",
    "titulo": "Canto a Ártemis",
    "fuente": "a partir de los himnos homéricos 9 y 27 y el himno órfico 36",
    "himno": {
@@ -660,7 +1005,7 @@
    ],
    "antifona": [
     "Jaris a ti, Ártemis cazadora:",
-    "danos fuerza y cuida de los más pequeños."
+    "danos fuerza y cuida de lo pequeño."
    ],
    "partes": [
     {
@@ -691,7 +1036,7 @@
      "tipo": "estrofa",
      "versos": [
       "Protectora de los partos, ayuda a las madres,",
-      "tú que crías a los jóvenes hasta hacerlos mayores;",
+      "tú que acompañas a las criaturas mientras se hacen mayores;",
       "cuida de los niños y de las niñas,",
       "de los bebés, que aún no andan ni corren."
      ]
@@ -714,7 +1059,7 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Ven, diosa salvadora, amiga de todos,",
+      "Ven, diosa salvadora, amiga de quien te llama,",
       "con los frutos de la tierra y sus dones;",
       "danos paz y salud, y llévate las penas",
       "y los dolores a lo alto de los montes."
@@ -726,8 +1071,8 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Salve, Ártemis, a ti te canto la primera,",
-      "y contigo saludo a todas las diosas."
+      "Salve, Ártemis, y salve a todas las diosas:",
+      "contigo empiezo mis oraciones."
      ]
     },
     {
@@ -749,38 +1094,48 @@
    "vozGriega": "Χαίρε, Άρτεμι"
   },
   {
-   "n": 7,
-   "id": "salmo-7",
-   "titulo": "Canto al Agathos Daimon",
-   "fuente": "a partir del himno órfico 73 y del rito del día 2",
+   "n": 10,
+   "id": "salmo-10",
+   "titulo": "Canto a Apolo",
+   "fuente": "a partir de los himnos homéricos 21 y 25 y el himno órfico 34",
    "himno": {
-    "tipo": "órfico",
-    "n": 73
+    "tipo": "homérico",
+    "n": 21
    },
    "himnos": [
     {
+     "tipo": "homérico",
+     "n": 21
+    },
+    {
+     "tipo": "homérico",
+     "n": 25
+    },
+    {
      "tipo": "órfico",
-     "n": 73
+     "n": 34
     }
    ],
-   "cuando": "Para el día 2 de cada mes, con la libación al buen espíritu de la casa, y para dar gracias por la buena suerte.",
+   "cuando": "Para el día 7 de cada mes, las fiestas de Apolo y antes de hacer música o crear.",
    "apartado": "Días del mes",
    "dias": [
-    2
+    7
    ],
-   "dioses": [],
+   "dioses": [
+    "Apolo"
+   ],
    "antifona": [
-    "Jaris a ti, buen espíritu de la casa:",
-    "que no nos falte la buena fortuna."
+    "Jaris a ti, Febo Apolo:",
+    "danos luz, salud e inspiración."
    ],
    "partes": [
     {
      "tipo": "estrofa",
      "versos": [
-      "Agathos Daimon, buen espíritu,",
-      "compañero de la Buena Fortuna, te llamo;",
-      "guía de esta casa, acércate:",
-      "te saludo con el vaso en la mano."
+      "Febo Apolo, de cabellos de oro,",
+      "señor del arco y señor de la lira;",
+      "a ti te canta el cisne junto al río,",
+      "batiendo las alas, con voz clara y viva."
      ]
     },
     {
@@ -789,10 +1144,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Vierto para ti lo mejor de mi mesa,",
-      "el primer sorbo, como en los banquetes de antaño;",
-      "tú que entras rebosante en una casa",
-      "y das la riqueza a quien vive a tu lado."
+      "Por ti y las Musas hay en la tierra",
+      "el canto, la música y la poesía;",
+      "y quien hace versos te nombra siempre",
+      "el primero y el último cada día."
      ]
     },
     {
@@ -801,10 +1156,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "En tus manos están las llaves",
-      "de la alegría y la pena, de todo lo humano;",
-      "aleja las penas que nos hacen llorar,",
-      "y lo que hace daño, que pase de largo."
+      "Tú ves el cielo sin fin desde lo alto,",
+      "la tierra feliz y la noche tranquila;",
+      "tienes el ojo que lo ve todo",
+      "y das tu luz a cualquiera que te mira."
      ]
     },
     {
@@ -813,10 +1168,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Gracias por la suerte de este mes,",
-      "por la comida en la mesa, por cada regalo;",
-      "que siga la buena fortuna con nosotros",
-      "en la salud, en la casa y en todo el año."
+      "Tú afinas el cielo como una cítara:",
+      "el invierno, en la nota grave y fría,",
+      "el verano, en la aguda, y en el modo dórico",
+      "la flor de primavera, la más querida."
      ]
     },
     {
@@ -825,10 +1180,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Buen espíritu, quédate con nosotros,",
-      "guarda a la familia y a los que hemos amado;",
-      "y que el final de la vida, cuando llegue,",
-      "llegue en paz, sereno y sin sobresalto."
+      "Peán, sanador, que das prosperidad,",
+      "escucha nuestra voz, que hoy te suplica:",
+      "pon armonía en lo que creamos",
+      "y en el cuerpo, salud y alegría."
      ]
     },
     {
@@ -837,8 +1192,8 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Salve, buen espíritu, salve, Buena Fortuna:",
-      "que esta casa siga en tus manos."
+      "Salve, señor: con mi canto te busco;",
+      "ven, Febo, y sonríe a nuestra vida."
      ]
     },
     {
@@ -848,20 +1203,17 @@
    "final": [
     [
      "Para cerrar, en griego:",
-     "Χαῖρε, Ἀγαθὲ Δαῖμον (jére, agazé démon): \"salve, buen espíritu\"."
+     "Χαῖρε, ἄναξ (jére, ánax): \"salve, señor\"."
     ],
     [
-     "Nota: \"Agathos Daimon\" se dice \"agazós démon\"; al hablarle directamente, en griego cambia a \"agazé démon\", como \"Ártemis\" pasa a \"Ártemi\"."
-    ],
-    [
-     "De dónde sale cada estrofa: el canto sigue el rito del día 2 (rito 6): la primera estrofa es la llamada (paso 3) con el verso 1 del himno órfico 73; la segunda, la libación (paso 5) con el verso 4 del órfico, \"das la riqueza cuando entras rebosante en una casa\"; la tercera, los versos 6 a 8 del órfico, \"en ti están las llaves de la pena y de la alegría\"; la cuarta, las gracias por la suerte del mes (paso 6); la quinta, el verso 9 del órfico; y el saludo final, el cierre del rito (paso 7). Se puede cantar mientras se hace el rito."
+     "De dónde sale cada estrofa: la primera, del himno homérico 21 (versos 1 y 2) y del órfico 34 (versos 6 y 9). La segunda, del homérico 25 (versos 2 a 5) y del homérico 21 (versos 3 y 4): los cantores empezaban y terminaban con Apolo. La tercera, del órfico 34 (versos 8 y 11 a 15). La cuarta, del órfico 34 (versos 16 a 23): Apolo afina el universo como una lira, la \"música de las esferas\". La quinta, del órfico 34 (versos 1, 2 y 10); \"Peán\" es Apolo como sanador. El saludo final, del homérico 21 (verso 5)."
     ]
    ],
-   "vozGriega": "Χαίρε, Αγαθέ Δαίμον"
+   "vozGriega": "Χαίρε, άναξ"
   },
   {
-   "n": 8,
-   "id": "salmo-8",
+   "n": 11,
+   "id": "salmo-11",
    "titulo": "Canto a Poseidón",
    "fuente": "a partir del himno homérico 22 y el himno órfico 17",
    "himno": {
@@ -918,9 +1270,9 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Habitas los cimientos del mar profundo,",
-      "tu voz es el ruido grave del agua que choca;",
-      "te alegras con los peces y los animales,",
+      "Habitas en lo más hondo del mar,",
+      "tu voz es el rugido del agua que choca;",
+      "te alegras con los peces y los delfines,",
       "y con el viento salado que silba en la roca."
      ]
     },
@@ -930,10 +1282,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Ayuda a los que navegan, dios feliz,",
+      "Ayuda a quien navega, dios feliz,",
       "a quien viaja lejos, a quien espera en la costa;",
       "sostén los cimientos de la tierra firme:",
-      "que cuando tiemble, no se rompa."
+      "que, cuando tiemble, ni una casa se rompa."
      ]
     },
     {
@@ -945,7 +1297,7 @@
       "Trae la paz, la salud y la prosperidad,",
       "como el mar en calma cuando el sol se asoma;",
       "y a quien tenga revuelto el corazón,",
-      "dale un mar tranquilo y una brisa que lo arropa."
+      "dale un mar tranquilo y una brisa que arropa."
      ]
     },
     {
@@ -974,8 +1326,122 @@
    "vozGriega": "Χαίρε, Πόσειδον"
   },
   {
-   "n": 9,
-   "id": "salmo-9",
+   "n": 12,
+   "id": "salmo-12",
+   "titulo": "Canto a Rea",
+   "fuente": "a partir de la Teogonía de Hesíodo, el himno 1 de Calímaco y los himnos homérico 14 y órfico 14",
+   "himno": {
+    "tipo": "homérico",
+    "n": 14
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 14
+    },
+    {
+     "tipo": "órfico",
+     "n": 14
+    }
+   ],
+   "cuando": "Para el día 9 de cada mes, en momentos de miedo o de fragilidad, por los niños y por quien los cuida.",
+   "apartado": "Días del mes",
+   "dias": [
+    9
+   ],
+   "dioses": [
+    "Rea"
+   ],
+   "antifona": [
+    "Jaris a ti, Rea, madre que protege:",
+    "guárdanos en tus brazos, en lugar seguro."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Madre de los dioses y de los mortales,",
+      "tú escondes lo pequeño como un tesoro oculto;",
+      "cuando todo da miedo y nada se sostiene,",
+      "tus brazos son el primer refugio."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando nació Zeus, su padre quería tragárselo,",
+      "y tú le diste una piedra envuelta en pañales, con disimulo;",
+      "después llevaste al niño, de noche, a una cueva de Creta,",
+      "y allí lo escondiste, en lo más profundo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "A la entrada de la cueva bailaban los Curetes,",
+      "golpeando con las lanzas sus escudos;",
+      "así, cuando el niño lloraba, nadie lo oía:",
+      "el ruido del bronce era su arrullo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando me sienta frágil y tenga miedo,",
+      "guárdame como guardaste a tu hijo, cuando el camino se hace duro;",
+      "pon tu música entre el miedo y yo,",
+      "y que el ruido de fuera se vuelva un susurro."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuida de los niños y de quien los cría,",
+      "de quien acoge a un niño que no es suyo;",
+      "te ofrezco hierbas aromáticas y el sonido de un tambor,",
+      "y te pido para esta casa paz y un buen futuro."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Rea, madre de los dioses:",
+      "contigo saludo a todas las diosas del mundo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ῥέα (jére, réa): \"salve, Rea\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del órfico 14 (verso 9), \"madre de los dioses y de los hombres mortales\", y del homérico 14 (verso 2); lo del refugio es composición de esta antología. La segunda, de la Teogonía de Hesíodo (versos 467 a 491): Crono se tragaba a sus hijos para que no le quitaran el poder; cuando nació Zeus, Rea lo llevó de noche a una cueva de Creta y a Crono le dio una piedra envuelta en pañales (el órfico 14, verso 8, la llama \"salvadora con engaño\"). La tercera, del himno 1 de Calímaco, a Zeus: \"los Curetes bailaron a tu alrededor la danza de las armas, golpeando los escudos, para que Crono oyera el ruido del bronce y no tu llanto de niño\". La cuarta es composición de esta antología, a partir de la tercera. La quinta, del homérico 14 (verso 3), \"a quien agrada el ruido de los tambores\", de su ofrenda aromática (hierbas aromáticas, órfico 14) y del órfico 14 (verso 13), \"trayendo la paz con riquezas felices\". El saludo final, del homérico 14 (verso 6): \"Salve, pues, con mi canto, y contigo todas las diosas\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ρέα"
+  },
+  {
+   "n": 13,
+   "id": "salmo-13",
    "titulo": "Canto a las Musas",
    "fuente": "a partir del himno homérico 25, los himnos órficos 76 y 77 y el himno de Proclo 3",
    "himno": {
@@ -1016,10 +1482,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Empiece yo por las Musas, por Apolo y por Zeus,",
-      "hijas de Mnemósine, la que guarda el recuerdo;",
-      "por vosotras hay en la tierra cantores,",
-      "y de su boca fluye un canto tierno."
+      "Empiezo por las Musas, por Apolo y por Zeus;",
+      "vosotras, hijas de Mnemósine, que guarda el recuerdo;",
+      "por vosotras hay en la tierra quien hace versos,",
+      "y de su boca el canto fluye sereno."
      ]
     },
     {
@@ -1041,7 +1507,7 @@
      "tipo": "estrofa",
      "versos": [
       "Nodrizas del alma, que enseñáis a pensar bien,",
-      "maestras de lo que aprendo y lo que leo;",
+      "maestras de lo que estudio y lo que leo;",
       "que la memoria me guarde lo aprendido",
       "y el olvido no se lleve lo que tengo dentro."
      ]
@@ -1054,7 +1520,7 @@
      "versos": [
       "Calmad mi corazón cuando tiene miedo,",
       "llenadme de entusiasmo y de buen consejo;",
-      "cargadme con la miel de vuestros panales",
+      "dadme la miel de vuestros panales",
       "y llevad mi alma errante a la luz de nuevo."
      ]
     },
@@ -1066,7 +1532,7 @@
      "versos": [
       "Venid, diosas, cuando aprendo y cuando escribo,",
       "cuando toco música o cuando creo;",
-      "feliz aquel a quien vosotras amáis:",
+      "feliz quien recibe vuestro amor:",
       "su voz suena clara y llega lejos."
      ]
     },
@@ -1096,8 +1562,241 @@
    "vozGriega": "Χαίρετε, Μούσαι"
   },
   {
-   "n": 10,
-   "id": "salmo-10",
+   "n": 14,
+   "id": "salmo-14",
+   "titulo": "Canto a Helios",
+   "fuente": "a partir del himno homérico 31, el himno órfico 8 y el himno 1 de Proclo",
+   "himno": {
+    "tipo": "homérico",
+    "n": 31
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 31
+    },
+    {
+     "tipo": "órfico",
+     "n": 8
+    },
+    {
+     "tipo": "órfico",
+     "n": 1
+    }
+   ],
+   "cuando": "Para el día 9 de cada mes, al amanecer, en la Heliogenna (solsticio de invierno, rito 39) y para pedir luz y salud o ser fiel a la palabra dada.",
+   "apartado": "Días del mes",
+   "dias": [
+    9
+   ],
+   "dioses": [
+    "Helios"
+   ],
+   "antifona": [
+    "Jaris a ti, Helios, luz del cielo:",
+    "con cada amanecer nos traes la vida de nuevo."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hijo de Hiperión, hermano de Eos y de Selene,",
+      "tú alumbras a los mortales y a los dioses eternos;",
+      "subes a tu carro, coronado de rayos,",
+      "y tu manto fino ondea con el viento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando llegas nace el día; cuando te vas, la noche;",
+      "contigo vuelven las estaciones y pasa el tiempo;",
+      "nunca te cansas de hacer tu camino,",
+      "y cada tarde el Océano te recibe en silencio."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Nada se te esconde de lo que pasa en la tierra,",
+      "y por eso eres testigo de los juramentos;",
+      "ayúdame a cumplir siempre lo que prometo",
+      "y a obrar con justicia y con el corazón sincero."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Llena mi alma de una luz limpia y clara,",
+      "dame salud para el cuerpo y paz por dentro;",
+      "y si el destino me trae algo malo,",
+      "apártalo de mi camino y llévatelo lejos."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "En la noche más larga dejamos una vela encendida,",
+      "porque desde ese día tu luz vuelve a crecer en pleno invierno;",
+      "y cada mañana, al despertar, te saludo",
+      "y te doy las gracias por la vida que traes con tu fuego."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Helios, Titán de riendas de oro:",
+      "dame una vida feliz y un corazón contento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἥλιε (jére, ílie): \"salve, Helios\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del himno homérico 31 (versos 1 a 14): hijo de Hiperión, hermano de Eos y de Selene, \"alumbra a los mortales y a los dioses inmortales subido en su carro\", con rayos brillantes y \"un manto de tejido fino, que ondea con el soplo de los vientos\". La segunda, del órfico 8 (versos 4, 5 y 13): \"engendras a tu derecha la aurora y a tu izquierda la noche\", \"que mezclas las estaciones\", \"padre del tiempo\"; y del homérico 31 (versos 7 y 15 a 17): Helios \"incansable\", que al final del día lleva sus caballos hacia el Océano. La tercera, de la Ilíada (3.277), donde se pone por testigo de un juramento a Helios, \"que todo lo ves y todo lo oyes\", y del órfico 8 (versos 16 a 18): \"ojo de la justicia\", \"guardián de la fidelidad\". La cuarta, del himno 1 de Proclo (versos 35 a 42 y 48 a 50): \"da a mi alma una luz pura\", \"da a mi cuerpo una salud plena\" y, si las Moiras traen \"algo funesto, apártalo tú\". La quinta, de la Heliogenna, la fiesta moderna del solsticio de invierno (capítulos 8 y 11, rito 39: \"Helios, que vuelves a crecer\", con una luz eléctrica encendida toda la noche más larga del año), y del saludo al sol al amanecer (ficha de Helios y Selene, capítulo 13); es composición de esta antología. El saludo final, del himno 1 de Proclo (verso 1), \"Titán de riendas de oro\", y del homérico 31 (verso 17), \"concédeme de buen grado una vida que alegre el corazón\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ήλιε"
+  },
+  {
+   "n": 15,
+   "id": "salmo-15",
+   "titulo": "Canto a Selene",
+   "fuente": "a partir del himno homérico 32 y el himno órfico 9",
+   "himno": {
+    "tipo": "homérico",
+    "n": 32
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 32
+    },
+    {
+     "tipo": "órfico",
+     "n": 9
+    }
+   ],
+   "cuando": "Para el día 15 de cada mes, la luna llena (Dikhomenia), después de la puesta de sol. También para el rito de luna llena (capítulo 10, «Fiestas modernas») y para las noches en que cuesta dormir.",
+   "apartado": "Días del mes",
+   "dias": [
+    15
+   ],
+   "dioses": [
+    "Helios",
+    "Selene"
+   ],
+   "antifona": [
+    "Jaris a ti, Selene, la luna llena:",
+    "guarda nuestras noches con tu luz serena."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Al atardecer, a mitad del mes,",
+      "sales del Océano y te vistes de fiesta;",
+      "tus caballos de largas crines tiran del carro",
+      "y lo llevan deprisa entre las estrellas."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "De tu cabeza inmortal nace un resplandor",
+      "que envuelve el aire, el mar y la tierra;",
+      "hoy tu círculo está entero y brillas más que nunca:",
+      "eres señal para los mortales, que contigo llevan la cuenta."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Reina de los astros, de largo manto,",
+      "adorno de la noche, que todo lo contemplas;",
+      "te alegras con la calma y con la buena suerte,",
+      "y acompañas a quien no duerme y te espera."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú, que ayudas a que madure lo que se siembra,",
+      "haz que lo bueno que empezamos crezca;",
+      "que el resto del mes venga en paz,",
+      "y cuida a quien te llama por vez primera."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hermana de Helios, que nos trae el día:",
+      "tú cuidas la noche y la haces más bella;",
+      "te ofrezco hierbas que perfuman el altar",
+      "y un beso con la mano, como saludo y ofrenda."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Selene, portadora de luz:",
+      "ilumina esta casa y quédate cerca."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Σελήνη (jére, selíni): \"salve, Selene\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del himno homérico 32 (versos 7 a 11): Selene se baña en el Océano, se pone sus vestidos brillantes y lleva sus potros \"al atardecer, a mitad de mes\". La segunda, del homérico 32 (versos 3 a 6 y 11 a 13): su órbita llena y sus rayos más brillantes son \"señal y aviso para los mortales\", porque la luna marca los meses y las fiestas. La tercera, del órfico 9 (versos 7 a 10): \"que todo lo ves, amiga de las veladas\", \"que te alegras con la calma y con la noche de buena suerte\", \"adorno de la noche, reina de las estrellas, de largo manto\". La cuarta, del órfico 9 (versos 9, 11 y 12): \"que llevas las cosas a buen término\" (aquí, que ayuda a que madure lo sembrado) y \"salvando a quienes acuden a ti por primera vez\"; el resto del mes en paz es composición de esta antología. La quinta, de la ficha de Helios y Selene (capítulo 13), hermanos e hijos de Hiperión y Tea, y del saludo a la luna con un beso lanzado con la mano; y de la ofrenda aromática del órfico 9 (hierbas aromáticas). El saludo final, del epíteto Phosphoros, \"portadora de luz\" (órfico 9, verso 1); \"ilumina esta casa y quédate cerca\" es composición de esta antología."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Σελήνη"
+  },
+  {
+   "n": 16,
+   "id": "salmo-16",
    "titulo": "Canto del Deipnon",
    "fuente": "a partir del himno órfico 1, el himno de Proclo 6 y el rito del último día",
    "himno": {
@@ -1143,7 +1842,7 @@
      "tipo": "estrofa",
      "versos": [
       "Hemos limpiado la casa y el altar,",
-      "hemos abierto las ventanas para que el aire pase;",
+      "y hemos sacado lo roto, lo que ya no vale;",
       "con las manos limpias y el corazón tranquilo",
       "te ponemos la mesa antes de que la luz se marche."
      ]
@@ -1166,10 +1865,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Ponemos un plato para los que se fueron",
+      "Ponemos un plato para quienes se fueron",
       "y decimos sus nombres, para que no se apaguen;",
       "tú que caminas entre las tumbas y las almas,",
-      "llévales nuestro cariño, que les llegue y los abrace."
+      "llévales nuestro cariño y un abrazo grande."
      ]
     },
     {
@@ -1210,8 +1909,1519 @@
    "vozGriega": "Χαίρε, Εκάτη"
   },
   {
-   "n": 11,
-   "id": "salmo-11",
+   "n": 17,
+   "id": "salmo-17",
+   "titulo": "Canto a Ares",
+   "fuente": "a partir del himno homérico 8 y el himno órfico 65",
+   "himno": {
+    "tipo": "homérico",
+    "n": 8
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 8
+    },
+    {
+     "tipo": "órfico",
+     "n": 65
+    }
+   ],
+   "cuando": "Para pedir valor, para defender a quien lo necesita, para dominar la ira y por la paz, sobre todo en tiempos de guerra o de conflictos.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Ares"
+   ],
+   "antifona": [
+    "Jaris a ti, Ares, de corazón valiente:",
+    "dame valor y calma, y aparta la guerra."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Ares del casco de oro, que llevas el escudo,",
+      "protector de las ciudades con tu lanza y tu fuerza;",
+      "padre de la Victoria y aliado de la Justicia,",
+      "guía de quienes luchan por una causa buena."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Dame valor para proteger a quien lo necesita,",
+      "para ponerme a su lado y alzar la voz en su defensa,",
+      "como las mujeres de Tegea, que tomaron las armas",
+      "y, escondidas tras una colina, salvaron su ciudad entera."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Aparta de mí la cobardía",
+      "y ayúdame a dominar la ira cuando me quema;",
+      "que no me arrastren los impulsos que engañan,",
+      "y que sepa pararme antes de entrar en la pelea."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú, a quien solo Afrodita sabe calmar,",
+      "cambia las armas por el trabajo de la tierra;",
+      "detén la discordia y el dolor que hiere el alma,",
+      "y deja que vuelvan el amor, el pan y la fiesta."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco una libación y este canto:",
+      "acompáñame en las luchas de cada día, aunque sean pequeñas;",
+      "haz brillar sobre mi vida tu luz tranquila,",
+      "y que viva en paz, sin que el miedo me venza."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Ares, protector de los mortales:",
+      "dame valor para la vida y una paz serena."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἄρες (jére, áres): \"salve, Ares\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del himno homérico 8 (versos 1 a 5): \"el del casco de oro\", \"portador del escudo, protector de ciudades\", \"fuerte con la lanza\", \"padre de Nike\" (la Victoria), \"aliado de Temis\" (la Justicia), \"guía de los hombres más justos\". La segunda, de cómo lo ven muchos helenistas hoy, como el valor para defender a quien lo necesita (ficha de Ares, capítulo 13), y de Pausanias (8.47.2 y 8.48.4-5): cuando los espartanos atacaron Tegea, las mujeres se armaron, se escondieron bajo una colina y los hicieron huir, y después le ofrecieron a Ares un sacrificio por la victoria ellas solas, sin los hombres; por eso a esa imagen de Ares la llamaban Gynaikothoinas, «el que es agasajado por las mujeres». La más valiente fue Marpesa, y su escudo se guardaba en el templo de Atenea Alea. La tercera, del homérico 8 (versos 12 a 15): \"apartar de mi cabeza la amarga cobardía\", \"doblegar el impulso engañoso de mi alma\" y \"contener la fuerza aguda de la ira\". La cuarta, del órfico 65 (versos 6 a 8): \"detén la discordia furiosa, afloja el esfuerzo que duele en el alma, e inclínate hacia el deseo de Cipris (Afrodita) y las fiestas de Dioniso, cambiando la fuerza de las armas por los trabajos de Deméter\"; y de los mitos, donde solo Afrodita sabe calmarlo (ficha de Ares). La quinta, del homérico 8 (versos 10 y 16): \"haz brillar desde lo alto tu luz serena sobre mi vida\", \"que yo permanezca en las leyes de la paz\"; las luchas pequeñas de cada día son composición de esta antología. El saludo final, del homérico 8 (verso 9): \"protector de los mortales, que das la juventud llena de valor\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Άρες"
+  },
+  {
+   "n": 18,
+   "id": "salmo-18",
+   "titulo": "Canto a Hades",
+   "fuente": "a partir del himno órfico 18, Pausanias y la ficha de Hades",
+   "himno": {
+    "tipo": "órfico",
+    "n": 18
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 18
+    }
+   ],
+   "cuando": "Para recordar a los difuntos (junto con el canto «Por los difuntos»), en la libación a Hades del 22 de Boedromion, de noche, y cuando la muerte da miedo o hay que despedir a alguien.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Hades"
+   ],
+   "antifona": [
+    "Jaris a ti, Hades, señor del inframundo:",
+    "acoge con bondad a quien le llega la hora."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hermano de Zeus, rey de lo profundo:",
+      "el mundo se repartió en tres, y tuyo fue el reino de la sombra;",
+      "eres un dios justo, sereno y firme,",
+      "y gobiernas sin prisa y sin cólera."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te llaman el rico, porque bajo la tierra",
+      "guardas las raíces de todo lo que brota;",
+      "tú tienes sus llaves, y cada año",
+      "nos das sus frutos y cosechas, una tras otra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú, el hospitalario, que recibes a tantas almas",
+      "y abres tu casa, sin distinciones, a toda persona;",
+      "el del buen consejo, juez de todo lo que hacemos,",
+      "conoces la verdad de cada vida y su historia."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuida de quienes ya bajaron a tu morada:",
+      "que tengan paz, y que no se pierda su memoria.",
+      "A tu reino se baja una sola vez:",
+      "cuando me llegue el día, que vaya en paz y sin congoja."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Esposo de Perséfone, que reina a tu lado:",
+      "de noche vierto para ti en la tierra la libación, gota a gota,",
+      "y te ofrezco un narciso, una granada",
+      "y una rama de menta olorosa."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Hades, dios invisible:",
+      "digo tu nombre sin miedo, porque es un nombre que se honra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἅιδη (jére, ádi): \"salve, Hades\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del órfico 18 (versos 3 y 6): \"Zeus de debajo de la tierra\", \"a quien tocó la tercera parte del reparto\" (Zeus, Poseidón y Hades se repartieron el cielo, el mar y el mundo de abajo); de la ficha de Hades (capítulo 13): Esquilo lo llama \"el otro Zeus\", y no es malvado, sino un dios justo; lo de gobernar sin prisa y sin cólera es composición de esta antología. La segunda, de su nombre Plouton, \"el rico\", porque de debajo de la tierra salen las cosechas y los metales (ficha de Hades), y del órfico 18 (versos 4, 5 y 10): \"que tienes las llaves de toda la tierra\", \"que das riqueza a los mortales con los frutos de cada año\", \"las raíces de la tierra\". La tercera, de sus nombres Polydektes y Polyxenos, \"el que recibe a muchos, el que acoge a muchos huéspedes\", y Eubouleus, \"el del buen consejo\" (ficha de Hades), y del órfico 18 (versos 9, 11, 12 y 16): \"que no hace distinciones\", \"oh tú que recibes a muchos\", \"solo tú eres juez de las obras invisibles y de las visibles\". La cuarta, de Pausanias (6.25.2-3): en Élide su templo se abría un solo día al año, \"porque también las personas bajan una sola vez al reino de Hades\"; el ruego por los difuntos y por la propia muerte es composición de esta antología. La quinta, de sus ofrendas: libaciones vertidas en el suelo, de noche, de las que no se bebe (khoe), de agua, leche o miel, y el narciso, la granada y la menta (ficha de Hades); Perséfone, su esposa, reina del inframundo con él. El saludo final, de su nombre Aidoneus, que quizá significa \"el invisible\", y de la costumbre antigua de no decir su nombre por miedo (ficha de Hades); decirlo con respeto es composición de esta antología."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Άδη"
+  },
+  {
+   "n": 19,
+   "id": "salmo-19",
+   "titulo": "Canto a Pan",
+   "fuente": "a partir del himno homérico 19 y el himno órfico 11",
+   "himno": {
+    "tipo": "homérico",
+    "n": 19
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 19
+    },
+    {
+     "tipo": "órfico",
+     "n": 11
+    }
+   ],
+   "cuando": "Para el monte, el campo y la naturaleza, al tocar música al aire libre, por los animales y los rebaños, y cuando entra el pánico.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Pan"
+   ],
+   "antifona": [
+    "Jaris a ti, Pan, señor de los montes:",
+    "que tu música nos quite el miedo."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Naciste con pies de cabra, con cuernos y barba,",
+      "y la nodriza, del susto, te dejó en el suelo;",
+      "pero Hermes, tu padre, te cogió en brazos, feliz,",
+      "y en el Olimpo los dioses te recibieron riendo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te llamaron Pan, que en griego quiere decir «todo»,",
+      "porque alegraste a todos los dioses del cielo;",
+      "y hay quien encuentra en ti el mundo entero:",
+      "el mar, la tierra, el aire y el fuego."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Al caer la tarde, cuando vuelves del monte,",
+      "tocas tu flauta de cañas en el silencio;",
+      "las ninfas bailan a tu alrededor junto a una fuente,",
+      "y desde la cumbre les responde Eco."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "De tu nombre viene la palabra «pánico»:",
+      "tú conoces el susto que corta el aliento;",
+      "cuando me asalte de golpe y sin motivo,",
+      "llévatelo lejos y devuélveme el sosiego."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco leche y miel, como en las cuevas antiguas,",
+      "y toco para ti al aire libre, entre pinos y helechos;",
+      "dios de los pastores, cuida de los animales",
+      "y de quien sale a caminar por el campo abierto."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Pan, hijo de Hermes:",
+      "con mi canto te honro y te celebro."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Πάν (jére, pan): \"salve, Pan\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del himno homérico 19 (versos 35 a 46): nació \"con pies de cabra, dos cuernos\", y la nodriza \"se levantó de un salto y huyó, dejando al niño, porque tuvo miedo\", pero Hermes \"lo tomó en brazos\" muy contento y lo llevó al Olimpo, y \"todos los inmortales se alegraron en su corazón\". La segunda, del homérico 19 (verso 47): \"lo llamaron Pan, porque a todos les alegró el corazón\" (en griego, \"pan\" significa \"todo\"); y del órfico 11 (versos 1 a 3): \"la totalidad del mundo, el cielo, el mar, la tierra reina de todo y el fuego inmortal, porque estas son las partes de Pan\". La tercera, del homérico 19 (versos 14 a 23): \"al caer la tarde, al volver de la caza, toca con sus cañas una música\"; las ninfas cantan \"junto a una fuente\" y \"Eco gime alrededor de la cumbre del monte\". La cuarta, del órfico 11 (versos 7 y 23): \"que das a los mortales terribles sustos\", \"manda el pánico, la locura de Pan, a los confines de la tierra\" (la palabra \"pánico\" viene de su nombre). La quinta, de sus ofrendas: leche, miel y pequeños regalos en las cuevas, ramas de pino, helechos y tocar música al aire libre (ficha de Pan y las Ninfas, capítulo 13); y del órfico 11 (verso 8), \"que te alegras con los cabreros y los boyeros\". El saludo final, del homérico 19 (verso 48): \"Salve, pues, señor; con mi canto busco tu favor\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Παν"
+  },
+  {
+   "n": 20,
+   "id": "salmo-20",
+   "titulo": "Canto a las Ninfas",
+   "fuente": "a partir del himno órfico 51 y la ficha de Pan y las Ninfas",
+   "himno": {
+    "tipo": "órfico",
+    "n": 51
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 51
+    }
+   ],
+   "cuando": "Para visitar una fuente, un río, el mar o un bosque, para una ofrenda en la naturaleza, en primavera y para pedir agua limpia.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Las ninfas"
+   ],
+   "antifona": [
+    "Jaris a vosotras, Ninfas de las fuentes y los bosques:",
+    "que nunca falte la vida que nace del agua."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hijas del Océano, que vivís en las grutas,",
+      "en los ríos, en los árboles, en la montaña;",
+      "estáis en cada fuente, en cada encina,",
+      "y en el mar, donde las nereidas cantan."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Vestidas de rocío, de pasos ligeros,",
+      "brotáis de las rocas con voz clara;",
+      "se os oye en el arroyo, entre las hojas,",
+      "y vuestro perfume llega con el aire de la mañana."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Criasteis a Dioniso en las cuevas de Nisa,",
+      "saltáis con Pan cuando suena su flauta;",
+      "hacéis crecer los frutos, curáis a quien enferma",
+      "y os alegráis cuando la primavera estalla."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Que nunca se sequen las fuentes ni los ríos,",
+      "que el agua llegue limpia a cada casa;",
+      "enseñadnos a cuidar lo que es vuestro",
+      "y a pasar por el campo sin dejar ninguna mancha."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Os ofrezco leche y miel junto a una fuente,",
+      "o una canción al aire libre, entre las ramas;",
+      "vosotras, las de las bellas coronas,",
+      "recibid lo que os traigo y alegradme el alma."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Ninfas de los manantiales:",
+      "venid con alegría, que mi canto os llama."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαίρετε, Νύμφαι (jérete, nímfe): \"salve, Ninfas\". Como son muchas, el saludo va en plural."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del órfico 51 (versos 1, 2 y 5): \"hijas del Océano\", \"que tenéis vuestras casas bajo las cavidades húmedas de la tierra\", \"amigas de las cuevas\"; y de la ficha de Pan y las Ninfas (capítulo 13): son las diosas de los manantiales (náyades), los árboles (dríades), los montes (oréades) y el mar (nereidas). La segunda, del órfico 51 (versos 6, 9 y 11): \"vestidas de rocío, de pasos ligeros\", \"que manáis de las rocas, de voz clara, que zumbáis\", \"doncellas perfumadas\". La tercera, del órfico 51 (versos 3, 4, 8 y 15): \"nodrizas de Baco\" (criaron a Dioniso en Nisa), \"que alimentáis los frutos\", \"que saltáis con Pan por los montes\", \"sanadoras, que os alegráis en primavera\". La cuarta, de las ofrendas de hoy, \"cuidar fuentes y ríos\" (ficha de Pan y las Ninfas); es composición de esta antología. La quinta, de sus ofrendas: leche, miel, pequeños regalos junto a las fuentes, tocar música al aire libre (ficha); y de Pausanias (5.15.3): en Olimpia, junto al olivo de las coronas de los vencedores, tenían un altar como «las de las bellas coronas». El saludo final, del órfico 51 (verso 17): \"venid a estos ritos con el corazón alegre\"."
+    ]
+   ],
+   "vozGriega": "Χαίρετε, Νύμφαι"
+  },
+  {
+   "n": 21,
+   "id": "salmo-21",
+   "titulo": "Canto a Gea",
+   "fuente": "a partir del himno homérico 30 y el himno órfico 26",
+   "himno": {
+    "tipo": "homérico",
+    "n": 30
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 30
+    },
+    {
+     "tipo": "órfico",
+     "n": 26
+    }
+   ],
+   "cuando": "Para el día de la Tierra (22 de abril), al plantar algo, al hacer una libación en el suelo, en la siembra y en la cosecha, y para dar gracias por el alimento.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Gea"
+   ],
+   "antifona": [
+    "Jaris a ti, Gea, madre de todos:",
+    "tú nos das la vida y el sustento."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú, la más antigua, de cimientos firmes,",
+      "alimentas a cada ser que vive sobre el suelo:",
+      "lo que camina por los campos, lo que nada en el mar",
+      "y lo que vuela; todo se cría en tu pecho."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Haces crecer las semillas y florecer los campos,",
+      "amiga de la lluvia, y das cada fruto a su tiempo;",
+      "por ti hay pan en la mesa y buenas cosechas,",
+      "y a quien cuenta con tu favor, nada le falta bajo su techo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "De ti depende la vida de los mortales:",
+      "nacemos de ti, y al final nos recibes de nuevo;",
+      "cuando camino, te siento bajo mis pies,",
+      "y sé que me sostienes en cada paso, en cada momento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Perdona el daño que te hacemos sin pensar,",
+      "y enséñanos a cuidarte con respeto;",
+      "que nunca falten el agua limpia ni el aire puro,",
+      "ni los frutos, ni el canto de los pájaros, ni el viento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Vierto para ti una libación en la tierra",
+      "y te ofrezco semillas para que vuelvan a nacer en tu seno;",
+      "planto algo pequeño, aunque sea en una maceta,",
+      "y lo cuido para ti con cariño y con esmero."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, madre de los dioses, esposa del Cielo estrellado:",
+      "dame una vida alegre, y que dé fruto todo lo que siembro."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Γαῖα (jére, yéa): \"salve, Gea\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, del himno homérico 30 (verso 1), \"la Tierra, madre de todos\". La primera, del homérico 30 (versos 1 a 4): \"de cimientos firmes, la más antigua, que alimenta a todos los seres que hay sobre el suelo: todos los que andan por la tierra divina, todos los que andan por el mar, y todos los que vuelan\"; y del órfico 26 (verso 6), \"de pecho profundo\". La segunda, del órfico 26 (versos 3, 8 y 10): \"que haces crecer y florecer, que das frutos, llena de hermosas estaciones\", \"amiga de la lluvia\"; y del homérico 30 (versos 5 y 7 a 10): buenas cosechas, y quien cuenta con su favor \"lo tiene todo en abundancia\" y \"su casa se llena de bienes\". La tercera, del homérico 30 (versos 6 y 7): \"de ti depende dar la vida a los mortales y quitársela\"; sentirla bajo los pies es composición de esta antología. La cuarta, de las ofrendas de hoy, \"cuidar la tierra\" (ficha de Gea, capítulo 13); es composición de esta antología. La quinta, de sus ofrendas: \"libaciones vertidas en el suelo\", \"plantar, verter las libaciones en una maceta\" (ficha de Gea) y semillas (órfico 26). El saludo final, del homérico 30 (versos 17 y 18): \"Salve, madre de los dioses, esposa del Cielo estrellado; concédeme, de buen grado, a cambio de mi canto, una vida que alegre el corazón\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Γαία"
+  },
+  {
+   "n": 22,
+   "id": "salmo-22",
+   "titulo": "Canto a Ilitia",
+   "fuente": "a partir del himno órfico 2, el himno homérico 3, a Apolo, y Pausanias",
+   "himno": {
+    "tipo": "órfico",
+    "n": 2
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 2
+    },
+    {
+     "tipo": "homérico",
+     "n": 3
+    }
+   ],
+   "cuando": "Para un nacimiento (rito 52), por quien va a dar a luz y por el bebé, por quienes atienden el parto, y para dar las gracias cuando nace una criatura.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [],
+   "antifona": [
+    "Jaris a ti, Ilitia, la que llega:",
+    "ven pronto cuando alguien te llame a la puerta."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hija de Zeus y de Hera, diosa de los partos,",
+      "tu nombre ya se escribía en las tablillas de Creta;",
+      "en tu cueva de Amniso te llevaban miel,",
+      "una de las ofrendas más antiguas que se recuerdan."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando Leto esperaba a Apolo, Hera no te dejaba ir,",
+      "hasta que Iris fue a buscarte y te convenció con su promesa;",
+      "en cuanto pusiste el pie en Delos, nació el niño:",
+      "las diosas gritaron de alegría y sonrió la tierra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Esperas en el umbral y guardas las llaves,",
+      "sufres con cada dolor y alivias la espera;",
+      "cuando llegas, se va el miedo,",
+      "y en tus manos el dolor se aleja."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuida de quien va a dar a luz y del bebé que está por nacer:",
+      "que el parto sea fácil y llegue sana la vida nueva;",
+      "acompaña a las manos que ayudan,",
+      "a quien atiende el parto y a quien cuida y vela."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco miel y tortas de cebada,",
+      "y, cuando nace la criatura, las gracias y una prenda;",
+      "gracias por cada vida que llega:",
+      "contigo, cada nacimiento es una fiesta."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Ilitia, salvadora de las madres:",
+      "acude pronto cuando un nacimiento esté cerca."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Εἰλείθυια (jére, ilíthia): \"salve, Ilitia\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, del significado probable de su nombre, \"la que llega\": las mujeres la llamaban hasta que ella llegaba, y con ella el niño (ficha de Ilitia, capítulo 13; el significado se discute); y del órfico 2, a Protirea, \"la que está ante la puerta\". La primera, de la Teogonía de Hesíodo (verso 922), hija de Zeus y Hera; de las tablillas micénicas de Cnoso, en Creta (\"Amniso: para Ilitia, un ánfora de miel\"), y de la Odisea (19.188), que nombra su cueva de Amniso. La segunda, del himno homérico 3, a Apolo (versos 97 a 119): Hera la retenía en el Olimpo; las diosas mandaron a Iris con la promesa de un collar de oro, y cuando Ilitia puso el pie en Delos, nació Apolo, las diosas gritaron de alegría y \"la tierra sonrió\". La tercera, del órfico 2 (versos 5, 8, 9 y 11): \"la que guarda las llaves\", \"sufres con los dolores y te alegras con los buenos partos\", \"que alivias los sufrimientos\", \"en ti se olvidan los dolores del parto\". La cuarta, de la ficha, rezarle por un parto, por las madres y por los bebés que van a nacer; quienes atienden el parto son composición de esta antología. La quinta, de sus ofrendas: miel (ficha); tortas de cebada con miel, como las de su santuario de Olimpia (Pausanias 6.20.2-5); y la ropa que le ofrecían las mujeres después del parto (ficha); y del órfico 2 (verso 6), \"te alegras en las fiestas\". El saludo final, del órfico 2 (verso 3), \"salvadora de las mujeres\". El himno más antiguo a Ilitia, del poeta Olén, se ha perdido: solo lo nombra Pausanias (9.27.2); este canto no lo sustituye."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ειλείθυια"
+  },
+  {
+   "n": 23,
+   "id": "salmo-23",
+   "titulo": "Canto a Filotes",
+   "fuente": "a partir de la Teogonía de Hesíodo, Empédocles y la ficha de Filotes; Filotes no tiene himno antiguo, así que es una devoción de hoy",
+   "himno": null,
+   "himnos": [],
+   "cuando": "Para encontrar buenas amistades y cuidar las que se tienen, cuando empieza una amistad, para hacer las paces y para dar las gracias por quienes nos quieren.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [],
+   "antifona": [
+    "Jaris a ti, Filotes, diosa de la amistad:",
+    "que nunca se rompa el hilo que nos ha unido."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hija de la Noche, de las más antiguas,",
+      "tu nombre quiere decir amistad, amor y cariño;",
+      "no te quedan templos ni himnos,",
+      "pero estás en cada abrazo y en cada gesto amigo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Eres la fuerza que lo une todo,",
+      "la que tiende entre las personas un hilo fino;",
+      "cuando la Discordia quiere cortarlo,",
+      "tú lo anudas de nuevo, y queda más fuerte que al principio."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Ayúdame a encontrar amistades sinceras",
+      "que me acompañen en el camino,",
+      "y a cuidar las que ya tengo:",
+      "aunque estemos lejos, que lo que nos une siga vivo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Gracias por quien me escucha sin juzgarme,",
+      "por quien me conoce como soy y sigue conmigo;",
+      "por la risa compartida, por la mano en los días malos",
+      "y por cada mensaje que llega cuando más lo necesito."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco lo que se comparte con quien se quiere:",
+      "una comida, una carta, un rato tranquilo;",
+      "y te pido por cada amistad:",
+      "que la cuides tú, como yo la cuido."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Filotes, la que une el mundo:",
+      "gracias por cada amistad que la vida me ha traído."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Φιλότης (jére, filótis): \"salve, Filotes\"."
+    ],
+    [
+     "De dónde sale cada estrofa: Filotes no tiene himno ni culto antiguo conocido: este canto es composición de esta antología, como devoción de hoy. La primera, de la Teogonía de Hesíodo (verso 224), donde Filotes es hija de Nyx, la Noche, y de la ficha de Filotes (capítulo 13): su nombre, philótes, significa a la vez «amistad», «cariño» y «amor». La segunda, del filósofo Empédocles, que llamó Filotes a la fuerza que une todas las cosas del mundo, frente a la Discordia, que las separa; la imagen del hilo y el nudo es composición de esta antología. La tercera, de la ficha: rezarle para encontrar buenas amistades o para cuidar las que ya se tienen. La cuarta es composición de esta antología. La quinta, de las ofrendas de la ficha: compartir algo con un amigo, una comida, una carta, un rato. El saludo final, de Empédocles: la fuerza que une el mundo."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Φιλότης"
+  },
+  {
+   "n": 24,
+   "id": "salmo-24",
+   "titulo": "Canto a Tique",
+   "fuente": "a partir del himno órfico 72, la Olímpica 12 de Píndaro y la ficha de Tique",
+   "himno": {
+    "tipo": "órfico",
+    "n": 72
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 72
+    },
+    {
+     "tipo": "órfico",
+     "n": 12
+    }
+   ],
+   "cuando": "Para empezar algo importante (un examen, un viaje, un proyecto), para pedir buena suerte, cuando la vida cambia, y para dar las gracias cuando las cosas salen bien.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Tique"
+   ],
+   "antifona": [
+    "Jaris a ti, Tique, buena fortuna:",
+    "acompáñame en cada camino."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú llevas el timón de cada vida",
+      "y guías a quien navega hacia su destino;",
+      "cuando dudo y no sé por dónde seguir,",
+      "trae un buen viento a mi navío."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "La suerte sube y baja como la marea:",
+      "nada en esta vida está escrito;",
+      "enséñame a recibir con calma lo que venga",
+      "y a poner de mi parte, con esfuerzo y con sentido."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Antes de empezar algo importante",
+      "digo «con buena fortuna», y sé que estás conmigo;",
+      "dame valor para dar el primer paso",
+      "y que tu favor me acompañe desde el principio."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando las cosas salen bien, te doy las gracias,",
+      "porque lo bueno que me pasa no es solo mío;",
+      "si me das mucho, que sepa compartirlo",
+      "con quien no ha tenido la suerte que yo he tenido."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Buena Fortuna, te ofrezco incienso",
+      "y pido para esta casa salud, paz y abrigo;",
+      "que la buena suerte entre por la puerta",
+      "y no falte en la mesa el pan ni el cariño."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Tique, buena soberana:",
+      "gracias por todo lo bueno que he recibido."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Τύχη (jére, tíji): \"salve, Tique\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, de la ficha de Tique (capítulo 13): se la representaba con un timón, porque guía el rumbo de la vida; y de la Olímpica 12 de Píndaro, a Tique Salvadora, que guía las naves en el mar. La segunda, del órfico 72 (versos 6 a 8): \"en ti la vida de los mortales es de lo más variada: a unos les das abundancia de bienes, y a otros, la pobreza\"; poner de la propia parte es composición de esta antología. La tercera, de la costumbre de Atenas: muchos decretos empezaban con las palabras \"Agathei Tychei\", \"con buena fortuna\" (ficha de Tique). La cuarta, de la ficha, \"dar las gracias cuando las cosas salen bien\"; compartir es composición de esta antología. La quinta, de su nombre de culto Agathe Tyche, \"la Buena Fortuna\", de su ofrenda aromática, el incienso, y del órfico 72 (versos 9 y 10): \"te suplico que vengas bondadosa a mi vida, llena de prosperidad y de bienes abundantes\". El saludo final, del órfico 72 (verso 1): \"buena soberana\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Τύχη"
+  },
+  {
+   "n": 25,
+   "id": "salmo-25",
+   "titulo": "Canto a Kairós",
+   "fuente": "a partir de la estatua de Lisipo, Pausanias y la ficha de Kairós; su himno antiguo, de Ion de Quíos, se ha perdido, así que es una devoción de hoy",
+   "himno": null,
+   "himnos": [],
+   "cuando": "",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [],
+   "antifona": [
+    "Jaris a ti, Kairós, el momento justo:",
+    "que sepa reconocerte cuando llegues."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Eres el hijo más joven de Zeus",
+      "y llevas un mechón largo sobre la frente:",
+      "quien te agarra por él cuando llegas, te tiene;",
+      "pero tu nuca está rapada, y si pasas, ya no vuelves."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "En Olimpia tenías un altar a la entrada del estadio,",
+      "y los atletas pasaban junto a ti antes de probar suerte;",
+      "así me acerco yo a ti antes de cada reto,",
+      "y te pido valor, y que la mano no me tiemble."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Enséñame a distinguir cuándo hay que esperar",
+      "y cuándo hay que lanzarse sin pensarlo dos veces;",
+      "que no me empuje la prisa ni me frene la duda,",
+      "y que, cuando llegues, tenga la mano lista para cogerte."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Si alguna vez te dejo pasar,",
+      "que no me castigue por ello ni me lamente:",
+      "la vida da más de una ocasión,",
+      "y cada día trae la suya; basta con estar presente."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando me atrevo a tiempo, te doy las gracias,",
+      "porque contigo aprendo a ser valiente;",
+      "te ofrezco este canto, breve como tú,",
+      "que llegas, dejas tu regalo y desapareces."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Kairós, señor del instante:",
+      "que siempre me encuentres con el ánimo fuerte."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Καιρέ (jére, keré): \"salve, Kairós\"."
+    ],
+    [
+     "De dónde sale cada estrofa: Kairós no tiene himno conservado (el de Ion de Quíos se ha perdido), así que este canto es, sobre todo, composición de esta antología, como devoción de hoy. La primera, de la ficha de Kairós (capítulo 13): Ion de Quíos lo llamó el hijo más joven de Zeus, y el escultor Lisipo lo hizo con un mechón largo en la frente y la nuca rapada, porque cuando llega se le puede agarrar y cuando ya ha pasado no hay de dónde cogerlo. La segunda, de Pausanias (5.14.9): tenía un altar en Olimpia, junto a la entrada del estadio, por donde pasaban los atletas antes de competir. La tercera y la quinta, de las ofrendas de la ficha: rezarle antes de una decisión, de una entrevista o de un examen, para reconocer el buen momento, y darle las gracias cuando algo ha salido bien por haberse atrevido a tiempo. La cuarta es composición de esta antología."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Καιρέ"
+  },
+  {
+   "n": 26,
+   "id": "salmo-26",
+   "titulo": "Canto a las Horas",
+   "fuente": "a partir del himno órfico 43, la Teogonía de Hesíodo y Pausanias",
+   "himno": {
+    "tipo": "órfico",
+    "n": 43
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 43
+    }
+   ],
+   "cuando": "Para cada cambio de estación (equinoccios y solsticios), en primavera, y para pedir orden, justicia y paz.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Las Horas"
+   ],
+   "antifona": [
+    "Jaris a vosotras, Horas, que giráis en corro:",
+    "que cada cosa llegue a su tiempo, como las estaciones."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hijas de Zeus y de Temis,",
+      "os llamáis Paz, Justicia y Buen Orden;",
+      "guardáis las puertas del Olimpo, hechas de nubes,",
+      "y repartís, a su tiempo, vuestros dones."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Bailáis en corro, y con vosotras gira el año:",
+      "llega la primavera con el olor de las flores,",
+      "el verano con su calor, el otoño con sus frutos,",
+      "y el invierno, con su frío y sus largas noches."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cada primavera acompañáis a Perséfone",
+      "cuando vuelve a la luz entre los brotes;",
+      "en Atenas os llamaban Talo y Carpo:",
+      "la flor que nace y el fruto que se recoge."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Traed a mi vida orden, justicia y paz,",
+      "y llevadlas también a quien las busca y no las conoce;",
+      "enseñadme a respetar el tiempo de cada cosa,",
+      "sin prisa, como el fruto que madura cuando le corresponde."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Os ofrezco hierbas que huelen a campo",
+      "y, en cada cambio de estación, mis canciones;",
+      "que el año dé sus frutos sin heladas ni sequías,",
+      "y que haya calor en las casas y en los corazones."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Horas, siempre florecientes:",
+      "venid a este rito con vuestros olores."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαίρετε, Ὧραι (jérete, óre): \"salve, Horas\". Como son varias, el saludo va en plural."
+    ],
+    [
+     "De dónde sale cada estrofa: las Horas no son \"las horas del día\", sino las diosas de las estaciones y del orden. La primera, de la Teogonía de Hesíodo (versos 901 a 903): hijas de Zeus y de Temis, se llaman Eunomía (el Buen Orden), Dike (la Justicia) y Eirene (la Paz), y cuidan de las obras de los mortales; del órfico 43 (versos 1, 2 y 11); y de la Ilíada (5.749-751), donde las Horas guardan las puertas del cielo y del Olimpo, que abren y cierran apartando o poniendo una nube espesa. La segunda, del órfico 43 (versos 3 a 5): \"primaverales, de los prados, de muchas flores\", \"de muchos perfumes en sus soplos floridos\", \"que giráis en círculo\". La tercera, del órfico 43 (versos 7 y 8): \"compañeras de juego de la pura Perséfone, cuando las Moiras y las Kharites la traen a la luz en coros circulares\"; y de Pausanias (9.35.2): en Atenas se honraba a dos Horas, Talo (la que hace brotar) y Carpo (la que trae el fruto). La cuarta es composición de esta antología, a partir de sus nombres. La quinta, de su ofrenda aromática (hierbas aromáticas) y del órfico 43 (verso 11): \"trayendo sin falta, en cada estación, sus frutos abundantes\". El saludo final, del órfico 43 (versos 4 y 5): \"de muchos perfumes\", \"Horas siempre florecientes\"."
+    ]
+   ],
+   "vozGriega": "Χαίρετε, Ώραι"
+  },
+  {
+   "n": 27,
+   "id": "salmo-27",
+   "titulo": "Canto a Nyx",
+   "fuente": "a partir del himno órfico 3 y la Teogonía de Hesíodo",
+   "himno": {
+    "tipo": "órfico",
+    "n": 3
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 3
+    }
+   ],
+   "cuando": "Para el anochecer, cuando empieza el día griego; antes de dormir (junto con el canto «Antes de dormir») y en las noches en que hay miedo o cuesta dormir.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Nyx"
+   ],
+   "antifona": [
+    "Jaris a ti, Nyx, madre de los sueños:",
+    "guarda nuestro descanso hasta la mañana."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Antes que el día, ya estabas tú: naciste del Caos",
+      "cuando el mundo aún no era nada;",
+      "madre de dioses y de mortales:",
+      "hasta Zeus te escucha con respeto cuando hablas."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú y el día os repartís el tiempo:",
+      "él trae la luz, y tú, la noche estrellada;",
+      "cuando se va el sol empieza tu reino,",
+      "y con él, para los griegos, empezaba la jornada."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Traes el descanso después del trabajo",
+      "y haces olvidar lo que el día nos dejó en el alma;",
+      "amiga de todas las criaturas, das el sueño",
+      "y lo envuelves todo en una paz callada."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando la noche se hace larga",
+      "y la mente da vueltas y no para,",
+      "ven a mi lado, diosa antigua,",
+      "y aleja los miedos que se aparecen de madrugada."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Al caer la tarde te saludo",
+      "y enciendo para ti una llama;",
+      "te ofrezco incienso de resina",
+      "y me pongo en tus manos hasta el alba."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Nyx, noche feliz y deseada:",
+      "ven bondadosa y quédate en esta casa."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Νύξ (jére, nix): \"salve, Noche\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, del órfico 3 (verso 5), \"madre de los sueños\". La primera, de la Teogonía de Hesíodo (verso 123), donde la Noche nace del Caos, de las primeras; del órfico 3 (versos 1 y 2), \"madre de los dioses y también de los hombres\", \"la Noche es el origen de todo\"; y de la ficha de Nyx (capítulo 13): en la Ilíada (14.258-261) hasta Zeus teme enfadarla, y en los poemas órficos da oráculos. La segunda, del órfico 3 (versos 3 y 8): \"iluminada de estrellas\", \"tú, que eres una mitad y el día la otra\"; y de la ficha de Nyx: en el calendario griego, el día nuevo empieza al caer la noche. La tercera, del órfico 3 (versos 4 a 7): \"que te alegras con la calma y con el reposo lleno de sueño\", \"que haces olvidar las preocupaciones\", \"que traes el descanso de los trabajos\", \"que das el sueño, amiga de todos\". La cuarta, del órfico 3 (verso 14): \"ven bondadosa, y aleja los miedos que brillan en la noche\" (los miedos que se aparecen en la oscuridad). La quinta, de la ficha de Nyx, \"saludarla al caer la noche\", y de la ofrenda aromática del órfico 3 (antorchas, de resina). El saludo final, del órfico 3 (versos 12 a 14): \"feliz Noche, muy rica, deseada por todos\", \"ven bondadosa\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Νυξ"
+  },
+  {
+   "n": 28,
+   "id": "salmo-28",
+   "titulo": "Canto a Hipnos",
+   "fuente": "a partir del himno órfico 85, la Ilíada y Pausanias",
+   "himno": {
+    "tipo": "órfico",
+    "n": 85
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 85
+    }
+   ],
+   "cuando": "Para antes de dormir (junto con el canto «Antes de dormir» y el canto a Nyx), cuando cuesta dormir, por quien está enfermo y necesita descansar, y para perderle el miedo a la muerte.",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Nyx",
+    "Hipnos"
+   ],
+   "antifona": [
+    "Jaris a ti, Hipnos, hijo de la Noche:",
+    "ven sereno: danos descanso y consuelo."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Señor de los dioses y de los mortales,",
+      "de todo lo que respira bajo el cielo:",
+      "atas los cuerpos con cadenas que no son de bronce,",
+      "y hasta los dioses se rinden cuando llega el momento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Alivias las preocupaciones y das reposo al cansancio,",
+      "para cada pena guardas un remedio;",
+      "hermano del Olvido, haces que por unas horas",
+      "se aparte lo que duele y descanse el pecho."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "En Epidauro, junto a Asclepio, tenías tu imagen,",
+      "porque quien enfermaba se curaba durmiendo;",
+      "las Musas te quieren más que a ningún otro dios,",
+      "porque del buen descanso nacen la memoria y el ingenio."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Con tu hermano gemelo, Tánatos, llevaste a Sarpedón",
+      "a su tierra, en brazos, con cuidado y con respeto;",
+      "por eso la muerte se parece a ti:",
+      "un sueño profundo, y no un monstruo fiero."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco silencio y una flor de amapola,",
+      "y apago la vela cuando me acuesto;",
+      "dame un sueño que cure y que repare,",
+      "para despertar con fuerzas al día nuevo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Hipnos, el más querido de las Musas:",
+      "quédate esta noche junto a mi lecho."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ὕπνε (jére, ípne): \"salve, Hipnos\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, de la ficha de Hipnos (capítulo 13), hijo de Nyx, y del órfico 85 (verso 9): \"te suplico que vengas sereno y templado\". La primera, del órfico 85 (versos 1 a 4): \"señor de todos los dioses felices y de los hombres mortales y de todos los seres vivos que alimenta la ancha tierra\", \"atando los cuerpos con cadenas que no son de bronce\". La segunda, del órfico 85 (versos 5, 6 y 8): \"tú que alivias las preocupaciones, que das el descanso de los esfuerzos y el consuelo sagrado de toda pena\", \"hermano de Lete, el Olvido\". La tercera, de la ficha de Hipnos: tenía una estatua en el santuario de Asclepio de Epidauro, porque los enfermos se curaban durmiendo; y de Pausanias (2.31.3): en Trecén, un altar a las Musas y a Hipnos a la vez, porque el Sueño es el dios más querido por las Musas; que del descanso nazcan la memoria y el ingenio es composición de esta antología (las Musas son hijas de Mnemósine, la Memoria). La cuarta, de la Ilíada (16.681-683), donde Hipnos y Tánatos, hermanos gemelos, llevan el cuerpo de Sarpedón a su tierra, y de la ficha: los griegos imaginaban la muerte como un sueño tranquilo, no como un monstruo. La quinta, de la ofrenda del órfico 85 (aromas con adormidera, que es una clase de amapola) y de la ficha: una oración breve antes de dormir pidiendo un sueño tranquilo; lo demás es composición de esta antología. El saludo final, de Pausanias (2.31.3), el dios más querido por las Musas."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ύπνε"
+  },
+  {
+   "n": 29,
+   "id": "salmo-29",
+   "titulo": "Canto a Mnemósine",
+   "fuente": "a partir del himno órfico 77, Pausanias y las laminillas de oro órficas",
+   "himno": {
+    "tipo": "órfico",
+    "n": 77
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 77
+    }
+   ],
+   "cuando": "",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Mnemósine"
+   ],
+   "antifona": [
+    "Jaris a ti, Mnemósine, madre de las Musas:",
+    "que no olvide lo que de verdad me importa."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Madre de las Musas, sin ti no habría canto,",
+      "ni poesía, ni nadie que cuente una historia;",
+      "tú guardas en el pecho de cada persona",
+      "lo que ha vivido, hora a hora."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "En Lebadea, junto al oráculo, había dos fuentes:",
+      "primero se bebía del Olvido, y después, de la otra;",
+      "la primera dejaba atrás lo que pesaba,",
+      "y la tuya guardaba lo que se oía en la sombra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Los órficos decían que el alma, al morir, tiene sed,",
+      "y que no debe beber del Olvido, sino del agua fresca de tu lago, aunque sea una gota;",
+      "así recuerda quién es y de dónde viene,",
+      "y puede decir su nombre con su propia boca."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Ayúdame a recordar a quienes ya no están:",
+      "que su recuerdo siga vivo cada vez que se les nombra;",
+      "deja que el Olvido se lleve lo que hace daño,",
+      "pero no lo que me enseñó a ser quien soy ahora."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Te ofrezco incienso y una copa de agua clara,",
+      "y lo que escribo cada día, para que quede en la memoria;",
+      "despierta en mí el recuerdo de lo sagrado",
+      "y aleja de mí el olvido, que todo lo borra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Mnemósine, reina:",
+      "que tu fuente nunca se seque y siempre corra."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Μνημοσύνη (jére, mnimosíni): \"salve, Mnemósine\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, de la ficha de Mnemósine (capítulo 13): madre de las nueve Musas con Zeus; sin memoria no hay poesía ni historia, y por eso es la madre de todas las artes; y del órfico 77 (versos 4, 6 y 7): \"que vive en las almas de los mortales\", \"que hace recordar todo lo que cada uno guarda siempre en su pecho\". La segunda, de Pausanias (9.39.8): en el oráculo de Trofonio, en Lebadea, quien iba a consultarlo bebía de la fuente del Olvido y después de la fuente de la Memoria, antes de bajar a la cueva. La tercera, de las laminillas de oro órficas (capítulo 27, \"Orfismo\"): el alma del iniciado, al morir, tiene sed, y debe pasar de largo la fuente del Olvido y pedir el agua fresca que mana del lago de Mnemósine, y decir quién es. La cuarta es composición de esta antología, a partir de las dos fuentes. La quinta, de su ofrenda aromática (incienso) y del órfico 77 (versos 9 y 10): \"despierta en los iniciados el recuerdo del rito santo, y aleja de ellos el olvido\"; lo de escribir para no olvidar es composición de esta antología. El saludo final, del órfico 77 (verso 1): \"reina\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Μνημοσύνη"
+  },
+  {
+   "n": 30,
+   "id": "salmo-30",
+   "titulo": "Canto a Eos",
+   "fuente": "a partir del himno órfico 78 y la ficha de Eos",
+   "himno": {
+    "tipo": "órfico",
+    "n": 78
+   },
+   "himnos": [
+    {
+     "tipo": "órfico",
+     "n": 78
+    }
+   ],
+   "cuando": "",
+   "apartado": "Otros dioses",
+   "dias": [],
+   "dioses": [
+    "Eos"
+   ],
+   "antifona": [
+    "Jaris a ti, Eos, la de dedos de rosa:",
+    "gracias por la luz de cada mañana."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Hermana de Helios y de Selene,",
+      "llegas antes que nadie, de madrugada;",
+      "abres las puertas del cielo para que pase el sol,",
+      "y mandas la noche bajo la tierra, donde descansa."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Contigo despierta todo lo que vive:",
+      "los pájaros cantan, el ganado se levanta,",
+      "se mueven los peces en el mar,",
+      "y cada criatura se alegra con tu luz clara."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Me quitas el sueño de los párpados",
+      "y me pones en marcha para lo que el día traiga;",
+      "guía de los trabajos, acompaña lo que hago,",
+      "y que viva este día con ganas."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cada amanecer es un comienzo:",
+      "lo de ayer se queda atrás, con la noche que se marcha;",
+      "dame fuerzas para lo que me espera",
+      "y algo, cada día, que me dé esperanza."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Al despertar te saludo,",
+      "te ofrezco incienso y mi primera palabra;",
+      "haz crecer en mí la luz,",
+      "y que me dure hasta la noche, cuando todo se calla."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Eos, pura y feliz:",
+      "vuelve cada día y despiértame con calma."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἠώς (jére, iós): \"salve, Eos\"."
+    ],
+    [
+     "De dónde sale cada estrofa: el efimnio, de Homero, que la llama \"la de dedos de rosa\". La primera, de la ficha de Eos (capítulo 13): hermana de Helios y Selene, abre cada día las puertas del cielo para que pase el carro del sol; y del órfico 78 (versos 3 a 5): \"mensajera del gran dios, el noble Titán Helios, que con tu salida mandas bajo la tierra el camino oscuro de la noche negra\". La segunda, del órfico 78 (versos 7 a 11): \"todo mortal se alegra, y todo reptil y las demás razas de los cuadrúpedos, de las aves y de los muchos pueblos del mar\". La tercera, del órfico 78 (versos 6 y 9): \"cuando sacudes de los párpados el sueño\", \"guía de los trabajos\". La cuarta es composición de esta antología. La quinta, de la ficha, \"saludarla al despertar, como inicio de las oraciones de la mañana\", de su ofrenda aromática (polvo de incienso) y del órfico 78 (verso 13): \"haz crecer la luz sagrada\". El saludo final, del órfico 78 (verso 13): \"feliz, pura\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ηώς"
+  },
+  {
+   "n": 31,
+   "id": "salmo-31",
    "titulo": "Canto al despertar",
    "fuente": "a partir de las oraciones \"Al empezar el día\" y \"Al saludar al sol\" y de la oración de Pletón para cada día",
    "himno": null,
@@ -1243,7 +3453,7 @@
       "Helios, que todo lo ves desde lo alto,",
       "gracias por la luz que otra vez me envuelve;",
       "ilumina mi camino en este día",
-      "y también los ratos en que todo me pese."
+      "y también los ratos en que algo me pese."
      ]
     },
     {
@@ -1252,10 +3462,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Que nunca deje de daros las gracias",
-      "por todos los bienes, que de vosotros vienen;",
-      "que no descuide el bien de los míos",
-      "y lo haga de buena gana, con alma alegre."
+      "Que nunca me olvide de daros las gracias",
+      "por todo lo bueno, que de vosotros viene;",
+      "que cuide siempre de mi gente",
+      "y lo haga de buena gana, con el alma alegre."
      ]
     },
     {
@@ -1264,10 +3474,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Que nunca sea causa de mal para nadie",
-      "de todas las personas que hoy me encuentre,",
-      "sino de bien, en todo lo que pueda,",
-      "y que, pareciéndome a vosotros, sea feliz para siempre."
+      "Que no sea yo causa de mal para nadie,",
+      "sino de bien para quien hoy me encuentre;",
+      "que me parezca un poco a vosotros",
+      "y así sea feliz, hoy y siempre."
      ]
     },
     {
@@ -1305,11 +3515,11 @@
      "De dónde sale cada estrofa: la primera, de la oración \"Al empezar el día\" (capítulo 6); \"al encenderte\" es encender la lámpara de Hestia por la mañana, o tocar el altar. La segunda, de la oración \"Al saludar al sol\": Platón cuenta que Sócrates rezaba al sol al amanecer. La tercera y la cuarta, de la oración de Pletón para cada día, casi palabra por palabra. La quinta, de \"Al empezar el día\" y de \"Mañana empieza otro día\", de los ritos con niños. El saludo final, del \"Jére\" con que termina \"Al empezar el día\"."
     ]
    ],
-   "vozGriega": ""
+   "vozGriega": "Χαίρετε, θεοί"
   },
   {
-   "n": 12,
-   "id": "salmo-12",
+   "n": 32,
+   "id": "salmo-32",
    "titulo": "Canto antes de dormir",
    "fuente": "a partir de las oraciones \"Al terminar el día\", \"Antes de dormir\", \"Cuando no puedo dormir\" y \"Cuando me despierto de madrugada\", y del examen del día de los Versos de oro de Pitágoras",
    "himno": null,
@@ -1353,7 +3563,7 @@
       "Hipnos, señor del descanso,",
       "hijo de la Noche, ven a cerrar mis ojos;",
       "aleja de mi mente las preocupaciones del día",
-      "y dame un sueño tranquilo, sin agobios."
+      "y que el sueño me envuelva, profundo y silencioso."
      ]
     },
     {
@@ -1365,7 +3575,7 @@
       "Nyx, madre antigua, cúbreme",
       "con tu manto de estrellas, que a tu lado reposo;",
       "que la mente se calle y el cuerpo descanse,",
-      "que se apague el ruido de todo."
+      "que se apague por dentro el ruido de todo."
      ]
     },
     {
@@ -1400,14 +3610,14 @@
      "Καληνύχτα (kaliníjta): \"buenas noches\", en griego de hoy."
     ],
     [
-     "De dónde sale cada estrofa: la primera, de la oración \"Al terminar el día\" (capítulo 6). La segunda, del examen del día de los Versos de oro de Pitágoras (\"¿En qué me he equivocado? ¿Qué he hecho bien?\"), hecho con amabilidad. La tercera, de la oración \"Antes de dormir\", a Hipnos, el Sueño. La cuarta, de \"Cuando no puedo dormir\", a Nyx, la Noche. La quinta, de \"Cuando me despierto de madrugada\", a Eos, la Aurora: \"no tengo que dormir, solo descansar\"."
+     "De dónde sale cada estrofa: la primera, de la oración \"Al terminar el día\" (capítulo 6). La segunda, del examen del día de los Versos de oro de Pitágoras (\"¿En qué me he equivocado? ¿Qué he hecho bien?\"), hecho sin castigarse, para aprender. La tercera, de la oración \"Antes de dormir\", a Hipnos, el Sueño. La cuarta, de \"Cuando no puedo dormir\", a Nyx, la Noche. La quinta, de \"Cuando me despierto de madrugada\", a Eos, la Aurora: \"no tengo que dormir, solo descansar\"."
     ]
    ],
-   "vozGriega": ""
+   "vozGriega": "Καληνύχτα"
   },
   {
-   "n": 13,
-   "id": "salmo-13",
+   "n": 33,
+   "id": "salmo-33",
    "titulo": "Canto cuando tengo miedo",
    "fuente": "a partir de las oraciones \"Cuando tengo miedo\", \"Cuando me invaden los nervios\", \"Cuando la ansiedad aprieta\", \"Cuando los pensamientos no paran\" y \"Cuando todo me agobia\", y de las frases de bolsillo",
    "himno": null,
@@ -1451,7 +3661,7 @@
       "Atenea, señora de la mente clara,",
       "tengo la cabeza llena de ruido que no para;",
       "ayúdame a dejarlo pasar, como las nubes;",
-      "Hermes, que vas y vienes, llévatelo y que se vaya."
+      "Hermes, que vas y vienes, llévatelo en tus alas."
      ]
     },
     {
@@ -1498,14 +3708,14 @@
      "Χαίρετε, θεοί (jérete, zeí): \"salve, dioses\"."
     ],
     [
-     "De dónde sale cada estrofa: la primera, de la oración \"Cuando tengo miedo\" y de \"Cuando la ansiedad aprieta\" (\"pasará, como pasa la noche\"). La segunda, de \"Cuando me invaden los nervios\", a Hestia. La tercera, de \"Cuando los pensamientos no paran\", a Atenea y a Hermes. La cuarta, de \"Cuando todo me agobia\". La quinta, de las frases de bolsillo (\"Atenea, dame valor\", \"Hestia, cuida de mí\") y de \"Un ancla para la mano\". El saludo final, de \"Cuando me invaden los nervios\" y \"Cuando la ansiedad aprieta\". El canto acompaña, pero no sustituye la ayuda de los médicos y de los psicólogos cuando hace falta."
+     "De dónde sale cada estrofa: la primera, de la oración \"Cuando tengo miedo\" y de \"Cuando la ansiedad aprieta\" (\"pasará, como pasa la noche\"). La segunda, de \"Cuando me invaden los nervios\", a Hestia. La tercera, de \"Cuando los pensamientos no paran\", a Atenea y a Hermes. La cuarta, de \"Cuando todo me agobia\". La quinta, de las frases de bolsillo (\"Atenea, dame valor\", \"Hestia, cuida de mí\") y de \"Un ancla para la mano\". El saludo final, de \"Cuando me invaden los nervios\" y \"Cuando la ansiedad aprieta\". El canto acompaña, pero no sustituye la ayuda médica y psicológica cuando hace falta."
     ]
    ],
-   "vozGriega": ""
+   "vozGriega": "Χαίρετε, θεοί"
   },
   {
-   "n": 14,
-   "id": "salmo-14",
+   "n": 34,
+   "id": "salmo-34",
    "titulo": "Canto en una mala época",
    "fuente": "a partir de las oraciones \"En una mala época\" y \"Cuando estoy triste\", de la frase de bolsillo \"Gracias, dioses\" y de la máxima délfica 62, \"Alaba la esperanza\"",
    "himno": null,
@@ -1583,7 +3793,7 @@
      "tipo": "estrofa",
      "versos": [
       "Salve, Perséfone, que vuelves cada año:",
-      "contigo, la oscuridad también se aleja."
+      "contigo, poco a poco, la oscuridad se aleja."
      ]
     },
     {
@@ -1602,8 +3812,8 @@
    "vozGriega": "Χαίρε, Περσεφόνη"
   },
   {
-   "n": 15,
-   "id": "salmo-15",
+   "n": 35,
+   "id": "salmo-35",
    "titulo": "Canto por alguien enfermo",
    "fuente": "a partir de los himnos órficos 67, a Asclepio, y 68, a Higía, del himno a Higía de Arifrón y de las oraciones \"Por una persona enferma\" y \"Antes de dormir, en la enfermedad\"",
    "himno": {
@@ -1620,7 +3830,7 @@
      "n": 68
     }
    ],
-   "cuando": "Para cuando alguien está enfermo. Si quien está enfermo es uno mismo, se canta cambiando \"le\" por \"me\".",
+   "cuando": "Para cuando alguien está enfermo. Si la enfermedad es de quien canta, se canta cambiando \"le\" por \"me\".",
    "apartado": "Momentos de la vida",
    "dias": [],
    "dioses": [],
@@ -1632,10 +3842,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Asclepio, sanador de todos, señor Peán,",
+      "Asclepio, buen sanador, señor Peán,",
       "tú que calmas los dolores del cuerpo;",
       "Higía, que das la salud, venid a su lado,",
-      "junto a la cama de quien está enfermo."
+      "junto a la cama de quien está sufriendo."
      ]
     },
     {
@@ -1646,7 +3856,7 @@
      "versos": [
       "Guiad las manos de quienes le cuidan,",
       "que acierten con la medicina y el remedio;",
-      "y a quien está enfermo, devolvedle las fuerzas",
+      "y a quien amamos, devolvedle las fuerzas",
       "poco a poco, a su ritmo, sin miedo."
      ]
     },
@@ -1668,10 +3878,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Asclepio, que curas mientras duermen los que sufren,",
+      "Asclepio, que curas mientras duermen quienes sufren,",
       "que esta noche le traigas un buen sueño;",
       "que descanse el cuerpo, que se calme el dolor,",
-      "y que amanezca un poco más sereno."
+      "y que el día amanezca un poco más sereno."
      ]
     },
     {
@@ -1680,7 +3890,7 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Y a los que esperamos a su lado,",
+      "Y a quienes esperamos a su lado,",
       "dadnos paciencia y un corazón entero;",
       "y cuando vuelva la salud, que lo celebremos",
       "con un \"¡Ié, Peán!\" de agradecimiento."
@@ -1706,14 +3916,14 @@
      "Ἰὴ Παιάν (ié, peán): el grito antiguo de alegría y de curación."
     ],
     [
-     "De dónde sale cada estrofa: la primera, del himno órfico 67 (versos 1 a 3) y de la oración \"Por una persona enferma\". La segunda, de \"Por una persona enferma\" (\"guiad las manos de quienes le curan y devolvedle las fuerzas\"). La tercera, del órfico 68, a Higía (versos 1 a 9). La cuarta, de \"Antes de dormir, en la enfermedad\", inspirada en la incubación antigua: los enfermos dormían en el templo de Asclepio para curarse. La quinta, de la costumbre de dar las gracias al curarse con un \"¡Ié, Peán!\". El saludo final, del himno de Arifrón: \"que viva contigo lo que me queda de vida\"."
+     "De dónde sale cada estrofa: la primera, del himno órfico 67 (versos 1 a 3) y de la oración \"Por una persona enferma\". La segunda, de \"Por una persona enferma\" (\"guiad las manos de quienes le curan y devolvedle las fuerzas\"). La tercera, del órfico 68, a Higía (versos 1 a 9). La cuarta, de \"Antes de dormir, en la enfermedad\", inspirada en la incubación antigua: las personas enfermas dormían en el templo de Asclepio para curarse. La quinta, de la costumbre de dar las gracias al curarse con un \"¡Ié, Peán!\". El saludo final, del himno de Arifrón: \"que viva contigo lo que me queda de vida\"."
     ]
    ],
    "vozGriega": "Ιή Παιάν"
   },
   {
-   "n": 16,
-   "id": "salmo-16",
+   "n": 36,
+   "id": "salmo-36",
    "titulo": "Canto para dar las gracias",
    "fuente": "a partir del himno órfico 60, a las Kharites, de la oración \"Al recibir una buena noticia\" y de la frase de bolsillo \"Gracias, dioses\"",
    "himno": {
@@ -1740,7 +3950,7 @@
      "versos": [
       "Hoy algo ha salido bien, dioses,",
       "ha llegado una buena noticia;",
-      "sé que vosotros también habéis estado aquí,",
+      "sé que habéis estado conmigo en esto,",
       "y lo celebro con vosotros, en compañía."
      ]
     },
@@ -1752,7 +3962,7 @@
      "versos": [
       "Aglaya, Talía y Eufrósine,",
       "madres de la alegría, siempre floridas;",
-      "Kharites bondadosas, siempre puras,",
+      "Kharites bondadosas y puras,",
       "venid a bailar en corro, risueñas y divinas."
      ]
     },
@@ -1818,42 +4028,48 @@
    "vozGriega": "Χάριν έχω"
   },
   {
-   "n": 17,
-   "id": "salmo-17",
-   "titulo": "Canto a Zeus",
-   "fuente": "a partir del himno 1 de Calímaco, el himno homérico 23 y el himno órfico 15",
+   "n": 37,
+   "id": "salmo-37",
+   "titulo": "Canto por los difuntos",
+   "fuente": "a partir de las oraciones 26, 27 y 65, el rito de las Genesia y los himnos órficos 18, 29, 57 y 87",
    "himno": {
-    "tipo": "homérico",
-    "n": 23
+    "tipo": "órfico",
+    "n": 18
    },
    "himnos": [
     {
-     "tipo": "homérico",
-     "n": 23
+     "tipo": "órfico",
+     "n": 18
     },
     {
      "tipo": "órfico",
-     "n": 15
+     "n": 29
+    },
+    {
+     "tipo": "órfico",
+     "n": 57
+    },
+    {
+     "tipo": "órfico",
+     "n": 87
     }
    ],
-   "cuando": "Para las fiestas de Zeus (como la Diasia, el 23 de Anthesterion), para pedir por la familia y la casa, y cuando se necesite justicia.",
+   "cuando": "Para las Genesia (5 de Boedromion), el tercer día de las Antesterias, el Deipnon, los aniversarios de tus difuntos y cuando alguien se ha ido.",
    "apartado": "Fiestas y ritos",
    "dias": [],
-   "dioses": [
-    "Zeus"
-   ],
+   "dioses": [],
    "antifona": [
-    "Jaris a ti, Zeus, padre de todos:",
-    "danos virtud y prosperidad."
+    "Jaris a quienes os fuisteis:",
+    "no os olvidamos."
    ],
    "partes": [
     {
      "tipo": "estrofa",
      "versos": [
-      "Cantaré a Zeus, el más grande de los dioses,",
-      "el que ve de lejos, señor del trueno;",
-      "Temis se sienta a su lado",
-      "y le habla al oído con sabios consejos."
+      "Hermes, que acompañas a las almas",
+      "por el camino sin regreso, paso a paso,",
+      "lleva nuestro recuerdo a quienes se fueron",
+      "y diles que aquí se les sigue añorando."
      ]
     },
     {
@@ -1862,10 +4078,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Gracias a ti aparecieron la tierra y los montes,",
-      "el mar y todo lo que guarda el cielo;",
-      "tú eres el principio y el fin de todo,",
-      "y haces crecer las plantas con la lluvia y el viento."
+      "Perséfone, reina del inframundo,",
+      "y tú, Hades hospitalario, que a tantas almas has guardado,",
+      "recibid sus almas con bondad en vuestra casa,",
+      "y que la tierra les sea leve, como un abrazo."
      ]
     },
     {
@@ -1874,10 +4090,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Zeus Meilichios, el bueno, el de las familias,",
-      "recibe lo poco que hoy te ofrecemos;",
-      "Zeus Ktesios, que guardas lo que hay en casa,",
-      "que no nos falte nunca ni el pan ni el fuego."
+      "Decimos sus nombres en voz alta",
+      "y recordamos lo que de cada vida hemos amado;",
+      "Mnemósine, Memoria, no dejes que se borre",
+      "nada de lo que vivimos a su lado."
      ]
     },
     {
@@ -1886,10 +4102,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Tú cuidas al que llama a la puerta,",
-      "al forastero y al que pide techo;",
-      "a tu lado se sienta la Justicia",
-      "y te avisa cuando alguien rompe un juramento."
+      "Desde donde estéis, seguid cerca,",
+      "cuidando de quienes nos hemos quedado;",
+      "y que vuestro legado siga, como el trigo",
+      "que vuelve a crecer en el campo sembrado."
      ]
     },
     {
@@ -1898,10 +4114,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Padre, escúchanos: danos salud,",
-      "la paz, que es una diosa, y el sustento;",
-      "y danos virtud y bienes a la vez,",
-      "que lo uno sin lo otro no hace crecer a un pueblo."
+      "A quienes seguimos aquí, dioses, cuidadnos:",
+      "que la pena se haga cariño con los años;",
+      "y cuando nos llegue la hora, tarde y sin miedo,",
+      "Hermes, ven a buscarnos y llévanos de la mano."
      ]
     },
     {
@@ -1910,8 +4126,8 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Salve, padre, y salve otra vez, hijo de Crono:",
-      "sé bueno con nosotros, el más grande, el más glorioso."
+      "Descansad en paz e id con los dioses:",
+      "vuestro recuerdo queda en esta casa, a salvo."
      ]
     },
     {
@@ -1921,20 +4137,18 @@
    "final": [
     [
      "Para cerrar, en griego:",
-     "Χαῖρε, Ζεῦ (jére, zef): \"salve, Zeus\"."
+     "Χαίρετε (jérete): \"que estéis bien\". En las tumbas griegas, la despedida a los muertos era la misma palabra con la que se saluda a los dioses: \"χαῖρε\", en plural \"χαίρετε\"."
     ],
     [
-     "Títulos: Meilichios, \"el benévolo\", el que se deja aplacar (el de la Diasia); Ktesios, \"el de las provisiones\", el que guarda la despensa de la casa."
-    ],
-    [
-     "De dónde sale cada estrofa: la primera, del himno homérico 23 (versos 1 a 3), donde Temis se sienta junto a Zeus, inclinada hacia él, y le habla con palabras sabias. La segunda, del órfico 15 (versos 3 a 9): de la cabeza de Zeus \"aparecieron la tierra, los montes y el mar\", y él es \"principio de todas las cosas y fin de todas\" y \"hace crecer las plantas\". La tercera, del rito de la Diasia (rito 19) y de Zeus Ktesios (capítulo 4, «¿Qué son los epítetos?»). La cuarta, de Zeus como protector de los huéspedes y de los juramentos (capítulo 4) y de Hesíodo (Trabajos y días 256-262), donde la Justicia se sienta junto a Zeus y le avisa cuando alguien la ofende. La quinta, del órfico 15 (versos 10 y 11), \"la paz, que es una diosa\", y del final del himno de Calímaco: \"Danos virtud y riqueza: sin virtud, la riqueza no sabe hacer crecer a las personas, ni la virtud sin bienes\". El saludo final, de Calímaco (\"¡Salve, padre, y salve otra vez!\") y del homérico 23 (verso 4)."
+     "De dónde sale cada estrofa: la primera, del órfico 57, a Hermes que guía las almas por \"el camino sin regreso\", y de las oraciones 26 (\"Hermes, guía de las almas, acompáñale en su camino\") y 65 (\"Hermes, llévales mi recuerdo\"). La segunda, del órfico 29 (Perséfone, \"reina de los de debajo de la tierra\"), del órfico 18, a Plutón, otro nombre griego de Hades (\"tú que recibes a muchos\"; Hades \"el hospitalario\") y de la oración 26 (\"Perséfone y Hades, recibidle con bondad. Que la tierra te sea leve\"). La tercera, del rito de las Genesia (rito 12, paso 4: decir sus nombres en voz alta y algo de cada uno) y de las laminillas de oro, donde todo depende de la Memoria (capítulo 27). La cuarta, de la oración 27 (\"desde donde esté velará por los que quedamos aquí\") y del rito 12: los atenienses llamaban a los muertos \"los de Deméter\" y sembraban grano sobre las tumbas. La quinta, del órfico 87, a la Muerte: \"te pido que te acerques después de largos tiempos de vida\". El saludo final, del cierre del rito de las Genesia: \"Que descanséis en paz y que vuestro recuerdo no se pierda\".",
+     "Nota: el canto no dice qué pasa después de la muerte: cada helenista tiene su postura (capítulo 27). \"Desde donde estéis\" vale para todas."
     ]
    ],
-   "vozGriega": "Χαίρε, Ζευ"
+   "vozGriega": "Χαίρετε"
   },
   {
-   "n": 18,
-   "id": "salmo-18",
+   "n": 38,
+   "id": "salmo-38",
    "titulo": "Canto a Deméter y Perséfone",
    "fuente": "a partir de los himnos homéricos 2 y 13 y los himnos órficos 29 y 40",
    "himno": {
@@ -1978,7 +4192,7 @@
       "Empiezo a cantar a Deméter,",
       "la de hermosos cabellos, señora de la espiga,",
       "y a su hija, la bellísima Perséfone:",
-      "cuidad de esta ciudad y de nuestra vida."
+      "proteged esta tierra y nuestra vida."
      ]
     },
     {
@@ -2000,9 +4214,9 @@
      "tipo": "estrofa",
      "versos": [
       "Perséfone vuelve cada primavera:",
-      "la vemos en cada brote, en cada semilla;",
+      "está en cada brote, en cada semilla;",
       "en otoño baja a su reino, bajo tierra,",
-      "reina de los de abajo, que da la muerte y la vida."
+      "reina del inframundo, que da la muerte y la vida."
      ]
     },
     {
@@ -2012,7 +4226,7 @@
      "tipo": "estrofa",
      "versos": [
       "Feliz quien ha visto vuestros misterios:",
-      "le espera otra suerte cuando acabe su vida;",
+      "le espera otra suerte en la otra orilla;",
       "enseñadnos a mirar la muerte sin miedo",
       "y a vivir, mientras tanto, con alegría."
      ]
@@ -2026,7 +4240,7 @@
       "Venid cargadas con los frutos del verano,",
       "traed la paz y el buen orden a nuestros días;",
       "que no nos falte el pan en la mesa",
-      "y salud para los nuestros, cada día."
+      "y salud para toda la familia."
      ]
     },
     {
@@ -2036,7 +4250,7 @@
      "tipo": "estrofa",
      "versos": [
       "Salve, madre, y salve, hija:",
-      "volved siempre, como vuelve el trigo."
+      "volved siempre, como vuelve la espiga."
      ]
     },
     {
@@ -2049,14 +4263,127 @@
      "Χαίρετε, Δήμητερ καὶ Κόρη (jérete, dímiter ke kóri): \"salve, Deméter y Kore (Perséfone)\". Como son dos, el saludo va en plural."
     ],
     [
-     "De dónde sale cada estrofa: la primera, del himno homérico 13 (versos 1 a 3): \"Empiezo a cantar a Deméter, la de hermosos cabellos, a ella y a su hija, la bellísima Perséfone. Salve, diosa, y salva esta ciudad\"; \"señora de la espiga\", del órfico 40 (verso 3), \"que alimentas las espigas\". La segunda, del himno homérico 2 (el rapto, la búsqueda con antorchas y la tierra sin fruto; ver el capítulo 28). La tercera, del órfico 29 (versos 12 a 16): Perséfone \"primaveral\", que \"muestras tu cuerpo sagrado en los brotes\", \"casada en otoño\", \"vida y muerte para los mortales\". La cuarta, del homérico 2 (versos 480 a 482), \"feliz quien los ha visto\", y de Cicerón, que decía que en Eleusis se aprendía \"a vivir con alegría y a morir con una esperanza mejor\" (capítulo 28). La quinta, del órfico 40 (versos 18 a 20): \"ven, cargada con los frutos del verano, trayendo la paz y el buen orden, la riqueza y la salud\". El saludo final es composición de esta antología: Perséfone vuelve cada año como vuelve el grano."
+     "De dónde sale cada estrofa: la primera, del himno homérico 13 (versos 1 a 3): \"Empiezo a cantar a Deméter, la de hermosos cabellos, a ella y a su hija, la bellísima Perséfone. Salve, diosa, y salva esta ciudad\"; \"señora de la espiga\", del órfico 40 (verso 3), \"que alimentas las espigas\". La segunda, del himno homérico 2 (el rapto, la búsqueda con antorchas y la tierra sin fruto; ver el capítulo 28). La tercera, del órfico 29 (versos 12 a 16): Perséfone \"primaveral\", que \"muestras tu cuerpo sagrado en los brotes\", \"casada en otoño\", \"vida y muerte para los mortales\". La cuarta, del homérico 2 (versos 480 a 482), \"feliz quien los ha visto\", y de Cicerón, que decía que en Eleusis se aprendía \"a vivir con alegría y a morir con una esperanza mejor\" (capítulo 28). La quinta, del órfico 40 (versos 18 a 20): \"ven, cargada con los frutos del verano, trayendo la paz y el buen orden, la riqueza y la salud\". El saludo final es composición de esta antología: Perséfone vuelve cada año como vuelve la espiga."
     ]
    ],
    "vozGriega": "Χαίρετε, Δήμητερ και Κόρη"
   },
   {
-   "n": 19,
-   "id": "salmo-19",
+   "n": 39,
+   "id": "salmo-39",
+   "titulo": "Canto a Hefesto",
+   "fuente": "a partir del himno homérico 20, el himno órfico 66 y la Ilíada",
+   "himno": {
+    "tipo": "homérico",
+    "n": 20
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 20
+    },
+    {
+     "tipo": "órfico",
+     "n": 66
+    }
+   ],
+   "cuando": "Para las Calquias (30 de Pyanepsion), junto a Atenea, la Hefestia y la Katallageia; antes de un trabajo manual o técnico, al arreglar algo, al empezar o terminar un proyecto, y cuando algo cuesta y hay que buscar la manera.",
+   "apartado": "Fiestas y ritos",
+   "dias": [],
+   "dioses": [
+    "Atenea",
+    "Hefesto"
+   ],
+   "antifona": [
+    "Jaris a ti, Hefesto, señor del fuego:",
+    "guía el arte y el esfuerzo de nuestras manos."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Al nacer, tu madre te arrojó del Olimpo,",
+      "pero las diosas del mar te recogieron y te criaron;",
+      "en una cueva bajo las olas aprendiste a forjar el metal",
+      "y volviste al Olimpo, el más hábil artesano."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Caminas a tu manera, con tus pies torcidos,",
+      "y tus ayudantes de oro te sostienen del brazo;",
+      "tú sabes lo que es abrirse camino cuando todo cuesta,",
+      "y estás con quien lo tiene más difícil, siempre a su lado."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Con Atenea enseñaste los oficios a los mortales,",
+      "que antes vivían en cuevas, como fieras, sin amparo;",
+      "gracias a ti hay fuego en cada hogar,",
+      "y el calor que llevamos dentro también es tu regalo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cuando una tarea me cuesta, ayúdame a encontrar la forma,",
+      "y cuando algo se rompe, a arreglarlo con cuidado;",
+      "dame ingenio y paciencia para cada proyecto",
+      "y fuerza para acabar lo que he empezado."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú, que hiciste reír a los dioses en el Olimpo",
+      "y así calmaste su enfado:",
+      "te ofrezco una llama encendida",
+      "y, con orgullo, el fruto de mi trabajo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, Hefesto, de mucho ingenio:",
+      "danos virtud y prosperidad, año tras año."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ἥφαιστε (jére, ífeste): \"salve, Hefesto\"."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, de su historia (ficha de Hefesto, capítulo 13): Hera lo arrojó del Olimpo al nacer (himno homérico 3, a Apolo), y Tetis y Eurínome, diosas del mar, lo recogieron y lo criaron en una cueva bajo el mar, donde trabajó el metal (Ilíada 18.395-405). La segunda, de la Odisea, donde dice que era cojo desde que nació, y de la Ilíada (18.417-421), donde unas sirvientas de oro, que pensaban y hablaban, lo sostenían al caminar; lo demás es composición de esta antología. La tercera, del himno homérico 20 (versos 2 a 7): con Atenea enseñó los oficios a los seres humanos, \"que antes vivían en cuevas en los montes, como fieras\"; y del órfico 66 (versos 8 y 13): \"estás en toda casa\" y \"tienes el calor de la naturaleza en nuestros cuerpos\". La cuarta, de sus ofrendas de hoy, \"algo que hayas hecho con tus manos o tu mente, un trabajo terminado\", \"dedicarle un proyecto\" (ficha de Hefesto); es composición de esta antología. La quinta, de la Ilíada: cuando Zeus y Hera discuten, Hefesto sirve el néctar y hace reír a los dioses, y así calma la pelea (1.571-600). El saludo final, de su epíteto Polymetis, \"de mucho ingenio\", y del himno homérico 20 (versos 6 y 8): \"año tras año\", \"danos virtud y prosperidad\"."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ήφαιστε"
+  },
+  {
+   "n": 40,
+   "id": "salmo-40",
    "titulo": "Canto a Dioniso",
    "fuente": "a partir del himno homérico 26 y los himnos órficos 30, 50 y 53",
    "himno": {
@@ -2088,17 +4415,17 @@
     "Dioniso"
    ],
    "antifona": [
-    "Jaris a ti, Dioniso de la hiedra:",
+    "Jaris a ti, Dioniso, que nos liberas:",
     "danos alegría y vida nueva."
    ],
    "partes": [
     {
      "tipo": "estrofa",
      "versos": [
-      "Empiezo a cantar a Dioniso,",
-      "el de la hiedra en el pelo, el que llega con ruido;",
-      "hijo de Zeus y de Sémele,",
-      "las ninfas lo criaron en Nisa cuando era niño."
+      "Empiezo a cantarte, Dioniso,",
+      "hijo de Zeus y de Sémele, coronado de hiedra;",
+      "las ninfas te criaron en los valles de Nisa,",
+      "y llegas con la música, como la primavera."
      ]
     },
     {
@@ -2107,10 +4434,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Tú llenas los bosques de fiesta y de música,",
-      "de hiedra y de laurel, de risas y de gritos;",
-      "el monte entero responde a tu paso",
-      "cuando las ninfas cantan contigo."
+      "Recorres los bosques con las ninfas,",
+      "que cantan y bailan contigo en la arboleda;",
+      "el monte entero responde a sus voces,",
+      "y el eco de las flautas llena la tierra."
      ]
     },
     {
@@ -2120,9 +4447,9 @@
      "tipo": "estrofa",
      "versos": [
       "Señor de la viña y de los racimos,",
-      "para ti es el primer vaso de vino;",
-      "que alegre la mesa sin hacer daño,",
-      "y que nadie se quede solo, sin amigos."
+      "para ti es el primer vino de la cosecha;",
+      "que el vino nos alegre con medida",
+      "y que nadie se quede fuera de la fiesta."
      ]
     },
     {
@@ -2131,10 +4458,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Naciste tres veces, y cada año",
-      "vuelves, como el brote en el tronco dormido;",
-      "Lisio, tú que liberas, suelta lo que nos pesa",
-      "y déjanos ligeros, alegres y vivos."
+      "Naciste tres veces, y vuelves cada año,",
+      "como la vid que despierta cuando el frío se aleja;",
+      "tú, que desatas los nudos del alma,",
+      "llévate contigo nuestras penas."
      ]
     },
     {
@@ -2143,10 +4470,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Escúchanos, feliz, e inspíranos,",
-      "bondadoso, con el ánimo tranquilo;",
-      "que volvamos con alegría a esta fiesta,",
-      "y de esta, a muchos años, todos unidos."
+      "Escucha nuestra voz, Dioniso, e inspíranos;",
+      "ven a esta casa y siéntate a la mesa;",
+      "que cada año volvamos a celebrarte",
+      "con el corazón alegre y la copa llena."
      ]
     },
     {
@@ -2169,57 +4496,49 @@
      "Χαῖρε, Διόνυσε (jére, diónise): \"salve, Dioniso\"."
     ],
     [
-     "Títulos: Lisio, \"el que libera\"."
-    ],
-    [
-     "De dónde sale cada estrofa: la primera, del himno homérico 26 (versos 1 a 5): \"el de la cabellera de hiedra, el estruendoso, hijo de Zeus y de Sémele\", criado por las ninfas en los valles de Nisa. La segunda, del homérico 26 (versos 7 a 10): recorría los bosques \"cubierto de hiedra y de laurel\", las ninfas lo seguían \"y un estruendo llenaba el bosque\". La tercera, del órfico 30 (verso 5), \"que crías racimos\", y del rito de las Antesterias (rito 18): \"el vino nuevo es para ti primero\". El verso de \"sin hacer daño\" y \"que nadie se quede solo\" es composición de esta antología, en el espíritu de los Choes, cuando cada uno bebía con los demás. La cuarta, del órfico 30 (verso 2), \"nacido tres veces\"; del órfico 53, a Dioniso \"el que vuelve cada año\"; y del órfico 50, a Dioniso Lisio, \"el que libera\". La quinta, del órfico 30 (versos 8 y 9), \"escucha mi voz, feliz, e inspírame, dulce\", y del final del homérico 26 (versos 12 y 13): \"concédenos llegar de nuevo con alegría a esta estación, y de esta estación, a muchos años más\". El saludo final, del homérico 26 (verso 11), con el grito de las fiestas de Dioniso."
+     "De dónde sale cada estrofa: la primera, del himno homérico 26 (versos 1 a 5): \"el de la cabellera de hiedra, el estruendoso, hijo de Zeus y de Sémele\", criado por las ninfas en los valles de Nisa. La segunda, del homérico 26 (versos 7 a 10): recorría los bosques \"cubierto de hiedra y de laurel\", las ninfas lo seguían \"y un estruendo llenaba el bosque\". La tercera, del órfico 30 (verso 5), \"que crías racimos\", y del rito de las Antesterias (rito 18): \"el vino nuevo es para ti primero\". Los versos de \"con medida\" y \"que nadie se quede fuera de la fiesta\" son composición de esta antología, en el espíritu de los Choes, cuando cada persona bebía de su propia jarra, pero en compañía. La cuarta, del órfico 30 (verso 2), \"nacido tres veces\"; del órfico 53, a Dioniso \"el que vuelve cada año\"; y del órfico 50, a Dioniso Lisio, \"el que libera\" (del verbo griego lýo, \"desatar, soltar\"): de ahí \"tú, que desatas los nudos del alma\". La quinta, del órfico 30 (versos 8 y 9), \"escucha mi voz e inspírame\", y del final del homérico 26 (versos 12 y 13): \"concédenos llegar de nuevo con alegría a esta estación, y de esta estación, a muchos años más\". El saludo final, del homérico 26 (verso 11), con el grito de las fiestas de Dioniso."
     ]
    ],
    "vozGriega": "Χαίρε, Διόνυσε"
   },
   {
-   "n": 20,
-   "id": "salmo-20",
-   "titulo": "Canto por los difuntos",
-   "fuente": "a partir de las oraciones 26, 27 y 65, el rito de las Genesia y los himnos órficos 18, 29, 57 y 87",
+   "n": 41,
+   "id": "salmo-41",
+   "titulo": "Canto a Hera",
+   "fuente": "a partir del himno homérico 12 y el himno órfico 16",
    "himno": {
-    "tipo": "órfico",
-    "n": 18
+    "tipo": "homérico",
+    "n": 12
    },
    "himnos": [
     {
-     "tipo": "órfico",
-     "n": 18
+     "tipo": "homérico",
+     "n": 12
     },
     {
      "tipo": "órfico",
-     "n": 29
-    },
-    {
-     "tipo": "órfico",
-     "n": 57
-    },
-    {
-     "tipo": "órfico",
-     "n": 87
+     "n": 16
     }
    ],
-   "cuando": "Para las Genesia (5 de Boedromion), el tercer día de las Antesterias, el Deipnon, los aniversarios de tus difuntos y cuando alguien se ha ido.",
+   "cuando": "Para la Theogamia (27 de Gamelion), la boda sagrada de Zeus y Hera, y la Katallageia; para bodas, aniversarios y compromisos, y para pedir que no se rompa un lazo o para hacer las paces.",
    "apartado": "Fiestas y ritos",
    "dias": [],
-   "dioses": [],
+   "dioses": [
+    "Zeus",
+    "Hera"
+   ],
    "antifona": [
-    "Jaris a vosotros, los que os fuisteis:",
-    "no os olvidamos."
+    "Jaris a ti, Hera, la del trono de oro:",
+    "cuida los lazos que unen a quienes se aman."
    ],
    "partes": [
     {
      "tipo": "estrofa",
      "versos": [
-      "Hermes, que acompañas a las almas",
-      "por el camino sin regreso, paso a paso,",
-      "lleva hasta ellos nuestro recuerdo",
-      "y diles que aquí nadie los ha olvidado."
+      "Hija de Rea, hermana y esposa de Zeus,",
+      "señora de los dioses, de belleza extraordinaria;",
+      "en el Olimpo te honran igual que a él,",
+      "y en todo el cielo no hay reina más alta."
      ]
     },
     {
@@ -2228,10 +4547,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Perséfone, reina de los de abajo,",
-      "y tú, Plutón, que a tantos has guardado,",
-      "recibidlos con bondad en vuestra casa,",
-      "y que la tierra les sea leve, como un abrazo."
+      "Estás en el aire que respiramos,",
+      "madre de la lluvia que cae y del viento que pasa;",
+      "sin ti nada llega a conocer la vida,",
+      "y tu brisa da aliento al cuerpo y al alma."
      ]
     },
     {
@@ -2240,10 +4559,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Decimos sus nombres en voz alta",
-      "y lo que recordamos de cada uno, despacio;",
-      "Mnemósine, Memoria, no dejes que se borre",
-      "nada de lo que vivimos a su lado."
+      "Tú unes a quienes se prometen amor,",
+      "y das fuerza a la promesa cuando cuesta guardarla;",
+      "cuida a las parejas y a las familias:",
+      "que en ellas haya respeto, confianza y calma."
      ]
     },
     {
@@ -2252,10 +4571,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Desde donde estéis, seguid cerca,",
-      "cuidando a los que nos hemos quedado;",
-      "y que vuestra vida siga, como el trigo",
-      "que vuelve a crecer en el campo sembrado."
+      "Niña, esposa y mujer que vuelve a estar sola:",
+      "así te honramos, porque estás en cada etapa;",
+      "y cada año, al bañarte en la fuente Canato,",
+      "volvías a empezar, limpia y renovada."
      ]
     },
     {
@@ -2264,10 +4583,10 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "A los que seguimos aquí, dioses, cuidadnos:",
-      "que la pena se haga cariño con los años;",
-      "y cuando nos llegue la hora, tarde y sin miedo,",
-      "Hermes, ven a buscarnos y llévanos de la mano."
+      "Tú, que hiciste las paces con Hefesto, tu hijo,",
+      "enséñanos a perdonar y a curar lo que nos separa;",
+      "te ofrezco una granada y un ramo de lirios,",
+      "y te dejo encomendada esta casa."
      ]
     },
     {
@@ -2276,8 +4595,8 @@
     {
      "tipo": "estrofa",
      "versos": [
-      "Que descanséis en paz, los que os fuisteis:",
-      "que vuestro recuerdo no se pierda."
+      "Salve, Hera, la de los brazos blancos:",
+      "recibe con agrado mi canto y mi palabra."
      ]
     },
     {
@@ -2287,14 +4606,128 @@
    "final": [
     [
      "Para cerrar, en griego:",
-     "Χαίρετε (jérete): \"que estéis bien\". En las tumbas griegas, la despedida a los muertos era la misma palabra con la que se saluda a los dioses: \"χαῖρε\", en plural \"χαίρετε\"."
+     "Χαῖρε, Ἥρα (jére, íra): \"salve, Hera\"."
     ],
     [
-     "De dónde sale cada estrofa: la primera, del órfico 57, a Hermes que guía las almas por \"el camino sin regreso\", y de las oraciones 26 (\"Hermes, guía de las almas, acompáñale en su camino\") y 65 (\"Hermes, llévales mi recuerdo\"). La segunda, del órfico 29 (Perséfone, \"reina de los de debajo de la tierra\"), del órfico 18 (Plutón, \"tú que recibes a muchos\") y de la oración 26 (\"Perséfone y Hades, recibidle con bondad. Que la tierra te sea leve\"). La tercera, del rito de las Genesia (rito 12, paso 4: decir sus nombres en voz alta y algo de cada uno) y de las laminillas de oro, donde todo depende de la Memoria (capítulo 27). La cuarta, de la oración 27 (\"desde donde esté velará por los que quedamos aquí\") y del rito 12: los atenienses llamaban a los muertos \"los de Deméter\" y sembraban grano sobre las tumbas. La quinta, del órfico 87, a la Muerte: \"te pido que te acerques después de largos tiempos de vida\". El saludo final, del cierre del rito de las Genesia: \"Que descanséis en paz y que vuestro recuerdo no se pierda\".",
-     "Nota: el canto no dice qué pasa después de la muerte: cada helenista tiene su postura (capítulo 27). \"Desde donde estéis\" vale para todas."
+     "De dónde sale cada estrofa: la primera, del himno homérico 12 (versos 1 a 5): \"Hera, la del trono de oro, a quien dio a luz Rea, reina de los inmortales, de belleza extraordinaria, hermana y esposa de Zeus\", a quien los dioses del Olimpo \"veneran y honran igual que a Zeus\". La segunda, del órfico 16 (versos 1 a 6): los órficos unían a Hera con el aire; es \"madre de las lluvias, nodriza de los vientos\", da \"brisas que alimentan el alma\", y \"sin ti nada llega a conocer la vida\". La tercera, de sus nombres de culto Teleia y Zygia, \"la que lleva a la plenitud\" y \"la que une\" (ficha de Hera, capítulo 13); el ruego por las parejas y las familias es composición de esta antología. La cuarta, de Pausanias: en Estínfalo la honraban como Pais, Teleia y Khera, niña, esposa y mujer que vuelve a estar sola (8.22.2), y en Argos se contaba que cada año se bañaba en la fuente Canato y volvía a ser doncella (2.38.2). La quinta, de la reconciliación de Hera y Hefesto, que celebra la fiesta moderna Katallageia, y de sus ofrendas (granadas, lirios; ficha de Hera, capítulo 13). El saludo final, del epíteto homérico Leukolenos, \"la de los brazos blancos\", y del saludo que completa el himno homérico 12 en esta antología: \"recibe con agrado mi canto\"."
     ]
    ],
-   "vozGriega": "Χαίρετε"
+   "vozGriega": "Χαίρε, Ήρα"
+  },
+  {
+   "n": 42,
+   "id": "salmo-42",
+   "titulo": "Canto a Zeus",
+   "fuente": "a partir del himno 1 de Calímaco, el himno homérico 23 y el himno órfico 15",
+   "himno": {
+    "tipo": "homérico",
+    "n": 23
+   },
+   "himnos": [
+    {
+     "tipo": "homérico",
+     "n": 23
+    },
+    {
+     "tipo": "órfico",
+     "n": 15
+    }
+   ],
+   "cuando": "Para las fiestas de Zeus (como la Diasia, el 23 de Anthesterion), para pedir por la familia y la casa, y cuando se necesite justicia.",
+   "apartado": "Fiestas y ritos",
+   "dias": [],
+   "dioses": [
+    "Zeus"
+   ],
+   "antifona": [
+    "Jaris a ti, Zeus, padre de dioses y mortales:",
+    "danos virtud y prosperidad."
+   ],
+   "partes": [
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Cantaré a Zeus, el más grande de los dioses,",
+      "el que ve de lejos, señor del trueno;",
+      "Temis se sienta a su lado",
+      "y le habla al oído con sabios consejos."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Por ti nacieron la tierra y los montes,",
+      "el mar y todo lo que guarda el cielo;",
+      "tú eres el principio y el fin de todo,",
+      "y haces crecer las plantas con la lluvia y el viento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Zeus Meilichios, el bueno, el de las familias,",
+      "recibe lo poco que hoy te ofrecemos;",
+      "Zeus Ktesios, que guardas lo que hay en casa,",
+      "que no nos falte nunca ni el pan ni el fuego."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Tú cuidas a quien llama a la puerta,",
+      "a quien viene de lejos y pide techo;",
+      "y la Justicia, tu hija, te avisa",
+      "cuando alguien rompe un juramento."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Padre, escúchanos: danos salud,",
+      "la paz, que es una diosa, y el sustento;",
+      "y danos virtud y bienes a la vez,",
+      "que lo uno sin lo otro no hace crecer a un pueblo."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    },
+    {
+     "tipo": "estrofa",
+     "versos": [
+      "Salve, padre, y salve otra vez, hijo de Crono:",
+      "sé bueno con esta casa, el más grande y excelso."
+     ]
+    },
+    {
+     "tipo": "antifona"
+    }
+   ],
+   "final": [
+    [
+     "Para cerrar, en griego:",
+     "Χαῖρε, Ζεῦ (jére, zef): \"salve, Zeus\"."
+    ],
+    [
+     "Títulos: Meilichios, \"el benévolo\", el que se deja aplacar (el de la Diasia); Ktesios, \"el de las provisiones\", el que guarda la despensa de la casa."
+    ],
+    [
+     "De dónde sale cada estrofa: la primera, del himno homérico 23 (versos 1 a 3), donde Temis se sienta junto a Zeus, inclinada hacia él, y le habla con palabras sabias. La segunda, del órfico 15 (versos 3 a 9): de la cabeza de Zeus \"aparecieron la tierra, los montes y el mar\", y él es \"principio de todas las cosas y fin de todas\" y \"hace crecer las plantas\". La tercera, del rito de la Diasia (rito 19) y de Zeus Ktesios (capítulo 4, «¿Qué son los epítetos?»). La cuarta, de Zeus como protector de los huéspedes y de los juramentos (capítulo 4) y de Hesíodo (Trabajos y días 256-262), donde la Justicia se sienta junto a Zeus y le avisa cuando alguien la ofende. La quinta, del órfico 15 (versos 10 y 11), \"la paz, que es una diosa\", y del final del himno de Calímaco: \"Danos virtud y riqueza: sin virtud, la riqueza no sabe hacer crecer a las personas, ni la virtud sin bienes\". El saludo final, de Calímaco (\"¡Salve, padre, y salve otra vez!\") y del homérico 23 (verso 4)."
+    ]
+   ],
+   "vozGriega": "Χαίρε, Ζευ"
   }
  ],
  "sobreGriego": "Cada canto termina con una frase corta en griego («Χαῖρε» y el nombre del dios), con su pronunciación y su traducción, para que cualquiera la pueda decir. En la pronunciación, la «z» suena como en «zapato», tal como se dice en España (es la letra θ), y no como una «s» (capítulo 7). La «j» es suave, como una «h» aspirada (la letra χ)."

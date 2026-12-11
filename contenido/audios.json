@@ -440,21 +440,21 @@
     "cantos-a-los-dioses/s03",
     "cantos-a-los-dioses/s04",
     "cantos-a-los-dioses/s05",
-    "cantos-a-los-dioses/s06",
-    "cantos-a-los-dioses/s07",
-    "cantos-a-los-dioses/s08",
     "cantos-a-los-dioses/s09",
     "cantos-a-los-dioses/s10",
     "cantos-a-los-dioses/s11",
-    "cantos-a-los-dioses/s12",
     "cantos-a-los-dioses/s13",
-    "cantos-a-los-dioses/s14",
-    "cantos-a-los-dioses/s15",
     "cantos-a-los-dioses/s16",
-    "cantos-a-los-dioses/s17",
-    "cantos-a-los-dioses/s18",
-    "cantos-a-los-dioses/s19",
-    "cantos-a-los-dioses/s20"
+    "cantos-a-los-dioses/s31",
+    "cantos-a-los-dioses/s32",
+    "cantos-a-los-dioses/s33",
+    "cantos-a-los-dioses/s34",
+    "cantos-a-los-dioses/s35",
+    "cantos-a-los-dioses/s36",
+    "cantos-a-los-dioses/s37",
+    "cantos-a-los-dioses/s38",
+    "cantos-a-los-dioses/s40",
+    "cantos-a-los-dioses/s42"
    ],
    "bytes": 81985639
   }
@@ -4814,24 +4814,10 @@
    "id": "cantos-a-los-dioses/s01",
    "bloque": "cantos-a-los-dioses",
    "archivo": "audios/cantos-a-los-dioses/s01.mp3",
-   "titulo": "Canto a Atenea",
-   "version": "",
-   "cap": "cancionero",
-   "a": "salmo-1",
-   "dioses": [
-    "Atenea"
-   ],
-   "bytes": 3843177,
-   "huella": "aa7af49450"
-  },
-  {
-   "id": "cantos-a-los-dioses/s02",
-   "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s02.mp3",
    "titulo": "Canto a Hestia",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-2",
+   "a": "salmo-1",
    "dioses": [
     "Hestia"
    ],
@@ -4839,27 +4825,13 @@
    "huella": "34f57bba5a"
   },
   {
-   "id": "cantos-a-los-dioses/s03",
+   "id": "cantos-a-los-dioses/s02",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s03.mp3",
-   "titulo": "Canto a Apolo",
-   "version": "",
-   "cap": "cancionero",
-   "a": "salmo-3",
-   "dioses": [
-    "Apolo"
-   ],
-   "bytes": 3919455,
-   "huella": "4b8154c7b8"
-  },
-  {
-   "id": "cantos-a-los-dioses/s04",
-   "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s04.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s02.mp3",
    "titulo": "Canto de la Noumenia",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-4",
+   "a": "salmo-2",
    "dioses": [
     "Hestia",
     "Hécate",
@@ -4867,6 +4839,32 @@
    ],
    "bytes": 3992598,
    "huella": "89beca355f"
+  },
+  {
+   "id": "cantos-a-los-dioses/s03",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s03.mp3",
+   "titulo": "Canto al Agathos Daimon",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-3",
+   "dioses": [],
+   "bytes": 3980059,
+   "huella": "dbef639b6d"
+  },
+  {
+   "id": "cantos-a-los-dioses/s04",
+   "bloque": "cantos-a-los-dioses",
+   "archivo": "audios/cantos-a-los-dioses/s04.mp3",
+   "titulo": "Canto a Atenea",
+   "version": "",
+   "cap": "cancionero",
+   "a": "salmo-4",
+   "dioses": [
+    "Atenea"
+   ],
+   "bytes": 3843177,
+   "huella": "aa7af49450"
   },
   {
    "id": "cantos-a-los-dioses/s05",
@@ -4883,13 +4881,13 @@
    "huella": "01b450f677"
   },
   {
-   "id": "cantos-a-los-dioses/s06",
+   "id": "cantos-a-los-dioses/s09",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s06.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s09.mp3",
    "titulo": "Canto a Ártemis",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-6",
+   "a": "salmo-9",
    "dioses": [
     "Ártemis"
    ],
@@ -4897,25 +4895,27 @@
    "huella": "716b35add6"
   },
   {
-   "id": "cantos-a-los-dioses/s07",
+   "id": "cantos-a-los-dioses/s10",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s07.mp3",
-   "titulo": "Canto al Agathos Daimon",
+   "archivo": "audios/cantos-a-los-dioses/s10.mp3",
+   "titulo": "Canto a Apolo",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-7",
-   "dioses": [],
-   "bytes": 3980059,
-   "huella": "dbef639b6d"
+   "a": "salmo-10",
+   "dioses": [
+    "Apolo"
+   ],
+   "bytes": 3919455,
+   "huella": "4b8154c7b8"
   },
   {
-   "id": "cantos-a-los-dioses/s08",
+   "id": "cantos-a-los-dioses/s11",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s08.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s11.mp3",
    "titulo": "Canto a Poseidón",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-8",
+   "a": "salmo-11",
    "dioses": [
     "Poseidón"
    ],
@@ -4923,13 +4923,13 @@
    "huella": "416d9656cc"
   },
   {
-   "id": "cantos-a-los-dioses/s09",
+   "id": "cantos-a-los-dioses/s13",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s09.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s13.mp3",
    "titulo": "Canto a las Musas",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-9",
+   "a": "salmo-13",
    "dioses": [
     "Las Musas"
    ],
@@ -4937,13 +4937,13 @@
    "huella": "d57a85c697"
   },
   {
-   "id": "cantos-a-los-dioses/s10",
+   "id": "cantos-a-los-dioses/s16",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s10.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s16.mp3",
    "titulo": "Canto del Deipnon",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-10",
+   "a": "salmo-16",
    "dioses": [
     "Hécate"
    ],
@@ -4951,99 +4951,97 @@
    "huella": "62c730d164"
   },
   {
-   "id": "cantos-a-los-dioses/s11",
+   "id": "cantos-a-los-dioses/s31",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s11.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s31.mp3",
    "titulo": "Canto al despertar",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-11",
+   "a": "salmo-31",
    "dioses": [],
    "bytes": 4035439,
    "huella": "c9ccb94380"
   },
   {
-   "id": "cantos-a-los-dioses/s12",
+   "id": "cantos-a-los-dioses/s32",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s12.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s32.mp3",
    "titulo": "Canto antes de dormir",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-12",
+   "a": "salmo-32",
    "dioses": [],
    "bytes": 4220386,
    "huella": "b57a71a218"
   },
   {
-   "id": "cantos-a-los-dioses/s13",
+   "id": "cantos-a-los-dioses/s33",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s13.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s33.mp3",
    "titulo": "Canto cuando tengo miedo",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-13",
+   "a": "salmo-33",
    "dioses": [],
    "bytes": 4101267,
    "huella": "1e9549af10"
   },
   {
-   "id": "cantos-a-los-dioses/s14",
+   "id": "cantos-a-los-dioses/s34",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s14.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s34.mp3",
    "titulo": "Canto en una mala época",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-14",
+   "a": "salmo-34",
    "dioses": [],
    "bytes": 4096043,
    "huella": "c9cc08d2ec"
   },
   {
-   "id": "cantos-a-los-dioses/s15",
+   "id": "cantos-a-los-dioses/s35",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s15.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s35.mp3",
    "titulo": "Canto por alguien enfermo",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-15",
+   "a": "salmo-35",
    "dioses": [],
    "bytes": 4482655,
    "huella": "913a9223d3"
   },
   {
-   "id": "cantos-a-los-dioses/s16",
+   "id": "cantos-a-los-dioses/s36",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s16.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s36.mp3",
    "titulo": "Canto para dar las gracias",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-16",
+   "a": "salmo-36",
    "dioses": [],
    "bytes": 3937218,
    "huella": "c535400571"
   },
   {
-   "id": "cantos-a-los-dioses/s17",
+   "id": "cantos-a-los-dioses/s37",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s17.mp3",
-   "titulo": "Canto a Zeus",
+   "archivo": "audios/cantos-a-los-dioses/s37.mp3",
+   "titulo": "Canto por los difuntos",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-17",
-   "dioses": [
-    "Zeus"
-   ],
-   "bytes": 4185904,
-   "huella": "7e5f9b2160"
+   "a": "salmo-37",
+   "dioses": [],
+   "bytes": 3882884,
+   "huella": "cc7e6c61dc"
   },
   {
-   "id": "cantos-a-los-dioses/s18",
+   "id": "cantos-a-los-dioses/s38",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s18.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s38.mp3",
    "titulo": "Canto a Deméter y Perséfone",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-18",
+   "a": "salmo-38",
    "dioses": [
     "Deméter",
     "Perséfone",
@@ -5053,13 +5051,13 @@
    "huella": "e7c22b7d01"
   },
   {
-   "id": "cantos-a-los-dioses/s19",
+   "id": "cantos-a-los-dioses/s40",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s19.mp3",
+   "archivo": "audios/cantos-a-los-dioses/s40.mp3",
    "titulo": "Canto a Dioniso",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-19",
+   "a": "salmo-40",
    "dioses": [
     "Dioniso"
    ],
@@ -5067,16 +5065,18 @@
    "huella": "18dad1fb04"
   },
   {
-   "id": "cantos-a-los-dioses/s20",
+   "id": "cantos-a-los-dioses/s42",
    "bloque": "cantos-a-los-dioses",
-   "archivo": "audios/cantos-a-los-dioses/s20.mp3",
-   "titulo": "Canto por los difuntos",
+   "archivo": "audios/cantos-a-los-dioses/s42.mp3",
+   "titulo": "Canto a Zeus",
    "version": "",
    "cap": "cancionero",
-   "a": "salmo-20",
-   "dioses": [],
-   "bytes": 3882884,
-   "huella": "cc7e6c61dc"
+   "a": "salmo-42",
+   "dioses": [
+    "Zeus"
+   ],
+   "bytes": 4185904,
+   "huella": "7e5f9b2160"
   }
  ],
  "dioses": {
@@ -5105,7 +5105,7 @@
    "musica-antigua/himno-de-limenio-segundo-himno-delfico-practica-verso-a-verso",
    "musica-antigua/himno-de-limenio-version-completa-con-las-secciones-8-y-9-compuestas",
    "himnos-de-calimaco/c2",
-   "cantos-a-los-dioses/s03"
+   "cantos-a-los-dioses/s10"
   ],
   "Ares": [
    "himnos-homericos/h08",
@@ -5118,7 +5118,7 @@
    "himnos-orficos/o36",
    "frases-en-griego/g25",
    "himnos-de-calimaco/c3",
-   "cantos-a-los-dioses/s06"
+   "cantos-a-los-dioses/s09"
   ],
   "Asclepio": [
    "himnos-homericos/h16",
@@ -5135,7 +5135,7 @@
    "frases-en-griego/g23",
    "frases-en-griego/g39",
    "himnos-de-calimaco/c5",
-   "cantos-a-los-dioses/s01"
+   "cantos-a-los-dioses/s04"
   ],
   "Crono": [
    "himnos-homericos/h23",
@@ -5147,7 +5147,7 @@
    "himnos-orficos/o40",
    "frases-en-griego/g28",
    "himnos-de-calimaco/c6",
-   "cantos-a-los-dioses/s18"
+   "cantos-a-los-dioses/s38"
   ],
   "Dioniso": [
    "himnos-homericos/h01",
@@ -5161,7 +5161,7 @@
    "himnos-orficos/o52",
    "himnos-orficos/o53",
    "frases-en-griego/g30",
-   "cantos-a-los-dioses/s19"
+   "cantos-a-los-dioses/s40"
   ],
   "Eos": [
    "himnos-orficos/o78",
@@ -5181,8 +5181,8 @@
    "himnos-de-proclo/p6",
    "oraciones/r103",
    "frases-en-griego/g32",
-   "cantos-a-los-dioses/s04",
-   "cantos-a-los-dioses/s10"
+   "cantos-a-los-dioses/s02",
+   "cantos-a-los-dioses/s16"
   ],
   "Hefesto": [
    "himnos-homericos/h20",
@@ -5227,8 +5227,8 @@
    "frases-en-griego/g37",
    "como-recitar-y-cantar-los-himnos/himno-a-hestia-voz-sintetica-recitando-con-bordon",
    "como-recitar-y-cantar-los-himnos/himno-a-hestia-completo-formula-suave",
-   "cantos-a-los-dioses/s02",
-   "cantos-a-los-dioses/s04"
+   "cantos-a-los-dioses/s01",
+   "cantos-a-los-dioses/s02"
   ],
   "Hipnos": [
    "himnos-orficos/o85",
@@ -5246,7 +5246,7 @@
    "himnos-orficos/o76",
    "himnos-de-proclo/p3",
    "frases-en-griego/g36",
-   "cantos-a-los-dioses/s09"
+   "cantos-a-los-dioses/s13"
   ],
   "Las ninfas": [
    "himnos-orficos/o51"
@@ -5277,17 +5277,17 @@
   "Pan": [
    "himnos-homericos/h19",
    "himnos-orficos/o11",
-   "cantos-a-los-dioses/s18"
+   "cantos-a-los-dioses/s38"
   ],
   "Perséfone": [
    "himnos-orficos/o29",
-   "cantos-a-los-dioses/s18"
+   "cantos-a-los-dioses/s38"
   ],
   "Poseidón": [
    "himnos-homericos/h22",
    "himnos-orficos/o17",
    "frases-en-griego/g29",
-   "cantos-a-los-dioses/s08"
+   "cantos-a-los-dioses/s11"
   ],
   "Rea": [
    "himnos-orficos/o14"
@@ -5295,7 +5295,7 @@
   "Selene": [
    "himnos-homericos/h32",
    "himnos-orficos/o09",
-   "cantos-a-los-dioses/s04"
+   "cantos-a-los-dioses/s02"
   ],
   "Tánatos": [
    "himnos-orficos/o87"
@@ -5318,7 +5318,7 @@
    "frases-en-griego/g09",
    "frases-en-griego/g21",
    "himnos-de-calimaco/c1",
-   "cantos-a-los-dioses/s17"
+   "cantos-a-los-dioses/s42"
   ]
  },
  "bytes": 942498949

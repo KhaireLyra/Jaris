@@ -43,7 +43,7 @@
   function portada(a) {
     const el = a.el, raiz = el('div', { class: 'cancionero' }, el('h1', { texto: 'Cantos a los dioses' }));
     datos.intro.forEach(function (t) { raiz.append(el('p', { texto: t })); });
-    raiz.append(el('p', { texto: 'Cada canto tiene su texto, la antífona marcada y un modo para cantarlo verso a verso, con letra grande.' }));
+    raiz.append(el('p', { texto: 'Cada canto tiene su texto, el efimnio (el estribillo) marcado y un modo para cantarlo verso a verso, con letra grande.' }));
     (datos.apartados || []).forEach(function (ap) {
       const lista = datos.salmos.filter(function (s) { return s.apartado === ap; });
       raiz.append(el('h2', { texto: ap }));
@@ -82,14 +82,14 @@
     }
     raiz.append(el('p', {}, el('a', { class: 'boton', href: '#/cancionero/' + s.n + '/cantar' }, 'Cantar verso a verso')));
 
-    raiz.append(el('h2', { texto: 'Antífona' }),
+    raiz.append(el('h2', { texto: 'Efimnio' }),
       el('p', { class: 'buz-ayuda', texto: 'Se canta al principio, entre estrofa y estrofa, y al final.' }),
       parrafo(el, s.antifona, 'canc-antifona'));
     raiz.append(el('h2', { texto: 'El canto' }));
     let e = 0;
     s.partes.forEach(function (p) {
       if (p.tipo === 'antifona') {
-        const r = el('p', { class: 'canc-repite' }, el('strong', { texto: 'Antífona: ' }));
+        const r = el('p', { class: 'canc-repite' }, el('strong', { texto: 'Efimnio: ' }));
         r.append(conGriego(el, s.antifona.join(' ')));
         raiz.append(r);
       } else {
@@ -130,7 +130,7 @@
     let pos = 0;
     try { const g = JSON.parse(localStorage.getItem(clave)) || {}; if (g[s.id] && g[s.id] < versos.length) pos = g[s.id]; } catch (e) { /* nada */ }
     const raiz = el('div', { class: 'cancionero cantar' }, el('h1', { texto: 'Cantar: ' + s.titulo }),
-      el('p', { texto: 'Pasa de verso con el botón «Siguiente». La antífona va marcada. Se recuerda por dónde ibas.' }));
+      el('p', { texto: 'Pasa de verso con el botón «Siguiente». El efimnio va marcado. Se recuerda por dónde ibas.' }));
     const donde = el('p', { class: 'canc-donde' });
     const verso = el('p', { class: 'canc-verso', 'aria-live': 'polite', 'aria-atomic': 'true' });
     const anterior = el('button', { type: 'button', class: 'secundario', texto: 'Anterior' });
@@ -138,9 +138,9 @@
     const principio = el('button', { type: 'button', class: 'secundario', texto: 'Volver al principio' });
     function pintar(decir) {
       const v = versos[pos];
-      donde.textContent = 'Verso ' + (pos + 1) + ' de ' + versos.length + (v.antifona ? ', antífona' : ', estrofa ' + v.estrofa);
+      donde.textContent = 'Verso ' + (pos + 1) + ' de ' + versos.length + (v.antifona ? ', efimnio' : ', estrofa ' + v.estrofa);
       verso.replaceChildren();
-      if (v.antifona) verso.append(el('span', { class: 'canc-marca', texto: 'Antífona: ' }));
+      if (v.antifona) verso.append(el('span', { class: 'canc-marca', texto: 'Efimnio: ' }));
       if (!decir) verso.setAttribute('aria-live', 'off');
       verso.append(conGriego(el, v.texto));
       if (!decir) setTimeout(function () { verso.setAttribute('aria-live', 'polite'); }, 50);

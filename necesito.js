@@ -195,7 +195,7 @@
       vs.forEach(function (v, i) { if (i) p.append(el('br')); p.append(v); });
       return p;
     };
-    caja.append(el('p', {}, el('strong', { texto: 'Antífona' })), lineas(s.antifona, 'canc-antifona'));
+    caja.append(el('p', {}, el('strong', { texto: 'Efimnio' })), lineas(s.antifona, 'canc-antifona'));
     let e = 0;
     s.partes.forEach(function (p) {
       if (p.tipo === 'antifona') return;

@@ -3,8 +3,8 @@
  "subtitulo": "Antología del helenismo",
  "autora": "Khaire Lyra",
  "edicion": "Segunda edición, 2026",
- "fecha": "2026-12-10",
- "fechaTexto": "10 de diciembre de 2026",
+ "fecha": "2026-12-11",
+ "fechaTexto": "11 de diciembre de 2026",
  "portada": {
   "imagen": "img/file182.jpg",
   "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
@@ -2132,6 +2132,36 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-11",
+   "fechaTexto": "11 de diciembre de 2026",
+   "cambios": [
+    "23 cantos nuevos en los Cantos a los dioses, que ahora son 42. Para los días del mes: Afrodita, Eros y Heracles (día 4), Rea y Helios (día 9) y Selene (día 15, la luna llena). Para otros dioses: Ares, Hades, Pan, las Ninfas, Gea, Ilitia, Filotes, Tique, Kairós, las Horas, Nyx, Hipnos, Mnemósine y Eos. Y para las fiestas: Hefesto (las Calquias) y Hera (la Theogamia).",
+    "Los 20 cantos que ya había están revisados uno a uno, para que suenen solemnes y naturales a la vez y los pueda cantar cualquier persona, sea cual sea su género. El canto a Dioniso está hecho de nuevo.",
+    "El estribillo de los cantos se llama ahora «efimnio», como en los himnos griegos.",
+    "Los cantos van ahora en el orden del mes: primero Hestia; después, los días del mes, de la Noumenia al Deipnon; luego, los otros dioses; después, los momentos de la vida, y al final, las fiestas del año, en el orden del calendario ateniense. En la aplicación hay un apartado nuevo, «Otros dioses».",
+    "Cada canto nuevo se encuentra también desde la ficha de su dios, desde el día del mes que le toca, desde «Qué leer en cada momento» y, el de Ilitia, desde el rito del nacimiento.",
+    "Los audios de los cantos se harán de nuevo, porque el texto ha cambiado; los cantos nuevos todavía no tienen audio."
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "fechaTexto": "10 de diciembre de 2026",
+   "cambios": [
+    "Tres oraciones nuevas en el capítulo 6: «Para pedir un sueño que te guíe» (Oración 106), «Con las cuentas del collar o la pulsera» (107) y «Al final de la vida» (108).",
+    "En el capítulo 3, cómo hacer una pulsera o un collar de cuentas para rezar: cuántas cuentas, cómo distinguir cada dios al tacto, cómo hacerla y dónde comprarla.",
+    "Fichas nuevas en el capítulo 13: Filotes (la Amistad), Kairós (el momento oportuno) y Despoina. La de Ilitia, la diosa de los partos, está ampliada.",
+    "Las fichas de los dioses y las fiestas en casa tienen datos nuevos de Pausanias: qué se ofrecía a cada dios y dónde.",
+    "En el capítulo 10, recetas sencillas para las fiestas: el kykeon de Deméter, la panspermia, las tortas de miel y sésamo, la torta redonda con luces para Ártemis, los higos con nueces y miel y las barritas de sésamo y miel.",
+    "En el capítulo 9, cada día del mes tiene ahora un gesto sencillo para el dios de ese día.",
+    "En el apéndice A9, «La devoción en lo cotidiano»: cosas de cada día que se pueden dedicar a un dios.",
+    "Preguntas nuevas en las Preguntas frecuentes: «¿Los griegos hacían maldiciones?» y «¿Y si tengo que desmontar el altar?».",
+    "La luna llena (día 15) se dedica ahora a Selene, como hace la mayoría de los helenistas.",
+    "La oración de Pletón tiene ahora su texto griego en el apéndice A5.",
+    "Los Cantos a los dioses tienen una presentación nueva, y algunos versos están retocados para que suenen más naturales al cantarlos.",
+    "Los audios de los textos que han cambiado se harán de nuevo. Hasta entonces, algunos pueden no coincidir del todo con el texto."
+   ]
+  },
+  {
    "fecha": "2026-12-08",
    "fechaTexto": "8 de diciembre de 2026",
    "cambios": [
@@ -2342,5 +2372,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "be8aab4253c4"
+ "version": "4cd3a071d2ba"
 }
