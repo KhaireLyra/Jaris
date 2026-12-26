@@ -1,0 +1,2431 @@
+{
+ "titulo": "Jaris",
+ "subtitulo": "Antología del helenismo",
+ "autora": "Khaire Lyra",
+ "edicion": "Segunda edición, 2026",
+ "fecha": "2026-12-26",
+ "fechaTexto": "26 de diciembre de 2026",
+ "portada": {
+  "imagen": "img/file179.jpg",
+  "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
+  "ancho": 848,
+  "alto": 1264,
+  "presentacion": "img/presentacion.jpg"
+ },
+ "sinopsis": [
+  "«¿Existe todavía esta religión?»",
+  "Khaire Lyra no llegó al helenismo buscando una fe. Llegó por la mitología griega, de historia en historia y de mito en mito, hasta hacerse esa pregunta. La respuesta la sorprendió: sí, en todo el mundo hay personas que siguen honrando a los dioses griegos. Pero en español casi no había nada.",
+  "Jaris es el libro que le habría gustado encontrar cuando empezó. Oraciones, ritos para hacer en casa, el calendario de fiestas, los dioses, los himnos y los mitos traducidos del griego: todo en un mismo lugar, con honestidad sobre lo que sabemos y lo que no. Y accesible desde el primer día, para cualquier persona, lea como lea.",
+  "Para quien acaba de descubrir el helenismo y para quien lleva años practicándolo. Porque no hace falta hacerlo todo perfecto, ni saberlo todo, ni parecerse a nadie.",
+  "«No escribo esta antología porque haya una gran comunidad hispanohablante. La escribo porque todavía no la hay.»"
+ ],
+ "dedicatoria": [
+  "Χαῖρε, Ἀθηνᾶ.",
+  "Para ti, Atenea, la de los ojos claros.",
+  "Hace no tanto, casi no sabía nada de ti. Empecé por curiosidad: un pódcast, unas lecturas, una pregunta detrás de otra. Y sin darme cuenta, la curiosidad se volvió admiración; la admiración, cercanía; y la cercanía, devoción. Este libro nació de ese camino, y es tuyo.",
+  "Quizá ya me esperabas cuando, de niña, llevaba al cuello un búho de plata.",
+  "Me has enseñado que pensar y creer no son enemigos, que se puede rezar sin dejar de hacerse preguntas, y que mi razón y algo más pueden aprender a convivir. Me has acompañado en los días de estudio y en las noches de dudas. Y cuando creía que solo hablaba yo, aprendí que el silencio no significa que no haya nadie escuchando.",
+  "Lo que siento por ti se parece a esa admiración que, según Platón, nos empuja a querer ser mejores.",
+  "Cuando Odiseo llegó por fin a Ítaca, le dijiste que no lo abandonarías en la desgracia. Yo no sé si me lo merezco tanto como él. No sé explicar lo que siento, pero lo siento, y quiero dejarlo escrito aquí, donde no se borre: estás en mi corazón, y has venido para quedarte. Gracias por estar.",
+  "Este libro ha sido la puerta, no el camino. Lo que siento por ti no termina en su última página.",
+  "Tú, Ergane, que guías las manos que trabajan: cada página de Jaris se escribió pensando en ti. Es mi primera cosecha, y te la ofrezco.",
+  "Y no me olvido de los demás.",
+  "A ti, Hestia, que me diste calma cuando más la necesitaba, y a quien va siempre lo primero.",
+  "A ti, Apolo, por la inspiración y por la música, y por la sonrisa que me salió la primera vez que toqué la lira para ti.",
+  "A ti, Hefesto, compañero de Atenea en el taller, por ayudarme a construir esto con paciencia, pieza a pieza.",
+  "No sé si algún día entenderé por qué aparecisteis en mi vida. Solo sé que, por extraño que parezca, estoy justo donde necesito estar, y que siempre formaréis parte de mí y de mi corazón. Os dejo esta antología como ofrenda, para que quien la lea encuentre el camino un poco más fácil de lo que lo encontré yo.",
+  "Χάριν οἶδα ὑμῖν, θεοί.",
+  "Khaire Lyra"
+ ],
+ "queCambia": {
+  "titulo": "Qué cambia en la segunda edición",
+  "parrafos": [
+   "Si ya tenías la primera edición de Jaris, esto es lo nuevo. Los capítulos siguen en el mismo orden y con los mismos números, y todos conservan su título menos uno: el capítulo 19, que ha crecido y se llama ahora «Teogonía y pasajes de Homero». Todo lo que sabías encontrar sigue en su sitio.",
+   "Para encontrar las cosas más rápido. El capítulo 1, «Qué leer en cada momento», es ahora una guía rápida: empieza diciendo por dónde empezar si es tu primera vez, y después reúne las oraciones del día a día, los himnos, los ritos, los cantos a los dioses y la música, antes de las situaciones de siempre. Cada oración, himno, pasaje de Homero, rito y salmo tiene ahora un código entre paréntesis debajo de su título, como (Oración 12) o (Himno órfico 84), que se busca en un momento, también con una línea braille. Los índices de oraciones, himnos y ritos dicen en cada línea el código, el título, el capítulo y la página. Todo es igual en el libro y en la aplicación.",
+   "Textos nuevos. Oraciones nuevas en el capítulo 6: tres a Eos para despertar, tres a la Noche para acostarse, y otras como «Danos lo bueno», «Al salir de casa, con Atenea», «En tiempos de duda o de silencio», «La oración de la serenidad, al estilo helénico» y «Guíame, Zeus». El capítulo 19 termina ahora con veintiocho pasajes de la Ilíada y la Odisea para rezar y para pensar. El capítulo 25 tiene una parte nueva, «El año del campo», con la oración de la siembra. Hay preguntas frecuentes nuevas en el capítulo 4: si el helenismo tiene un libro sagrado y por qué algunas oraciones cristianas se parecen tanto a las griegas.",
+   "Otras maneras de ser helenista. Al final del capítulo 27 hay un apartado nuevo sobre las distintas ramas del helenismo y lo que piensa cada una de la muerte y del más allá. La reencarnación se presenta como una postura más, no como la única.",
+   "La música. Los capítulos 30, 31 y 32 están reescritos para que se entiendan con o sin conocimientos de música, y con lector de pantalla: cada melodía va nota a nota, con su figura, su compás y su cuerda; primero va cómo se dicen las palabras griegas y después el griego. Están pensados para una lira arpa de dieciséis cuerdas como las que se venden hoy. El Epitafio de Seikilos se puede cantar también en español.",
+   "El griego. El glosario (apéndice A6) dice primero cómo se pronuncia cada palabra y después cómo se escribe en griego, sin letras raras. Los versos del oráculo del alfabeto (capítulo 29) llevan su pronunciación.",
+   "Los audios. Ya tienen grabación todas las oraciones del capítulo 6. En el libro, cada oración e himno con grabación dice debajo de su título cómo se llama su audio y en qué carpeta está, y los audios de las oraciones siguen el orden del libro: «R005» es la Oración 5.",
+   "Ilustraciones nuevas. Cuatro ilustraciones acompañan a los textos nuevos: Telémaco rezando junto al mar, Héctor con su hijo, la oración de la siembra y la vendimia.",
+   "La dedicatoria. El libro y la aplicación empiezan con una dedicatoria a Atenea, sin olvidar a Hestia, Apolo y Hefesto.",
+   "En la aplicación, además: la pantalla «Al despertar», planes de lectura para la noche que siguen donde lo dejaste, «Cuando lo necesites» para los momentos difíciles, sugerencias de lectura según tu diario (apagadas si no las activas, y todo se queda en tu dispositivo), preguntas para pensar cuando repites un plan y la máxima de la semana. «Al despertar» y «Cuando lo necesites» traen también pasajes de Homero."
+  ]
+ },
+ "primero": "ch002",
+ "indices": {
+  "oraciones": "ch060",
+  "himnos": "ch061",
+  "ritos": "ch062",
+  "general": "ch059"
+ },
+ "arbol": [
+  {
+   "cap": "ch001",
+   "titulo": "Parte 0. Antes de empezar",
+   "hijos": [
+    {
+     "cap": "ch002",
+     "titulo": "Bienvenida",
+     "hijos": []
+    },
+    {
+     "cap": "ch003",
+     "titulo": "Capítulo 1. Qué leer en cada momento",
+     "hijos": []
+    },
+    {
+     "cap": "ch004",
+     "titulo": "Capítulo 2. Tus primeras cuatro semanas",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch005",
+   "titulo": "Parte 1. Empezar",
+   "hijos": [
+    {
+     "cap": "ch006",
+     "titulo": "Capítulo 3. Práctica básica en casa",
+     "hijos": []
+    },
+    {
+     "cap": "ch007",
+     "titulo": "Capítulo 4. Preguntas frecuentes de principiantes en el helenismo",
+     "hijos": []
+    },
+    {
+     "cap": "ch008",
+     "titulo": "Capítulo 5. Experiencias de helenistas de hoy",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch009",
+   "titulo": "Parte 2. Rezar",
+   "hijos": [
+    {
+     "cap": "ch010",
+     "titulo": "Capítulo 6. Oraciones para cada momento",
+     "hijos": []
+    },
+    {
+     "cap": "ch011",
+     "titulo": "Capítulo 7. Frases en griego para rezar",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch012",
+   "titulo": "Parte 3. El año sagrado y los ritos",
+   "hijos": [
+    {
+     "cap": "ch013",
+     "titulo": "Capítulo 8. Calendario ático y fiestas",
+     "hijos": []
+    },
+    {
+     "cap": "ch014",
+     "titulo": "Capítulo 9. Lecturas del año",
+     "hijos": []
+    },
+    {
+     "cap": "ch015",
+     "titulo": "Capítulo 10. Las fiestas en casa",
+     "hijos": []
+    },
+    {
+     "cap": "ch016",
+     "titulo": "Capítulo 11. El libro de ritos",
+     "hijos": []
+    },
+    {
+     "cap": "ch017",
+     "titulo": "Capítulo 12. El helenismo en familia y con niños",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch018",
+   "titulo": "Parte 4. Los dioses",
+   "hijos": [
+    {
+     "cap": "ch019",
+     "titulo": "Capítulo 13. Fichas de los dioses",
+     "hijos": []
+    },
+    {
+     "cap": "ch020",
+     "titulo": "Capítulo 14. Por dios",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch021",
+   "titulo": "Parte 5. Textos sagrados",
+   "hijos": [
+    {
+     "cap": "ch022",
+     "titulo": "Capítulo 15. Himnos homéricos",
+     "hijos": []
+    },
+    {
+     "cap": "ch023",
+     "titulo": "Capítulo 16. Himnos órficos",
+     "hijos": []
+    },
+    {
+     "cap": "ch024",
+     "titulo": "Capítulo 17. Himnos de Calímaco",
+     "hijos": []
+    },
+    {
+     "cap": "ch025",
+     "titulo": "Capítulo 18. Himnos de Proclo",
+     "hijos": []
+    },
+    {
+     "cap": "ch026",
+     "titulo": "Capítulo 19. Teogonía y pasajes de Homero",
+     "hijos": []
+    },
+    {
+     "cap": "ch027",
+     "titulo": "Capítulo 20. Mitos (primera parte)",
+     "hijos": []
+    },
+    {
+     "cap": "ch028",
+     "titulo": "Capítulo 21. Mitos (segunda parte)",
+     "hijos": []
+    },
+    {
+     "cap": "ch029",
+     "titulo": "Capítulo 22. Mitos (tercera parte)",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch030",
+   "titulo": "Parte 6. Sabiduría",
+   "hijos": [
+    {
+     "cap": "ch031",
+     "titulo": "Capítulo 23. Máximas délficas",
+     "hijos": []
+    },
+    {
+     "cap": "ch032",
+     "titulo": "Capítulo 24. Los versos de oro de Pitágoras",
+     "hijos": []
+    },
+    {
+     "cap": "ch033",
+     "titulo": "Capítulo 25. Trabajos y días (selección)",
+     "hijos": []
+    },
+    {
+     "cap": "ch034",
+     "titulo": "Capítulo 26. Salustio, sobre los dioses y el mundo",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch035",
+   "titulo": "Parte 7. El alma, los misterios y la adivinación",
+   "hijos": [
+    {
+     "cap": "ch036",
+     "titulo": "Capítulo 27. Orfismo",
+     "hijos": []
+    },
+    {
+     "cap": "ch037",
+     "titulo": "Capítulo 28. Eleusis y el mito de Er",
+     "hijos": []
+    },
+    {
+     "cap": "ch038",
+     "titulo": "Capítulo 29. La adivinación",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch039",
+   "titulo": "Parte 8. Música",
+   "hijos": [
+    {
+     "cap": "ch040",
+     "titulo": "Capítulo 30. La música en el helenismo",
+     "hijos": []
+    },
+    {
+     "cap": "ch041",
+     "titulo": "Capítulo 31. Cómo recitar y cantar los himnos",
+     "hijos": []
+    },
+    {
+     "cap": "ch042",
+     "titulo": "Capítulo 32. Si tocas un instrumento: la lira y otros",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch043",
+   "titulo": "Parte 9. El helenismo hoy",
+   "hijos": [
+    {
+     "cap": "ch044",
+     "titulo": "Capítulo 33. El helenismo hoy en el mundo",
+     "hijos": []
+    },
+    {
+     "cap": "ch045",
+     "titulo": "Capítulo 34. Lo que dicen las comunidades",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch046",
+   "titulo": "Parte 10. Despedida",
+   "hijos": [
+    {
+     "cap": "ch047",
+     "titulo": "Capítulo 35. Nota de la autora",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch048",
+   "titulo": "Apéndices",
+   "hijos": [
+    {
+     "cap": "ch049",
+     "titulo": "Apéndice A1. Tu diario helénico",
+     "hijos": []
+    },
+    {
+     "cap": "ch050",
+     "titulo": "Apéndice A2. Lo que ha compuesto esta antología",
+     "hijos": []
+    },
+    {
+     "cap": "ch051",
+     "titulo": "Apéndice A3. Para saber más",
+     "hijos": []
+    },
+    {
+     "cap": "ch052",
+     "titulo": "Apéndice A4. Libro de bolsillo",
+     "hijos": []
+    },
+    {
+     "cap": "ch053",
+     "titulo": "Apéndice A5. Los textos en griego",
+     "hijos": []
+    },
+    {
+     "cap": "ch054",
+     "titulo": "Apéndice A6. Glosario y pronunciación",
+     "hijos": []
+    },
+    {
+     "cap": "ch055",
+     "titulo": "Apéndice A7. Bibliografía y créditos",
+     "hijos": []
+    },
+    {
+     "cap": "ch056",
+     "titulo": "Apéndice A8. Cantos a los dioses",
+     "hijos": []
+    },
+    {
+     "cap": "ch057",
+     "titulo": "Apéndice A9. Helenismo a tu manera",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch058",
+   "titulo": "Índices",
+   "hijos": [
+    {
+     "cap": "ch059",
+     "titulo": "Índice general",
+     "hijos": []
+    },
+    {
+     "cap": "ch060",
+     "titulo": "Índice de oraciones",
+     "hijos": []
+    },
+    {
+     "cap": "ch061",
+     "titulo": "Índice de himnos",
+     "hijos": []
+    },
+    {
+     "cap": "ch062",
+     "titulo": "Índice de ritos",
+     "hijos": []
+    }
+   ]
+  },
+  {
+   "cap": "ch063",
+   "titulo": "Sobre este libro",
+   "hijos": []
+  }
+ ],
+ "capitulos": [
+  {
+   "cap": "ch001",
+   "titulo": "Parte 0. Antes de empezar",
+   "parte": null
+  },
+  {
+   "cap": "ch002",
+   "titulo": "Bienvenida",
+   "parte": "Parte 0. Antes de empezar"
+  },
+  {
+   "cap": "ch003",
+   "titulo": "Capítulo 1. Qué leer en cada momento",
+   "parte": "Parte 0. Antes de empezar"
+  },
+  {
+   "cap": "ch004",
+   "titulo": "Capítulo 2. Tus primeras cuatro semanas",
+   "parte": "Parte 0. Antes de empezar"
+  },
+  {
+   "cap": "ch005",
+   "titulo": "Parte 1. Empezar",
+   "parte": null
+  },
+  {
+   "cap": "ch006",
+   "titulo": "Capítulo 3. Práctica básica en casa",
+   "parte": "Parte 1. Empezar"
+  },
+  {
+   "cap": "ch007",
+   "titulo": "Capítulo 4. Preguntas frecuentes de principiantes en el helenismo",
+   "parte": "Parte 1. Empezar"
+  },
+  {
+   "cap": "ch008",
+   "titulo": "Capítulo 5. Experiencias de helenistas de hoy",
+   "parte": "Parte 1. Empezar"
+  },
+  {
+   "cap": "ch009",
+   "titulo": "Parte 2. Rezar",
+   "parte": null
+  },
+  {
+   "cap": "ch010",
+   "titulo": "Capítulo 6. Oraciones para cada momento",
+   "parte": "Parte 2. Rezar"
+  },
+  {
+   "cap": "ch011",
+   "titulo": "Capítulo 7. Frases en griego para rezar",
+   "parte": "Parte 2. Rezar"
+  },
+  {
+   "cap": "ch012",
+   "titulo": "Parte 3. El año sagrado y los ritos",
+   "parte": null
+  },
+  {
+   "cap": "ch013",
+   "titulo": "Capítulo 8. Calendario ático y fiestas",
+   "parte": "Parte 3. El año sagrado y los ritos"
+  },
+  {
+   "cap": "ch014",
+   "titulo": "Capítulo 9. Lecturas del año",
+   "parte": "Parte 3. El año sagrado y los ritos"
+  },
+  {
+   "cap": "ch015",
+   "titulo": "Capítulo 10. Las fiestas en casa",
+   "parte": "Parte 3. El año sagrado y los ritos"
+  },
+  {
+   "cap": "ch016",
+   "titulo": "Capítulo 11. El libro de ritos",
+   "parte": "Parte 3. El año sagrado y los ritos"
+  },
+  {
+   "cap": "ch017",
+   "titulo": "Capítulo 12. El helenismo en familia y con niños",
+   "parte": "Parte 3. El año sagrado y los ritos"
+  },
+  {
+   "cap": "ch018",
+   "titulo": "Parte 4. Los dioses",
+   "parte": null
+  },
+  {
+   "cap": "ch019",
+   "titulo": "Capítulo 13. Fichas de los dioses",
+   "parte": "Parte 4. Los dioses"
+  },
+  {
+   "cap": "ch020",
+   "titulo": "Capítulo 14. Por dios",
+   "parte": "Parte 4. Los dioses"
+  },
+  {
+   "cap": "ch021",
+   "titulo": "Parte 5. Textos sagrados",
+   "parte": null
+  },
+  {
+   "cap": "ch022",
+   "titulo": "Capítulo 15. Himnos homéricos",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch023",
+   "titulo": "Capítulo 16. Himnos órficos",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch024",
+   "titulo": "Capítulo 17. Himnos de Calímaco",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch025",
+   "titulo": "Capítulo 18. Himnos de Proclo",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch026",
+   "titulo": "Capítulo 19. Teogonía y pasajes de Homero",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch027",
+   "titulo": "Capítulo 20. Mitos (primera parte)",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch028",
+   "titulo": "Capítulo 21. Mitos (segunda parte)",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch029",
+   "titulo": "Capítulo 22. Mitos (tercera parte)",
+   "parte": "Parte 5. Textos sagrados"
+  },
+  {
+   "cap": "ch030",
+   "titulo": "Parte 6. Sabiduría",
+   "parte": null
+  },
+  {
+   "cap": "ch031",
+   "titulo": "Capítulo 23. Máximas délficas",
+   "parte": "Parte 6. Sabiduría"
+  },
+  {
+   "cap": "ch032",
+   "titulo": "Capítulo 24. Los versos de oro de Pitágoras",
+   "parte": "Parte 6. Sabiduría"
+  },
+  {
+   "cap": "ch033",
+   "titulo": "Capítulo 25. Trabajos y días (selección)",
+   "parte": "Parte 6. Sabiduría"
+  },
+  {
+   "cap": "ch034",
+   "titulo": "Capítulo 26. Salustio, sobre los dioses y el mundo",
+   "parte": "Parte 6. Sabiduría"
+  },
+  {
+   "cap": "ch035",
+   "titulo": "Parte 7. El alma, los misterios y la adivinación",
+   "parte": null
+  },
+  {
+   "cap": "ch036",
+   "titulo": "Capítulo 27. Orfismo",
+   "parte": "Parte 7. El alma, los misterios y la adivinación"
+  },
+  {
+   "cap": "ch037",
+   "titulo": "Capítulo 28. Eleusis y el mito de Er",
+   "parte": "Parte 7. El alma, los misterios y la adivinación"
+  },
+  {
+   "cap": "ch038",
+   "titulo": "Capítulo 29. La adivinación",
+   "parte": "Parte 7. El alma, los misterios y la adivinación"
+  },
+  {
+   "cap": "ch039",
+   "titulo": "Parte 8. Música",
+   "parte": null
+  },
+  {
+   "cap": "ch040",
+   "titulo": "Capítulo 30. La música en el helenismo",
+   "parte": "Parte 8. Música"
+  },
+  {
+   "cap": "ch041",
+   "titulo": "Capítulo 31. Cómo recitar y cantar los himnos",
+   "parte": "Parte 8. Música"
+  },
+  {
+   "cap": "ch042",
+   "titulo": "Capítulo 32. Si tocas un instrumento: la lira y otros",
+   "parte": "Parte 8. Música"
+  },
+  {
+   "cap": "ch043",
+   "titulo": "Parte 9. El helenismo hoy",
+   "parte": null
+  },
+  {
+   "cap": "ch044",
+   "titulo": "Capítulo 33. El helenismo hoy en el mundo",
+   "parte": "Parte 9. El helenismo hoy"
+  },
+  {
+   "cap": "ch045",
+   "titulo": "Capítulo 34. Lo que dicen las comunidades",
+   "parte": "Parte 9. El helenismo hoy"
+  },
+  {
+   "cap": "ch046",
+   "titulo": "Parte 10. Despedida",
+   "parte": null
+  },
+  {
+   "cap": "ch047",
+   "titulo": "Capítulo 35. Nota de la autora",
+   "parte": "Parte 10. Despedida"
+  },
+  {
+   "cap": "ch048",
+   "titulo": "Apéndices",
+   "parte": null
+  },
+  {
+   "cap": "ch049",
+   "titulo": "Apéndice A1. Tu diario helénico",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch050",
+   "titulo": "Apéndice A2. Lo que ha compuesto esta antología",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch051",
+   "titulo": "Apéndice A3. Para saber más",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch052",
+   "titulo": "Apéndice A4. Libro de bolsillo",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch053",
+   "titulo": "Apéndice A5. Los textos en griego",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch054",
+   "titulo": "Apéndice A6. Glosario y pronunciación",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch055",
+   "titulo": "Apéndice A7. Bibliografía y créditos",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch056",
+   "titulo": "Apéndice A8. Cantos a los dioses",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch057",
+   "titulo": "Apéndice A9. Helenismo a tu manera",
+   "parte": "Apéndices"
+  },
+  {
+   "cap": "ch058",
+   "titulo": "Índices",
+   "parte": null
+  },
+  {
+   "cap": "ch059",
+   "titulo": "Índice general",
+   "parte": "Índices"
+  },
+  {
+   "cap": "ch060",
+   "titulo": "Índice de oraciones",
+   "parte": "Índices"
+  },
+  {
+   "cap": "ch061",
+   "titulo": "Índice de himnos",
+   "parte": "Índices"
+  },
+  {
+   "cap": "ch062",
+   "titulo": "Índice de ritos",
+   "parte": "Índices"
+  },
+  {
+   "cap": "ch063",
+   "titulo": "Sobre este libro",
+   "parte": null
+  }
+ ],
+ "oraciones": [
+  {
+   "t": "Al lavarse las manos antes de rezar",
+   "cap": "ch010",
+   "a": "al-lavarse-las-manos-antes-de-rezar"
+  },
+  {
+   "t": "La oración de Sócrates (para cualquier día)",
+   "cap": "ch010",
+   "a": "la-oración-de-sócrates-para-cualquier-día"
+  },
+  {
+   "t": "La oración de Pletón (para cada día)",
+   "cap": "ch010",
+   "a": "la-oración-de-pletón-para-cada-día"
+  },
+  {
+   "t": "Danos lo bueno (para cualquier día)",
+   "cap": "ch010",
+   "a": "danos-lo-bueno-para-cualquier-día"
+  },
+  {
+   "t": "Al empezar el día",
+   "cap": "ch010",
+   "a": "al-empezar-el-día"
+  },
+  {
+   "t": "Al saludar al sol",
+   "cap": "ch010",
+   "a": "al-saludar-al-sol"
+  },
+  {
+   "t": "Al despertar",
+   "cap": "ch010",
+   "a": "al-despertar"
+  },
+  {
+   "t": "Buenos días a Eos",
+   "cap": "ch010",
+   "a": "buenos-días-a-eos"
+  },
+  {
+   "t": "Para despertar poco a poco",
+   "cap": "ch010",
+   "a": "para-despertar-poco-a-poco"
+  },
+  {
+   "t": "Antes de comer",
+   "cap": "ch010",
+   "a": "antes-de-comer"
+  },
+  {
+   "t": "Al hacer una libación",
+   "cap": "ch010",
+   "a": "al-hacer-una-libación"
+  },
+  {
+   "t": "Al salir de casa o empezar un viaje",
+   "cap": "ch010",
+   "a": "al-salir-de-casa-o-empezar-un-viaje"
+  },
+  {
+   "t": "Al salir de casa, con Atenea",
+   "cap": "ch010",
+   "a": "al-salir-de-casa-con-atenea"
+  },
+  {
+   "t": "Al caminar sin compañía, con miedo a perderme",
+   "cap": "ch010",
+   "a": "al-caminar-sin-compañía-con-miedo-a-perderme"
+  },
+  {
+   "t": "Al terminar el día",
+   "cap": "ch010",
+   "a": "al-terminar-el-día"
+  },
+  {
+   "t": "Antes de dormir",
+   "cap": "ch010",
+   "a": "antes-de-dormir"
+  },
+  {
+   "t": "Al cerrar el día, a la Noche",
+   "cap": "ch010",
+   "a": "al-cerrar-el-día-a-la-noche"
+  },
+  {
+   "t": "A la Noche, sin miedo",
+   "cap": "ch010",
+   "a": "a-la-noche-sin-miedo"
+  },
+  {
+   "t": "Al acostarse",
+   "cap": "ch010",
+   "a": "al-acostarse"
+  },
+  {
+   "t": "Cuando me invaden los nervios",
+   "cap": "ch010",
+   "a": "cuando-me-invaden-los-nervios"
+  },
+  {
+   "t": "En una mala época",
+   "cap": "ch010",
+   "a": "en-una-mala-época"
+  },
+  {
+   "t": "En tiempos de duda o de silencio",
+   "cap": "ch010",
+   "a": "en-tiempos-de-duda-o-de-silencio"
+  },
+  {
+   "t": "Ante un reto o un obstáculo",
+   "cap": "ch010",
+   "a": "ante-un-reto-o-un-obstáculo"
+  },
+  {
+   "t": "Ante una injusticia",
+   "cap": "ch010",
+   "a": "ante-una-injusticia"
+  },
+  {
+   "t": "Por una persona enferma",
+   "cap": "ch010",
+   "a": "por-una-persona-enferma"
+  },
+  {
+   "t": "Por los difuntos",
+   "cap": "ch010",
+   "a": "por-los-difuntos"
+  },
+  {
+   "t": "Palabras de consuelo ante la muerte",
+   "cap": "ch010",
+   "a": "palabras-de-consuelo-ante-la-muerte"
+  },
+  {
+   "t": "Antes de estudiar o de un examen",
+   "cap": "ch010",
+   "a": "antes-de-estudiar-o-de-un-examen-1"
+  },
+  {
+   "t": "Antes de hacer música o crear",
+   "cap": "ch010",
+   "a": "antes-de-hacer-música-o-crear"
+  },
+  {
+   "t": "Para expresar lo que cuesta decir",
+   "cap": "ch010",
+   "a": "para-expresar-lo-que-cuesta-decir"
+  },
+  {
+   "t": "Al terminar un trabajo",
+   "cap": "ch010",
+   "a": "al-terminar-un-trabajo"
+  },
+  {
+   "t": "Al conseguir algo",
+   "cap": "ch010",
+   "a": "al-conseguir-algo"
+  },
+  {
+   "t": "Con nervios",
+   "cap": "ch010",
+   "a": "con-nervios"
+  },
+  {
+   "t": "Al bloquearse",
+   "cap": "ch010",
+   "a": "al-bloquearse"
+  },
+  {
+   "t": "Al no saber cómo hacer algo",
+   "cap": "ch010",
+   "a": "al-no-saber-cómo-hacer-algo"
+  },
+  {
+   "t": "Antes de hablar en público",
+   "cap": "ch010",
+   "a": "antes-de-hablar-en-público"
+  },
+  {
+   "t": "Antes de un examen",
+   "cap": "ch010",
+   "a": "antes-de-un-examen"
+  },
+  {
+   "t": "Al terminar, pase lo que pase",
+   "cap": "ch010",
+   "a": "al-terminar-pase-lo-que-pase"
+  },
+  {
+   "t": "Cuando no puedo rezar",
+   "cap": "ch010",
+   "a": "cuando-no-puedo-rezar"
+  },
+  {
+   "t": "Al escuchar música",
+   "cap": "ch010",
+   "a": "al-escuchar-música"
+  },
+  {
+   "t": "Antes de cocinar",
+   "cap": "ch010",
+   "a": "antes-de-cocinar"
+  },
+  {
+   "t": "Después de comer",
+   "cap": "ch010",
+   "a": "después-de-comer"
+  },
+  {
+   "t": "Al limpiar la casa",
+   "cap": "ch010",
+   "a": "al-limpiar-la-casa"
+  },
+  {
+   "t": "Al entrar en una casa nueva",
+   "cap": "ch010",
+   "a": "al-entrar-en-una-casa-nueva"
+  },
+  {
+   "t": "Al dejar una casa (mudanza)",
+   "cap": "ch010",
+   "a": "al-dejar-una-casa-mudanza"
+  },
+  {
+   "t": "Al abrir la puerta por la mañana",
+   "cap": "ch010",
+   "a": "al-abrir-la-puerta-por-la-mañana"
+  },
+  {
+   "t": "Al Agathos Daimon, el buen espíritu de la casa",
+   "cap": "ch010",
+   "a": "al-agathos-daimon-el-buen-espíritu-de-la-casa"
+  },
+  {
+   "t": "Antes de una cita médica o una prueba",
+   "cap": "ch010",
+   "a": "antes-de-una-cita-médica-o-una-prueba"
+  },
+  {
+   "t": "Antes de una operación",
+   "cap": "ch010",
+   "a": "antes-de-una-operación"
+  },
+  {
+   "t": "Antes de dormir, en la enfermedad",
+   "cap": "ch010",
+   "a": "antes-de-dormir-en-la-enfermedad"
+  },
+  {
+   "t": "En la enfermedad",
+   "cap": "ch010",
+   "a": "en-la-enfermedad"
+  },
+  {
+   "t": "Cuando alguien se ha curado",
+   "cap": "ch010",
+   "a": "cuando-alguien-se-ha-curado"
+  },
+  {
+   "t": "Himno a Higía, la salud (Arifrón)",
+   "cap": "ch010",
+   "a": "himno-a-higía-la-salud-arifrón"
+  },
+  {
+   "t": "Himno de la mañana a Asclepio (Atenas)",
+   "cap": "ch010",
+   "a": "himno-de-la-mañana-a-asclepio-atenas"
+  },
+  {
+   "t": "Himno a Telesforo, el que trae el buen final (Atenas)",
+   "cap": "ch010",
+   "a": "himno-a-telesforo-el-que-trae-el-buen-final-atenas"
+  },
+  {
+   "t": "Al tomar una medicina",
+   "cap": "ch010",
+   "a": "al-tomar-una-medicina"
+  },
+  {
+   "t": "Al hacer ejercicio o deporte",
+   "cap": "ch010",
+   "a": "al-hacer-ejercicio-o-deporte"
+  },
+  {
+   "t": "Cuando tengo miedo",
+   "cap": "ch010",
+   "a": "cuando-tengo-miedo"
+  },
+  {
+   "t": "Cuando no encuentro las palabras",
+   "cap": "ch010",
+   "a": "cuando-no-encuentro-las-palabras"
+  },
+  {
+   "t": "Cuando todo me agobia",
+   "cap": "ch010",
+   "a": "cuando-todo-me-agobia"
+  },
+  {
+   "t": "La oración de la serenidad, al estilo helénico",
+   "cap": "ch010",
+   "a": "la-oración-de-la-serenidad-al-estilo-helénico"
+  },
+  {
+   "t": "Cuando la ansiedad aprieta",
+   "cap": "ch010",
+   "a": "cuando-la-ansiedad-aprieta"
+  },
+  {
+   "t": "Cuando los pensamientos no paran",
+   "cap": "ch010",
+   "a": "cuando-los-pensamientos-no-paran"
+  },
+  {
+   "t": "Cuando me frustro porque algo no me sale",
+   "cap": "ch010",
+   "a": "cuando-me-frustro-porque-algo-no-me-sale"
+  },
+  {
+   "t": "Cuando dudo de mí",
+   "cap": "ch010",
+   "a": "cuando-dudo-de-mí"
+  },
+  {
+   "t": "Cuando no tengo ganas de nada",
+   "cap": "ch010",
+   "a": "cuando-no-tengo-ganas-de-nada"
+  },
+  {
+   "t": "Ante una decisión difícil",
+   "cap": "ch010",
+   "a": "ante-una-decisión-difícil"
+  },
+  {
+   "t": "Guíame, Zeus (los versos de Cleantes)",
+   "cap": "ch010",
+   "a": "guíame-zeus-los-versos-de-cleantes"
+  },
+  {
+   "t": "Antes de consultar un oráculo (dados o tabas)",
+   "cap": "ch010",
+   "a": "antes-de-consultar-un-oráculo-dados-o-tabas"
+  },
+  {
+   "t": "Al percibir una señal",
+   "cap": "ch010",
+   "a": "al-percibir-una-señal"
+  },
+  {
+   "t": "Al hacer una promesa",
+   "cap": "ch010",
+   "a": "al-hacer-una-promesa"
+  },
+  {
+   "t": "Por los antepasados",
+   "cap": "ch010",
+   "a": "por-los-antepasados"
+  },
+  {
+   "t": "Al esperar un resultado",
+   "cap": "ch010",
+   "a": "al-esperar-un-resultado-1"
+  },
+  {
+   "t": "Al recibir una buena noticia",
+   "cap": "ch010",
+   "a": "al-recibir-una-buena-noticia"
+  },
+  {
+   "t": "Cuando estoy feliz",
+   "cap": "ch010",
+   "a": "cuando-estoy-feliz"
+  },
+  {
+   "t": "Cuando estoy triste",
+   "cap": "ch010",
+   "a": "cuando-estoy-triste"
+  },
+  {
+   "t": "Cuando no puedo dormir",
+   "cap": "ch010",
+   "a": "cuando-no-puedo-dormir"
+  },
+  {
+   "t": "Cuando me despierto de madrugada y no puedo volver a dormir",
+   "cap": "ch010",
+   "a": "cuando-me-despierto-de-madrugada-y-no-puedo-volver-a-dormir"
+  },
+  {
+   "t": "Después de un mal sueño",
+   "cap": "ch010",
+   "a": "después-de-un-mal-sueño"
+  },
+  {
+   "t": "Después de un buen sueño",
+   "cap": "ch010",
+   "a": "después-de-un-buen-sueño"
+  },
+  {
+   "t": "Para limpiarse después de algo malo",
+   "cap": "ch010",
+   "a": "para-limpiarse-después-de-algo-malo"
+  },
+  {
+   "t": "Para pedir perdón",
+   "cap": "ch010",
+   "a": "para-pedir-perdón"
+  },
+  {
+   "t": "Para dar las gracias por un regalo",
+   "cap": "ch010",
+   "a": "para-dar-las-gracias-por-un-regalo"
+  },
+  {
+   "t": "Por la familia",
+   "cap": "ch010",
+   "a": "por-la-familia"
+  },
+  {
+   "t": "Por una amistad",
+   "cap": "ch010",
+   "a": "por-una-amistad"
+  },
+  {
+   "t": "La comida de la amistad",
+   "cap": "ch010",
+   "a": "la-comida-de-la-amistad"
+  },
+  {
+   "t": "Las tres libaciones de la comida",
+   "cap": "ch010",
+   "a": "las-tres-libaciones-de-la-comida"
+  },
+  {
+   "t": "Por el amor",
+   "cap": "ch010",
+   "a": "por-el-amor"
+  },
+  {
+   "t": "El himno a Afrodita de Safo",
+   "cap": "ch010",
+   "a": "el-himno-a-afrodita-de-safo"
+  },
+  {
+   "t": "Ante una discusión o un enfado",
+   "cap": "ch010",
+   "a": "ante-una-discusión-o-un-enfado"
+  },
+  {
+   "t": "Por una boda",
+   "cap": "ch010",
+   "a": "por-una-boda"
+  },
+  {
+   "t": "Por un nacimiento",
+   "cap": "ch010",
+   "a": "por-un-nacimiento"
+  },
+  {
+   "t": "En un cumpleaños",
+   "cap": "ch010",
+   "a": "en-un-cumpleaños"
+  },
+  {
+   "t": "Por los animales y las mascotas",
+   "cap": "ch010",
+   "a": "por-los-animales-y-las-mascotas"
+  },
+  {
+   "t": "Por un animal querido, enfermo o en el veterinario",
+   "cap": "ch010",
+   "a": "por-un-animal-querido-enfermo-o-en-el-veterinario"
+  },
+  {
+   "t": "Cuando muere un animal querido",
+   "cap": "ch010",
+   "a": "cuando-muere-un-animal-querido-1"
+  },
+  {
+   "t": "Ante una tragedia (un accidente, una catástrofe)",
+   "cap": "ch010",
+   "a": "ante-una-tragedia-un-accidente-una-catástrofe-1"
+  },
+  {
+   "t": "Por los compañeros de clase o de trabajo",
+   "cap": "ch010",
+   "a": "por-los-compañeros-de-clase-o-de-trabajo"
+  },
+  {
+   "t": "Antes de una entrevista o una prueba importante",
+   "cap": "ch010",
+   "a": "antes-de-una-entrevista-o-una-prueba-importante"
+  },
+  {
+   "t": "Antes de trabajar con el ordenador o con herramientas",
+   "cap": "ch010",
+   "a": "antes-de-trabajar-con-el-ordenador-o-con-herramientas"
+  },
+  {
+   "t": "Al empezar un curso o una etapa nueva",
+   "cap": "ch010",
+   "a": "al-empezar-un-curso-o-una-etapa-nueva"
+  },
+  {
+   "t": "Al viajar en avión",
+   "cap": "ch010",
+   "a": "al-viajar-en-avión"
+  },
+  {
+   "t": "Al volver de un viaje",
+   "cap": "ch010",
+   "a": "al-volver-de-un-viaje"
+  },
+  {
+   "t": "Ante una tormenta o un temporal",
+   "cap": "ch010",
+   "a": "ante-una-tormenta-o-un-temporal"
+  },
+  {
+   "t": "Para pedir lluvia",
+   "cap": "ch010",
+   "a": "para-pedir-lluvia"
+  },
+  {
+   "t": "El canto de Dodona",
+   "cap": "ch010",
+   "a": "el-canto-de-dodona"
+  },
+  {
+   "t": "Por el mundo y la naturaleza",
+   "cap": "ch010",
+   "a": "por-el-mundo-y-la-naturaleza"
+  },
+  {
+   "t": "Para la suerte y el dinero",
+   "cap": "ch010",
+   "a": "para-la-suerte-y-el-dinero"
+  },
+  {
+   "t": "Por la ciudad y por la paz",
+   "cap": "ch010",
+   "a": "por-la-ciudad-y-por-la-paz"
+  },
+  {
+   "t": "En la Noumenia (luna nueva, primer día del mes)",
+   "cap": "ch010",
+   "a": "en-la-noumenia-luna-nueva-primer-día-del-mes"
+  },
+  {
+   "t": "Para abrir un rito",
+   "cap": "ch010",
+   "a": "para-abrir-un-rito"
+  },
+  {
+   "t": "Para cerrar un rito",
+   "cap": "ch010",
+   "a": "para-cerrar-un-rito"
+  },
+  {
+   "t": "Las primeras frutas de la temporada",
+   "cap": "ch010",
+   "a": "las-primeras-frutas-de-la-temporada"
+  },
+  {
+   "t": "En el Deipnon de Hécate (último día del mes)",
+   "cap": "ch010",
+   "a": "en-el-deipnon-de-hécate-último-día-del-mes"
+  },
+  {
+   "t": "Al empezar una fiesta",
+   "cap": "ch010",
+   "a": "al-empezar-una-fiesta"
+  },
+  {
+   "t": "En año nuevo (Noumenia de Hekatombaion)",
+   "cap": "ch010",
+   "a": "en-año-nuevo-noumenia-de-hekatombaion"
+  },
+  {
+   "t": "Para pedir un sueño que te guíe",
+   "cap": "ch010",
+   "a": "para-pedir-un-sueño-que-te-guíe"
+  },
+  {
+   "t": "Con las cuentas del collar o la pulsera",
+   "cap": "ch010",
+   "a": "con-las-cuentas-del-collar-o-la-pulsera"
+  },
+  {
+   "t": "Al final de la vida",
+   "cap": "ch010",
+   "a": "al-final-de-la-vida"
+  },
+  {
+   "t": "Pasaje de Homero 1. La oración de Crises, el modelo de oración griega",
+   "cap": "ch026",
+   "a": "la-oración-de-crises-el-modelo-de-oración-griega"
+  },
+  {
+   "t": "Héctor reza por su hijo",
+   "cap": "ch026",
+   "a": "héctor-reza-por-su-hijo"
+  },
+  {
+   "t": "Pasaje de Homero 9. Aquiles reza a Zeus de Dodona",
+   "cap": "ch026",
+   "a": "aquiles-reza-a-zeus-de-dodona"
+  },
+  {
+   "t": "Telémaco reza junto al mar",
+   "cap": "ch026",
+   "a": "telémaco-reza-junto-al-mar"
+  },
+  {
+   "t": "Pasaje de Homero 15. Atenea reza a Poseidón",
+   "cap": "ch026",
+   "a": "atenea-reza-a-poseidón"
+  },
+  {
+   "t": "Pasaje de Homero 17. Penélope reza por su hijo",
+   "cap": "ch026",
+   "a": "penélope-reza-por-su-hijo"
+  },
+  {
+   "t": "Pasaje de Homero 18. La bendición de Odiseo para una pareja",
+   "cap": "ch026",
+   "a": "la-bendición-de-odiseo-para-una-pareja"
+  },
+  {
+   "t": "La oración de la siembra",
+   "cap": "ch033",
+   "a": "la-oración-de-la-siembra"
+  }
+ ],
+ "himnos": [
+  {
+   "t": "Himno homérico 1. A Dioniso",
+   "cap": "ch022",
+   "a": "himno-1.-a-dioniso"
+  },
+  {
+   "t": "Himno homérico 2. A Deméter",
+   "cap": "ch022",
+   "a": "himno-2.-a-deméter"
+  },
+  {
+   "t": "Himno homérico 3. A Apolo",
+   "cap": "ch022",
+   "a": "himno-3.-a-apolo"
+  },
+  {
+   "t": "Himno homérico 4. A Hermes",
+   "cap": "ch022",
+   "a": "himno-4.-a-hermes"
+  },
+  {
+   "t": "Himno homérico 5. A Afrodita",
+   "cap": "ch022",
+   "a": "himno-5.-a-afrodita"
+  },
+  {
+   "t": "Himno homérico 6. A Afrodita",
+   "cap": "ch022",
+   "a": "himno-6.-a-afrodita"
+  },
+  {
+   "t": "Himno homérico 7. A Dioniso (Dioniso y los piratas)",
+   "cap": "ch022",
+   "a": "himno-7.-a-dioniso-dioniso-y-los-piratas"
+  },
+  {
+   "t": "Himno homérico 8. A Ares",
+   "cap": "ch022",
+   "a": "himno-8.-a-ares"
+  },
+  {
+   "t": "Himno homérico 9. A Ártemis",
+   "cap": "ch022",
+   "a": "himno-9.-a-ártemis"
+  },
+  {
+   "t": "Himno homérico 10. A Afrodita",
+   "cap": "ch022",
+   "a": "himno-10.-a-afrodita"
+  },
+  {
+   "t": "Himno homérico 11. A Atenea",
+   "cap": "ch022",
+   "a": "himno-11.-a-atenea"
+  },
+  {
+   "t": "Himno homérico 12. A Hera",
+   "cap": "ch022",
+   "a": "himno-12.-a-hera"
+  },
+  {
+   "t": "Himno homérico 13. A Deméter",
+   "cap": "ch022",
+   "a": "himno-13.-a-deméter"
+  },
+  {
+   "t": "Himno homérico 14. A la madre de los dioses",
+   "cap": "ch022",
+   "a": "himno-14.-a-la-madre-de-los-dioses"
+  },
+  {
+   "t": "Himno homérico 15. A Heracles, el de corazón de león",
+   "cap": "ch022",
+   "a": "himno-15.-a-heracles-el-de-corazón-de-león"
+  },
+  {
+   "t": "Himno homérico 16. A Asclepio",
+   "cap": "ch022",
+   "a": "himno-16.-a-asclepio"
+  },
+  {
+   "t": "Himno homérico 17. A los Dioscuros",
+   "cap": "ch022",
+   "a": "himno-17.-a-los-dioscuros"
+  },
+  {
+   "t": "Himno homérico 18. A Hermes",
+   "cap": "ch022",
+   "a": "himno-18.-a-hermes"
+  },
+  {
+   "t": "Himno homérico 19. A Pan",
+   "cap": "ch022",
+   "a": "himno-19.-a-pan"
+  },
+  {
+   "t": "Himno homérico 20. A Hefesto",
+   "cap": "ch022",
+   "a": "himno-20.-a-hefesto"
+  },
+  {
+   "t": "Himno homérico 21. A Apolo",
+   "cap": "ch022",
+   "a": "himno-21.-a-apolo"
+  },
+  {
+   "t": "Himno homérico 22. A Poseidón",
+   "cap": "ch022",
+   "a": "himno-22.-a-poseidón"
+  },
+  {
+   "t": "Himno homérico 23. Al hijo de Crono, el altísimo",
+   "cap": "ch022",
+   "a": "himno-23.-al-hijo-de-crono-el-altísimo"
+  },
+  {
+   "t": "Himno homérico 24. A Hestia",
+   "cap": "ch022",
+   "a": "himno-24.-a-hestia"
+  },
+  {
+   "t": "Himno homérico 25. A las Musas y a Apolo",
+   "cap": "ch022",
+   "a": "himno-25.-a-las-musas-y-a-apolo"
+  },
+  {
+   "t": "Himno homérico 26. A Dioniso",
+   "cap": "ch022",
+   "a": "himno-26.-a-dioniso"
+  },
+  {
+   "t": "Himno homérico 27. A Ártemis",
+   "cap": "ch022",
+   "a": "himno-27.-a-ártemis"
+  },
+  {
+   "t": "Himno homérico 28. A Atenea",
+   "cap": "ch022",
+   "a": "himno-28.-a-atenea"
+  },
+  {
+   "t": "Himno homérico 29. A Hestia (y a Hermes)",
+   "cap": "ch022",
+   "a": "himno-29.-a-hestia-y-a-hermes"
+  },
+  {
+   "t": "Himno homérico 30. A la tierra, madre de todos",
+   "cap": "ch022",
+   "a": "himno-30.-a-la-tierra-madre-de-todos"
+  },
+  {
+   "t": "Himno homérico 31. A Helios",
+   "cap": "ch022",
+   "a": "himno-31.-a-helios"
+  },
+  {
+   "t": "Himno homérico 32. A Selene",
+   "cap": "ch022",
+   "a": "himno-32.-a-selene"
+  },
+  {
+   "t": "Himno homérico 33. A los Dioscuros",
+   "cap": "ch022",
+   "a": "himno-33.-a-los-dioscuros"
+  },
+  {
+   "t": "Himno órfico 0. Oración a Museo (introducción)",
+   "cap": "ch023",
+   "a": "oración-a-museo-introducción"
+  },
+  {
+   "t": "Himno órfico 1. A Hécate",
+   "cap": "ch023",
+   "a": "a-hécate"
+  },
+  {
+   "t": "Himno órfico 2. A Protirea (Ártemis Ilitia, la del umbral)",
+   "cap": "ch023",
+   "a": "a-protirea-ártemis-ilitia-la-del-umbral"
+  },
+  {
+   "t": "Himno órfico 3. A la noche (Nyx)",
+   "cap": "ch023",
+   "a": "a-la-noche-nyx"
+  },
+  {
+   "t": "Himno órfico 4. A Urano (el cielo)",
+   "cap": "ch023",
+   "a": "a-urano-el-cielo"
+  },
+  {
+   "t": "Himno órfico 5. Al éter",
+   "cap": "ch023",
+   "a": "al-éter"
+  },
+  {
+   "t": "Himno órfico 6. A Protógono (el primer nacido)",
+   "cap": "ch023",
+   "a": "a-protógono-el-primer-nacido"
+  },
+  {
+   "t": "Himno órfico 7. A las estrellas",
+   "cap": "ch023",
+   "a": "a-las-estrellas"
+  },
+  {
+   "t": "Himno órfico 8. A Helios (el sol)",
+   "cap": "ch023",
+   "a": "a-helios-el-sol"
+  },
+  {
+   "t": "Himno órfico 9. A Selene (la luna)",
+   "cap": "ch023",
+   "a": "a-selene-la-luna"
+  },
+  {
+   "t": "Himno órfico 10. A fisis (la naturaleza)",
+   "cap": "ch023",
+   "a": "a-fisis-la-naturaleza"
+  },
+  {
+   "t": "Himno órfico 11. A Pan",
+   "cap": "ch023",
+   "a": "a-pan"
+  },
+  {
+   "t": "Himno órfico 12. A Heracles",
+   "cap": "ch023",
+   "a": "a-heracles"
+  },
+  {
+   "t": "Himno órfico 13. A Crono",
+   "cap": "ch023",
+   "a": "a-crono"
+  },
+  {
+   "t": "Himno órfico 14. A Rea",
+   "cap": "ch023",
+   "a": "a-rea"
+  },
+  {
+   "t": "Himno órfico 15. A Zeus",
+   "cap": "ch023",
+   "a": "a-zeus"
+  },
+  {
+   "t": "Himno órfico 16. A Hera",
+   "cap": "ch023",
+   "a": "a-hera"
+  },
+  {
+   "t": "Himno órfico 17. A Poseidón",
+   "cap": "ch023",
+   "a": "a-poseidón"
+  },
+  {
+   "t": "Himno órfico 18. A Plutón (Hades)",
+   "cap": "ch023",
+   "a": "a-plutón-hades"
+  },
+  {
+   "t": "Himno órfico 19. A Zeus del rayo",
+   "cap": "ch023",
+   "a": "a-zeus-del-rayo"
+  },
+  {
+   "t": "Himno órfico 20. A Zeus del relámpago",
+   "cap": "ch023",
+   "a": "a-zeus-del-relámpago"
+  },
+  {
+   "t": "Himno órfico 21. A las nubes",
+   "cap": "ch023",
+   "a": "a-las-nubes"
+  },
+  {
+   "t": "Himno órfico 22. Al mar (Tetis)",
+   "cap": "ch023",
+   "a": "al-mar-tetis"
+  },
+  {
+   "t": "Himno órfico 23. A Nereo",
+   "cap": "ch023",
+   "a": "a-nereo"
+  },
+  {
+   "t": "Himno órfico 24. A las Nereidas",
+   "cap": "ch023",
+   "a": "a-las-nereidas"
+  },
+  {
+   "t": "Himno órfico 25. A Proteo",
+   "cap": "ch023",
+   "a": "a-proteo"
+  },
+  {
+   "t": "Himno órfico 26. A Gea (la tierra)",
+   "cap": "ch023",
+   "a": "a-gea-la-tierra"
+  },
+  {
+   "t": "Himno órfico 27. A la madre de los dioses",
+   "cap": "ch023",
+   "a": "a-la-madre-de-los-dioses"
+  },
+  {
+   "t": "Himno órfico 28. A Hermes",
+   "cap": "ch023",
+   "a": "a-hermes"
+  },
+  {
+   "t": "Himno órfico 29. A Perséfone",
+   "cap": "ch023",
+   "a": "a-perséfone"
+  },
+  {
+   "t": "Himno órfico 30. A Dioniso",
+   "cap": "ch023",
+   "a": "a-dioniso"
+  },
+  {
+   "t": "Himno órfico 31. A los Curetes",
+   "cap": "ch023",
+   "a": "a-los-curetes"
+  },
+  {
+   "t": "Himno órfico 32. A Atenea",
+   "cap": "ch023",
+   "a": "a-atenea"
+  },
+  {
+   "t": "Himno órfico 33. A Nike (la victoria)",
+   "cap": "ch023",
+   "a": "a-nike-la-victoria"
+  },
+  {
+   "t": "Himno órfico 34. A Apolo",
+   "cap": "ch023",
+   "a": "a-apolo"
+  },
+  {
+   "t": "Himno órfico 35. A Leto",
+   "cap": "ch023",
+   "a": "a-leto"
+  },
+  {
+   "t": "Himno órfico 36. A Ártemis",
+   "cap": "ch023",
+   "a": "a-ártemis"
+  },
+  {
+   "t": "Himno órfico 37. A los Titanes",
+   "cap": "ch023",
+   "a": "a-los-titanes"
+  },
+  {
+   "t": "Himno órfico 38. A los Curetes",
+   "cap": "ch023",
+   "a": "a-los-curetes-1"
+  },
+  {
+   "t": "Himno órfico 39. A Coribante",
+   "cap": "ch023",
+   "a": "a-coribante"
+  },
+  {
+   "t": "Himno órfico 40. A Deméter de Eleusis",
+   "cap": "ch023",
+   "a": "a-deméter-de-eleusis"
+  },
+  {
+   "t": "Himno órfico 41. A la madre antea",
+   "cap": "ch023",
+   "a": "a-la-madre-antea"
+  },
+  {
+   "t": "Himno órfico 42. A Mise",
+   "cap": "ch023",
+   "a": "a-mise"
+  },
+  {
+   "t": "Himno órfico 43. A las Horas",
+   "cap": "ch023",
+   "a": "a-las-horas"
+  },
+  {
+   "t": "Himno órfico 44. A Sémele",
+   "cap": "ch023",
+   "a": "a-sémele"
+  },
+  {
+   "t": "Himno órfico 45. A Dioniso basareo, el de las fiestas cada tres años",
+   "cap": "ch023",
+   "a": "a-dioniso-basareo-el-de-las-fiestas-cada-tres-años"
+  },
+  {
+   "t": "Himno órfico 46. A Dioniso Licnites (el de la cuna)",
+   "cap": "ch023",
+   "a": "a-dioniso-licnites-el-de-la-cuna"
+  },
+  {
+   "t": "Himno órfico 47. A Dioniso pericionio (el de alrededor de la columna)",
+   "cap": "ch023",
+   "a": "a-dioniso-pericionio-el-de-alrededor-de-la-columna"
+  },
+  {
+   "t": "Himno órfico 48. A Sabacio",
+   "cap": "ch023",
+   "a": "a-sabacio"
+  },
+  {
+   "t": "Himno órfico 49. A Hipta",
+   "cap": "ch023",
+   "a": "a-hipta"
+  },
+  {
+   "t": "Himno órfico 50. A Dioniso lisio Leneo (el que libera, el del lagar)",
+   "cap": "ch023",
+   "a": "a-dioniso-lisio-leneo-el-que-libera-el-del-lagar"
+  },
+  {
+   "t": "Himno órfico 51. A las ninfas",
+   "cap": "ch023",
+   "a": "a-las-ninfas"
+  },
+  {
+   "t": "Himno órfico 52. A Dioniso trietérico (el de las fiestas cada tres años)",
+   "cap": "ch023",
+   "a": "a-dioniso-trietérico-el-de-las-fiestas-cada-tres-años"
+  },
+  {
+   "t": "Himno órfico 53. A Dioniso anfietes (el que vuelve cada año)",
+   "cap": "ch023",
+   "a": "a-dioniso-anfietes-el-que-vuelve-cada-año"
+  },
+  {
+   "t": "Himno órfico 54. A sileno, a los sátiros y a las bacantes",
+   "cap": "ch023",
+   "a": "a-sileno-a-los-sátiros-y-a-las-bacantes"
+  },
+  {
+   "t": "Himno órfico 55. A Afrodita",
+   "cap": "ch023",
+   "a": "a-afrodita"
+  },
+  {
+   "t": "Himno órfico 56. A Adonis",
+   "cap": "ch023",
+   "a": "a-adonis"
+  },
+  {
+   "t": "Himno órfico 57. A Hermes de debajo de la tierra",
+   "cap": "ch023",
+   "a": "a-hermes-de-debajo-de-la-tierra"
+  },
+  {
+   "t": "Himno órfico 58. A Eros",
+   "cap": "ch023",
+   "a": "a-eros"
+  },
+  {
+   "t": "Himno órfico 59. A las Moiras",
+   "cap": "ch023",
+   "a": "a-las-moiras"
+  },
+  {
+   "t": "Himno órfico 60. A las Kharites (las gracias)",
+   "cap": "ch023",
+   "a": "a-las-kharites-las-gracias"
+  },
+  {
+   "t": "Himno órfico 61. A Némesis",
+   "cap": "ch023",
+   "a": "a-némesis"
+  },
+  {
+   "t": "Himno órfico 62. A Dike (la justicia)",
+   "cap": "ch023",
+   "a": "a-dike-la-justicia"
+  },
+  {
+   "t": "Himno órfico 63. A dikaiosyne (la rectitud)",
+   "cap": "ch023",
+   "a": "a-dikaiosyne-la-rectitud"
+  },
+  {
+   "t": "Himno órfico 64. A Nomos (la ley)",
+   "cap": "ch023",
+   "a": "a-nomos-la-ley"
+  },
+  {
+   "t": "Himno órfico 65. A Ares",
+   "cap": "ch023",
+   "a": "a-ares"
+  },
+  {
+   "t": "Himno órfico 66. A Hefesto",
+   "cap": "ch023",
+   "a": "a-hefesto"
+  },
+  {
+   "t": "Himno órfico 67. A Asclepio",
+   "cap": "ch023",
+   "a": "a-asclepio"
+  },
+  {
+   "t": "Himno órfico 68. A Higía (la salud)",
+   "cap": "ch023",
+   "a": "a-higía-la-salud"
+  },
+  {
+   "t": "Himno órfico 69. A las Erinias",
+   "cap": "ch023",
+   "a": "a-las-erinias"
+  },
+  {
+   "t": "Himno órfico 70. A las Euménides (las benévolas)",
+   "cap": "ch023",
+   "a": "a-las-euménides-las-benévolas"
+  },
+  {
+   "t": "Himno órfico 71. A Melínoe",
+   "cap": "ch023",
+   "a": "a-melínoe"
+  },
+  {
+   "t": "Himno órfico 72. A Tique (la Fortuna)",
+   "cap": "ch023",
+   "a": "a-tique-la-fortuna"
+  },
+  {
+   "t": "Himno órfico 73. Al Daimon (el buen espíritu)",
+   "cap": "ch023",
+   "a": "al-daimon-el-buen-espíritu"
+  },
+  {
+   "t": "Himno órfico 74. A Leucótea",
+   "cap": "ch023",
+   "a": "a-leucótea"
+  },
+  {
+   "t": "Himno órfico 75. A Palemón",
+   "cap": "ch023",
+   "a": "a-palemón"
+  },
+  {
+   "t": "Himno órfico 76. A las Musas",
+   "cap": "ch023",
+   "a": "a-las-musas"
+  },
+  {
+   "t": "Himno órfico 77. A Mnemósine (la memoria)",
+   "cap": "ch023",
+   "a": "a-mnemósine-la-memoria"
+  },
+  {
+   "t": "Himno órfico 78. A Eos (la aurora)",
+   "cap": "ch023",
+   "a": "a-eos-la-aurora"
+  },
+  {
+   "t": "Himno órfico 79. A Temis",
+   "cap": "ch023",
+   "a": "a-temis"
+  },
+  {
+   "t": "Himno órfico 80. A Bóreas (el viento del norte)",
+   "cap": "ch023",
+   "a": "a-bóreas-el-viento-del-norte"
+  },
+  {
+   "t": "Himno órfico 81. A Céfiro (el viento del oeste)",
+   "cap": "ch023",
+   "a": "a-céfiro-el-viento-del-oeste"
+  },
+  {
+   "t": "Himno órfico 82. A Noto (el viento del sur)",
+   "cap": "ch023",
+   "a": "a-noto-el-viento-del-sur"
+  },
+  {
+   "t": "Himno órfico 83. A Océano",
+   "cap": "ch023",
+   "a": "a-océano"
+  },
+  {
+   "t": "Himno órfico 84. A Hestia",
+   "cap": "ch023",
+   "a": "a-hestia"
+  },
+  {
+   "t": "Himno órfico 85. A Hipnos (el sueño)",
+   "cap": "ch023",
+   "a": "a-hipnos-el-sueño"
+  },
+  {
+   "t": "Himno órfico 86. A oneiro (el sueño que se sueña)",
+   "cap": "ch023",
+   "a": "a-oneiro-el-sueño-que-se-sueña"
+  },
+  {
+   "t": "Himno órfico 87. A Tánatos (la muerte)",
+   "cap": "ch023",
+   "a": "a-tánatos-la-muerte"
+  },
+  {
+   "t": "Himno de Calímaco 1. A Zeus",
+   "cap": "ch024",
+   "a": "himno-1.-a-zeus"
+  },
+  {
+   "t": "Himno de Calímaco 2. A Apolo",
+   "cap": "ch024",
+   "a": "himno-2.-a-apolo"
+  },
+  {
+   "t": "Himno 3. A Ártemis",
+   "cap": "ch024",
+   "a": "himno-3.-a-ártemis"
+  },
+  {
+   "t": "Himno 4. A Delos",
+   "cap": "ch024",
+   "a": "himno-4.-a-delos"
+  },
+  {
+   "t": "Himno 5. El baño de Palas (a Atenea)",
+   "cap": "ch024",
+   "a": "himno-5.-el-baño-de-palas-a-atenea"
+  },
+  {
+   "t": "Himno de Calímaco 6. A Deméter",
+   "cap": "ch024",
+   "a": "himno-6.-a-deméter"
+  },
+  {
+   "t": "Himno de Proclo 1. Al sol",
+   "cap": "ch025",
+   "a": "himno-1.-al-sol"
+  },
+  {
+   "t": "Himno de Proclo 2. A Afrodita",
+   "cap": "ch025",
+   "a": "himno-2.-a-afrodita"
+  },
+  {
+   "t": "Himno de Proclo 3. A las Musas",
+   "cap": "ch025",
+   "a": "himno-3.-a-las-musas"
+  },
+  {
+   "t": "Himno de Proclo 4. Himno común a los dioses",
+   "cap": "ch025",
+   "a": "himno-4.-himno-común-a-los-dioses"
+  },
+  {
+   "t": "Himno de Proclo 5. Himno común a Afrodita de Licia",
+   "cap": "ch025",
+   "a": "himno-5.-himno-común-a-afrodita-de-licia"
+  },
+  {
+   "t": "Himno de Proclo 6. Himno común a Hécate y a Jano",
+   "cap": "ch025",
+   "a": "himno-6.-himno-común-a-hécate-y-a-jano"
+  },
+  {
+   "t": "Himno de Proclo 7. A Atenea de muchos consejos",
+   "cap": "ch025",
+   "a": "himno-7.-a-atenea-de-muchos-consejos"
+  },
+  {
+   "t": "Pasaje de Homero 1. La oración de Crises, el modelo de oración griega",
+   "cap": "ch026",
+   "a": "la-oración-de-crises-el-modelo-de-oración-griega"
+  },
+  {
+   "t": "Pasaje de Homero 2. A quien escucha a los dioses",
+   "cap": "ch026",
+   "a": "a-quien-escucha-a-los-dioses"
+  },
+  {
+   "t": "Pasaje de Homero 3. El juramento ante los dioses",
+   "cap": "ch026",
+   "a": "el-juramento-ante-los-dioses"
+  },
+  {
+   "t": "Pasaje de Homero 4. Por qué Zeus quería a Troya",
+   "cap": "ch026",
+   "a": "por-qué-zeus-quería-a-troya"
+  },
+  {
+   "t": "Pasaje de Homero 5. Como las hojas",
+   "cap": "ch026",
+   "a": "como-las-hojas"
+  },
+  {
+   "t": "Héctor reza por su hijo",
+   "cap": "ch026",
+   "a": "héctor-reza-por-su-hijo"
+  },
+  {
+   "t": "Pasaje de Homero 7. La ofrenda de las troyanas",
+   "cap": "ch026",
+   "a": "la-ofrenda-de-las-troyanas"
+  },
+  {
+   "t": "Pasaje de Homero 8. Las súplicas, hijas de Zeus",
+   "cap": "ch026",
+   "a": "las-súplicas-hijas-de-zeus"
+  },
+  {
+   "t": "Pasaje de Homero 9. Aquiles reza a Zeus de Dodona",
+   "cap": "ch026",
+   "a": "aquiles-reza-a-zeus-de-dodona"
+  },
+  {
+   "t": "Pasaje de Homero 10. Príamo ante Aquiles",
+   "cap": "ch026",
+   "a": "príamo-ante-aquiles"
+  },
+  {
+   "t": "Pasaje de Homero 11. Las dos tinajas de Zeus",
+   "cap": "ch026",
+   "a": "las-dos-tinajas-de-zeus"
+  },
+  {
+   "t": "Pasaje de Homero 12. Zeus y la culpa de los hombres",
+   "cap": "ch026",
+   "a": "zeus-y-la-culpa-de-los-hombres"
+  },
+  {
+   "t": "Telémaco reza junto al mar",
+   "cap": "ch026",
+   "a": "telémaco-reza-junto-al-mar"
+  },
+  {
+   "t": "Pasaje de Homero 14. Todos los hombres necesitan a los dioses",
+   "cap": "ch026",
+   "a": "todos-los-hombres-necesitan-a-los-dioses"
+  },
+  {
+   "t": "Pasaje de Homero 15. Atenea reza a Poseidón",
+   "cap": "ch026",
+   "a": "atenea-reza-a-poseidón"
+  },
+  {
+   "t": "Pasaje de Homero 16. Cómo empezaba un rito",
+   "cap": "ch026",
+   "a": "cómo-empezaba-un-rito"
+  },
+  {
+   "t": "Pasaje de Homero 17. Penélope reza por su hijo",
+   "cap": "ch026",
+   "a": "penélope-reza-por-su-hijo"
+  },
+  {
+   "t": "Pasaje de Homero 18. La bendición de Odiseo para una pareja",
+   "cap": "ch026",
+   "a": "la-bendición-de-odiseo-para-una-pareja"
+  },
+  {
+   "t": "Pasaje de Homero 19. Los forasteros y los pobres vienen de Zeus",
+   "cap": "ch026",
+   "a": "los-forasteros-y-los-pobres-vienen-de-zeus"
+  },
+  {
+   "t": "Pasaje de Homero 20. Demódoco, el cantor al que amaba la Musa",
+   "cap": "ch026",
+   "a": "demódoco-el-cantor-al-que-amaba-la-musa"
+  },
+  {
+   "t": "Pasaje de Homero 21. Por qué se honra a los cantores",
+   "cap": "ch026",
+   "a": "por-qué-se-honra-a-los-cantores"
+  },
+  {
+   "t": "Pasaje de Homero 22. Zeus, protector de los forasteros",
+   "cap": "ch026",
+   "a": "zeus-protector-de-los-forasteros"
+  },
+  {
+   "t": "Pasaje de Homero 23. Mejor vivo",
+   "cap": "ch026",
+   "a": "mejor-vivo"
+  },
+  {
+   "t": "Pasaje de Homero 24. Eumeo aparta la parte de los dioses",
+   "cap": "ch026",
+   "a": "eumeo-aparta-la-parte-de-los-dioses"
+  },
+  {
+   "t": "Pasaje de Homero 25. Los dioses disfrazados de forasteros",
+   "cap": "ch026",
+   "a": "los-dioses-disfrazados-de-forasteros"
+  },
+  {
+   "t": "Pasaje de Homero 26. Nada hay más frágil que el hombre",
+   "cap": "ch026",
+   "a": "nada-hay-más-frágil-que-el-hombre"
+  },
+  {
+   "t": "Pasaje de Homero 27. Las dos puertas de los sueños",
+   "cap": "ch026",
+   "a": "las-dos-puertas-de-los-sueños"
+  },
+  {
+   "t": "Pasaje de Homero 28. Todavía hay dioses en el Olimpo",
+   "cap": "ch026",
+   "a": "todavía-hay-dioses-en-el-olimpo"
+  }
+ ],
+ "novedades": [
+  {
+   "fecha": "2026-12-26",
+   "fechaTexto": "26 de diciembre de 2026",
+   "cambios": [
+    "Las fiestas menores del Libro de ritos (ritos 24 a 51) están ahora completas: qué necesitas, los pasos, qué decir, qué ofrecer y una versión corta para los días con prisa. La Heliogenna, el solsticio de invierno, tiene un rito entero para el atardecer, la noche y el amanecer.",
+    "Revisados también las grandes fiestas y los ritos de la vida: ahora dicen qué ofrecer y qué decir en cada paso. Y siete ritos nuevos (62 a 68): el domingo al Sol, la luna llena, antes de empezar algo nuevo, purificar la casa después de una mala época, la Thalysia, la Prometheia y la Herakleia.",
+    "Una pregunta nueva en el capítulo 4: «¿Los dioses lo hacen todo por mí si se lo pido?». Y en la ficha de Hermes, por qué es dios del deporte.",
+    "Varios himnos se leen más naturales: hay menos «dulce» y menos «suave».",
+    "Cuatro ritos grandes están mucho más completos, día a día: las Panateneas, los Misterios de Eleusis en casa, las Antesterias y las Grandes Dionisias.",
+    "En la aplicación, los pasos de cada rito están plegados, para que el capítulo no se haga largo. Se abren uno a uno o todos a la vez.",
+    "«Compartir Jaris», en el inicio y en Ajustes: copia el enlace para enviárselo a otra persona. Solo va la dirección; tu diario, tus favoritos y tus ajustes no salen de tu dispositivo.",
+    "Pregunta nueva en las Preguntas frecuentes: «¿Por qué algunos helenistas celebran la Saturnalia o la Haloa en Navidad?».",
+    "Revisados versos de 33 himnos órficos (capítulo 16), para que suenen más naturales.",
+    "Cuatro oraciones nuevas en el capítulo 6: «Al viajar en avión» (Oración 109), «Cuando no encuentro las palabras» (110), «Cuando no puedo rezar» (112) y «Al escuchar música» (113). «La oración de la siembra» es ahora la Oración 111.",
+    "Preguntas nuevas en las Preguntas frecuentes: el miedo o la culpa al dejar la religión de la infancia, «¿Puedo honrar a un héroe o a una heroína si no soy de Grecia?», «¿Y si alguien cuenta mi religión sin mi permiso?», «¿Y si siento que no valgo lo suficiente para que un dios me haga caso?», «¿Los \"helenistas\" y los \"griegos\" de la Biblia eran de nuestra religión?», «¿Y por qué salen los griegos en todas estas historias?», «¿Apolo y Helios son el mismo dios? ¿Quién es el dios del sol?» y «¿Por qué hay varios dioses para lo mismo? ¿A cuál le rezo?».",
+    "El himno a Afrodita de Safo, entero y traducido del griego (Oración 114, capítulo 6). El texto griego, con su pronunciación, está en el apéndice A5.",
+    "En el apéndice A9, un apartado nuevo: «Las personas ciegas en el mundo griego».",
+    "En el capítulo 3, después de los estoicos, Epicuro: cómo vivir sin miedo a los dioses ni a la muerte.",
+    "La pregunta «¿Qué papel tenían las mujeres en la religión griega?» cuenta ahora la historia de varias sacerdotisas y de Diotima, la maestra de Sócrates.",
+    "Revisadas todas las fichas de los dioses del capítulo 13. Hay historias nuevas: la concha que una muchacha le regaló a Afrodita, la risa que Leto le devolvió a un hombre, la queja de Pan a los atenienses, Iris llevando una oración a los vientos y la Tierra pidiendo lluvia. Y muchas fichas dicen ahora cuándo rezarle a cada dios.",
+    "Ficha nueva en el capítulo 13: Minos, Radamantis y Éaco, los tres jueces de los muertos. En la de Hades, «¿Juzga a los muertos?».",
+    "En el capítulo 11, el rito para despedir a un ser querido cuenta ahora cómo recordar su aniversario, años después.",
+    "En el capítulo 3, la diferencia entre ofrecer una joya a un dios y llevarla puesta en su honor. Y en las Preguntas frecuentes, si un peluche vale como figura de un dios.",
+    "En el capítulo 33, en qué creía Pletón, el filósofo que quiso volver a los dioses en el siglo XV.",
+    "También en el capítulo 33, los mitos que te cruzas hoy: la llama olímpica, equipos de fútbol, elementos químicos, el euro griego, el escudo de Andalucía, la Torre de Hércules, el río Amazonas y los días de la semana.",
+    "La nota de la autora tiene un párrafo nuevo.",
+    "Seis cantos tienen el estribillo cambiado, para que suene mejor: la Noumenia, Atenea, Apolo, «En una mala época», Deméter y Perséfone, y Zeus.",
+    "Los audios de los textos nuevos y de los que han cambiado se harán más adelante. Hasta entonces, algunos pueden faltar o no coincidir del todo con el texto."
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "fechaTexto": "11 de diciembre de 2026",
+   "cambios": [
+    "23 cantos nuevos en los Cantos a los dioses, que ahora son 42. Para los días del mes: Afrodita, Eros y Heracles (día 4), Rea y Helios (día 9) y Selene (día 15, la luna llena). Para otros dioses: Ares, Hades, Pan, las Ninfas, Gea, Ilitia, Filotes, Tique, Kairós, las Horas, Nyx, Hipnos, Mnemósine y Eos. Y para las fiestas: Hefesto (las Calquias) y Hera (la Theogamia).",
+    "Los 20 cantos que ya había están revisados uno a uno, para que suenen solemnes y naturales a la vez y los pueda cantar cualquier persona, sea cual sea su género. El canto a Dioniso está hecho de nuevo.",
+    "El estribillo de los cantos se llama ahora «efimnio», como en los himnos griegos.",
+    "Los cantos van ahora en el orden del mes: primero Hestia; después, los días del mes, de la Noumenia al Deipnon; luego, los otros dioses; después, los momentos de la vida, y al final, las fiestas del año, en el orden del calendario ateniense. En la aplicación hay un apartado nuevo, «Otros dioses».",
+    "Cada canto nuevo se encuentra también desde la ficha de su dios, desde el día del mes que le toca, desde «Qué leer en cada momento» y, el de Ilitia, desde el rito del nacimiento.",
+    "Los audios de los cantos se harán de nuevo, porque el texto ha cambiado; los cantos nuevos todavía no tienen audio."
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "fechaTexto": "10 de diciembre de 2026",
+   "cambios": [
+    "Tres oraciones nuevas en el capítulo 6: «Para pedir un sueño que te guíe» (Oración 106), «Con las cuentas del collar o la pulsera» (107) y «Al final de la vida» (108).",
+    "En el capítulo 3, cómo hacer una pulsera o un collar de cuentas para rezar: cuántas cuentas, cómo distinguir cada dios al tacto, cómo hacerla y dónde comprarla.",
+    "Fichas nuevas en el capítulo 13: Filotes (la Amistad), Kairós (el momento oportuno) y Despoina. La de Ilitia, la diosa de los partos, está ampliada.",
+    "Las fichas de los dioses y las fiestas en casa tienen datos nuevos de Pausanias: qué se ofrecía a cada dios y dónde.",
+    "En el capítulo 10, recetas sencillas para las fiestas: el kykeon de Deméter, la panspermia, las tortas de miel y sésamo, la torta redonda con luces para Ártemis, los higos con nueces y miel y las barritas de sésamo y miel.",
+    "En el capítulo 9, cada día del mes tiene ahora un gesto sencillo para el dios de ese día.",
+    "En el apéndice A9, «La devoción en lo cotidiano»: cosas de cada día que se pueden dedicar a un dios.",
+    "Preguntas nuevas en las Preguntas frecuentes: «¿Los griegos hacían maldiciones?» y «¿Y si tengo que desmontar el altar?».",
+    "La luna llena (día 15) se dedica ahora a Selene, como hace la mayoría de los helenistas.",
+    "La oración de Pletón tiene ahora su texto griego en el apéndice A5.",
+    "Los Cantos a los dioses tienen una presentación nueva, y algunos versos están retocados para que suenen más naturales al cantarlos.",
+    "Los audios de los textos que han cambiado se harán de nuevo. Hasta entonces, algunos pueden no coincidir del todo con el texto."
+   ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "fechaTexto": "8 de diciembre de 2026",
+   "cambios": [
+    "Botón «Volver» arriba de cada capítulo: te lleva a la pantalla de antes y al mismo apartado donde estabas, no al principio.",
+    "El índice se abre con el foco en el capítulo que estabas leyendo, para no tener que recorrerlo entero.",
+    "«En este capítulo», debajo del título: una lista plegable con los apartados del capítulo (los himnos, las oraciones, los ritos...), para saltar de uno a otro sin pasar por el índice.",
+    "«Seguir leyendo», en la portada, te lleva ahora al apartado donde lo dejaste.",
+    "En los ritos, las fiestas y las oraciones, donde se dice «himno órfico 15» o «himno homérico 11», hay un botón «Leer aquí el himno»: se abre ahí mismo, sin salir del rito, y se cierra con «Cerrar el himno».",
+    "La pronunciación («se dice...») sale ahora solo la primera vez que aparece cada palabra en el libro. Para las demás veces está el glosario.",
+    "Revisados todos los himnos, la Teogonía, Trabajos y días, los pasajes de Homero y las oraciones antiguas, para que suenen naturales al leerlos en voz alta y valgan para cualquier persona, sea cual sea su género.",
+    "Completados los versos que faltaban en algunos himnos (están entre corchetes y lo dice su nota).",
+    "Las fiestas del capítulo 10 tienen ahora su propio título: se puede saltar de mes en mes y de fiesta en fiesta.",
+    "Cada imagen va ahora al principio de su apartado, nunca en medio del texto.",
+    "Oración nueva en el libro de bolsillo: «Para calmarte, con las manos».",
+    "Los audios de los textos que han cambiado se harán de nuevo. Hasta entonces, algunos pueden no coincidir del todo con el texto."
+   ]
+  },
+  {
+   "fecha": "2026-11-21",
+   "fechaTexto": "21 de noviembre de 2026",
+   "cambios": [
+    "Revisadas otra vez con el griego todas las traducciones: los himnos homéricos, órficos, de Proclo y de Calímaco, la Teogonía, Trabajos y días, los Versos de oro, Salustio y el mito de Er.",
+    "Los textos más difíciles empiezan ahora con «En pocas palabras:»: una o dos frases sencillas que te cuentan de qué va lo que viene. Están en Salustio, Proclo, la Teogonía, Trabajos y días, los Versos de oro y Calímaco.",
+    "El Cancionero se llama ahora «Cantos a los dioses», y los salmos, «cantos». Hay cuatro nuevos: a Zeus, a Deméter y Perséfone, a Dioniso y por los difuntos. Los otros dieciséis están repasados para que suenen más naturales y se puedan cantar, recitar o rezar frente al altar, a solas o en grupo.",
+    "Pregunta nueva en las Preguntas frecuentes: «¿Cómo sé cuál es mi démon? ¿Es lo mismo que mi dios protector?».",
+    "El glosario tiene 66 palabras más: ahora son 166.",
+    "Varias oraciones del capítulo 6 están retocadas para que suenen más cercanas, como «Al empezar el día», «Al saludar al sol» o «Cuando los pensamientos no paran».",
+    "Ejemplos sencillos nuevos donde las ideas eran más difíciles: el calendario, Eleusis, el mito de Er, los modos de la música y algunas preguntas frecuentes.",
+    "En la semana 2 de «Tus primeras cuatro semanas», los pasos completos para rezar.",
+    "«Evoé» y «démones» se escriben ya igual en todo el libro, y algunas pronunciaciones son más fáciles de leer.",
+    "Curiosidad nueva en el capítulo 31: de dónde viene la palabra «rapsodia», y qué tiene que ver con Queen.",
+    "Los audios de los textos que han cambiado se grabarán de nuevo. Hasta entonces, algunos pueden no coincidir del todo con el texto."
+   ]
+  },
+  {
+   "fecha": "2026-11-19",
+   "fechaTexto": "19 de noviembre de 2026",
+   "cambios": [
+    "Seis oraciones nuevas en el capítulo 6: «Al conseguir algo» (Oración 31b), «Antes de una operación» (45b), «Cuando alguien se ha curado» (47b), «Cuando no tengo ganas de nada» (59b), «Cuando estoy feliz» (67b) y «Por un animal querido, enfermo o en el veterinario» (85b). Todavía no tienen audio.",
+    "Sus versiones cortas, en el libro de bolsillo, en «Para cada momento».",
+    "Al principio del capítulo 6, las seis oraciones que conviene aprender primero, porque acompañan todo el día. Y en «Al empezar el día», una nota para saludar también al dios que sientes más cerca.",
+    "En el capítulo 6, «Génoito» explica ahora de dónde viene la palabra y qué otras formas hay de terminar una oración.",
+    "Corregido: Hipnos, el dios del sueño, es hijo de la Noche, no su hermano. Arreglado en «Antes de dormir», en «Cuando no puedo dormir» y en el salmo de antes de dormir. Los audios de esas dos oraciones todavía dicen «hermano»."
+   ]
+  },
+  {
+   "fecha": "2026-11-15",
+   "fechaTexto": "15 de noviembre de 2026",
+   "cambios": [
+    "Nuevo apéndice A9, «Helenismo a tu manera»: ideas para practicar sin ver o con poca vista, con braille o lector de pantalla, con poco dinero o poco espacio, si te cuesta moverte, oír o hablar en voz alta, y cuando cuesta concentrarse.",
+    "Quince mitos nuevos en el capítulo 22, «Mitos (tercera parte)»: Deucalión y Pirra, Eco y Narciso, Pigmalión y Galatea, Apolo y Jacinto, el concurso de Apolo y Pan, Faetón, Selene y Endimión, Filemón y Baucis, Níobe, Tántalo y Sísifo, Dédalo e Ícaro, Edipo, Atalanta, Alcestis, y Ceix y Alcíone.",
+    "Muchos capítulos están repasados para que suenen más naturales y cercanos, con introducciones nuevas en primera persona, con la voz de la autora.",
+    "El Cancionero tiene la presentación y las notas de cada salmo más cortas y claras.",
+    "Arreglado: el apéndice A5, «Los textos en griego», vuelve a tener todos los textos. En la edición anterior de la aplicación solo salían los himnos homéricos.",
+    "Arreglado: en «Tu pequeño Delfos», la descripción de la imagen de la Pitia ya es corta. Antes, el lector de pantalla leía también unas notas de trabajo que no tenían que estar ahí."
+   ]
+  },
+  {
+   "fecha": "2026-11-12",
+   "fechaTexto": "12 de noviembre de 2026",
+   "cambios": [
+    "Arreglado: Jaris vuelve a recibir sola las ediciones nuevas. Si un archivo no se puede descargar, la edición nueva se pone igual, y si algo falla, te avisa.",
+    "La Noche tiene un orden nuevo: arriba, «Tu plan de lectura», con el plan, los botones y «Cambiar de plan» sin tener que desplegar nada. El cambio de plan se guarda solo al pulsar «Guardar y empezar este plan». Debajo, la lectura de esta noche, con «Ya la he leído» al final.",
+    "Nuevo en Ajustes, «Si Jaris no se pone al día»: el botón «Buscar edición nueva», que no borra nada, y «Borrar todo y empezar de cero», que antes te ofrece guardar una copia de tus datos y te pide confirmación.",
+    "Nuevo en «Descargar los libros»: el apartado «Partituras», con las partituras de la música antigua del capítulo 30 y de lo que ha compuesto esta antología. Cada pieza, en PDF (para leer o imprimir), en MusicXML (para un programa de música o la musicografía braille) y en MIDI; y todas juntas en un ZIP.",
+    "Ahora sí están en «Audios» las catorce oraciones grabadas que faltaban, con los números del libro. Si te habías descargado los audios de las oraciones, vuelve a descargarlos."
+   ]
+  },
+  {
+   "fecha": "2026-11-11",
+   "fechaTexto": "11 de noviembre de 2026",
+   "cambios": [
+    "Ya está la segunda edición de Jaris. Textos nuevos que también lees aquí: veintiocho pasajes de la Ilíada y la Odisea al final del capítulo 19 (que ahora se llama «Teogonía y pasajes de Homero»), «El año del campo» en el capítulo 25, oraciones nuevas en el capítulo 6, preguntas frecuentes nuevas en el capítulo 4 y los capítulos de música (30 a 32) reescritos nota a nota para una lira de dieciséis cuerdas.",
+    "Cuatro ilustraciones nuevas: Telémaco junto al mar y Héctor con su hijo, en los pasajes de Homero, y la oración de la siembra y la vendimia, en «El año del campo».",
+    "El capítulo 1, «Qué leer en cada momento», es ahora una guía rápida: por dónde empezar, las oraciones del día a día, los himnos, los ritos, los cantos a los dioses y la música, y después las situaciones de siempre.",
+    "Cada oración, himno, pasaje de Homero, rito y salmo tiene un código debajo de su título, como (Oración 12) o (Himno órfico 84). Búscalo con el paréntesis de cerrar, «Oración 12)», y llegas enseguida. Son los mismos que en el libro.",
+    "Los índices de oraciones, himnos y ritos dicen en cada línea el código, el título y el capítulo, ordenados por grupos.",
+    "El himno del día de «Hoy» puede ser también uno de los pasajes de Homero del capítulo 19.",
+    "En «Tu pequeño Delfos», el verso griego del oráculo del alfabeto trae primero cómo se dice.",
+    "Ya tienen audio todas las oraciones del capítulo 6: se han grabado las catorce que faltaban.",
+    "Los audios de las oraciones siguen ahora el orden del libro: su número es el de su código (R005 es la Oración 5). Si te habías descargado los audios de las oraciones, vuelve a descargarlos en «Audios». Los de los himnos no cambian.",
+    "En «Cuando lo necesites» hay pasajes de Homero y la oración de la siembra, y en «Al despertar», dos pasajes de Homero para pensar.",
+    "En «Cuando lo necesites», las casillas de «Ordenar y ocultar grupos» son más grandes, para tocarlas mejor con el dedo."
+   ]
+  },
+  {
+   "fecha": "2026-11-10",
+   "fechaTexto": "10 de noviembre de 2026",
+   "cambios": [
+    "En la portada, la dedicatoria del libro a Atenea, y también a Hestia, Apolo y Hefesto. Es la misma que abre el libro.",
+    "En el capítulo 27, un apartado nuevo, «Otras maneras de ser helenista»: las distintas ramas del helenismo de hoy y lo que piensa cada una de la muerte y el más allá, como una postura más entre varias."
+   ]
+  },
+  {
+   "fecha": "2026-11-08",
+   "fechaTexto": "8 de noviembre de 2026",
+   "cambios": [
+    "Segunda vuelta de los planes de lectura de la noche: cuando terminas un plan y lo repites, cada lectura trae al final una pregunta corta para pensar («Para pensar»), como «¿Qué te dice hoy este himno?». Es opcional: puedes pedir otra pregunta, escribir tu respuesta en el diario o quitar las preguntas.",
+    "Lo que escribes desde la pregunta se guarda en tu diario de ese día, en su propio apartado, «Para pensar (lectura de la noche)», con la pregunta encima. Lo puedes corregir, releer y buscar, va en el archivo del diario cuando lo descargas y en la copia de seguridad de tus datos.",
+    "En «Cambiar de plan o de duración» puedes elegir cuándo salen las preguntas: solo al repetir un plan (así viene), también la primera vez, o nunca.",
+    "En «Mis oraciones de la mañana» y «Mis oraciones de la noche», la lista se elige ahora con el botón «Usar esta lista». Así, con el lector de pantalla, puedes recorrer las listas con las flechas sin que se cambie ni se anuncie nada hasta que pulsas el botón.",
+    "Arreglado: después de la puesta de sol, la Noche decía un día griego de más, y la oración final y «Esta noche, otra cosa» cambiaban a medianoche. Ahora se quedan iguales toda la noche.",
+    "Arreglado: lo que guardas en el diario desde la Noche (el repaso del día y la pregunta para pensar) va siempre al día que tu diario llama «hoy».",
+    "El enlace «Buenos días» de arriba de «Hoy» sale de las 5 de la mañana a mediodía (antes salía también de madrugada).",
+    "En «Cuando lo necesites», si un texto no se puede abrir (por ejemplo, sin conexión y sin haberlo guardado antes), ahora lo dice y te deja un enlace para abrirlo en el libro."
+   ]
+  },
+  {
+   "fecha": "2026-11-07",
+   "fechaTexto": "7 de noviembre de 2026",
+   "cambios": [
+    "Nuevo en Ajustes, «Sugerencias según el diario» (viene apagado): si lo activas, Jaris mira unas palabras sencillas en lo que escribiste en tu diario los tres días anteriores y, si un tema sale varias veces, te propone un texto de «Cuando lo necesites», como mucho una vez al día. Lo verás arriba de «Hoy», y el grupo sale marcado como sugerido. Todo se hace dentro de tu dispositivo, sin conexión: no guarda nada nuevo, no envía nada y nunca copia lo que escribiste. En Ajustes puedes ver qué palabras busca, y lo apagas cuando quieras, también con «No mostrar sugerencias».",
+    "Nueva lectura de la noche, arriba del todo en «Noche»: cada noche un trocito del libro para leer o escuchar, con calma. Cuando la has leído, pulsas «Ya la he leído» y pasa a la siguiente; si una noche no la lees, al día siguiente sale la misma. No hay rachas ni avisos. También puedes volver a la anterior, empezar desde otro sitio del libro o empezar el plan de nuevo.",
+    "Puedes elegir entre seis planes de lectura (El libro tranquilo, El libro entero, Los himnos, La sabiduría, Los dioses y sus mitos, y Un dios) y entre lecturas cortas, medias o largas. Cada plan dice cuántas noches dura. Si cambias de plan o de duración, no pierdes por dónde ibas.",
+    "Con «Esta noche, otra cosa» lees algo distinto solo esa noche (algo que aún no has leído o algo de tus favoritos) sin perder tu sitio. Y con «Pausar el plan» lo dejas parado, sin ninguna consecuencia: al seguir, vuelves justo por donde ibas.",
+    "La oración final de la noche alterna «Antes de dormir», a Hipnos, con tres oraciones nuevas a Nyx, la Noche. Y en «Mis oraciones de la noche» puedes elegir una de tus listas de Favoritos: la oración final de cada noche saldrá de ella.",
+    "Por dónde vas en tus lecturas de la noche y tu lista de oraciones de la noche se guardan solo en tu dispositivo y van en la copia de seguridad de tus datos. Todo funciona sin conexión.",
+    "Nueva pantalla «Cuando lo necesites», para esos momentos en que hace falta un texto corto: eliges cómo estás (calma, ayuda con algo concreto, estudios y exámenes, buenos días, un proyecto que estás creando, dar las gracias, estoy triste o en una mala época, por alguien que quiero) y sale una oración, un himno o un salmo. Con «Otra» sale otro distinto; también puedes escucharlo, guardarlo en favoritos o ver todos los del grupo. Está en el menú y con un enlace arriba de «Hoy» y de «Noche». Funciona sin conexión.",
+    "Puedes hacer que tus listas de Favoritos salgan en «Cuando lo necesites» como un grupo más: en cada lista, marca «Mostrar en Cuando lo necesites». Y en esa misma pantalla puedes ocultar los grupos que no uses y cambiar su orden. Se guarda solo en tu dispositivo y va en la copia de seguridad de tus datos.",
+    "Nueva pantalla «Al despertar», pareja de la Noche: una frase de hoy, una oración corta que cambia cada día, y si tienes un minuto más, el himno a Eos, la aurora. Está en el menú, y por la mañana, hasta mediodía, tienes un enlace arriba de «Hoy». Funciona sin conexión.",
+    "En «Mis oraciones de la mañana» puedes elegir una de tus listas de Favoritos: la oración corta de cada mañana saldrá de ella. Se guarda solo en tu dispositivo y va en la copia de seguridad de tus datos.",
+    "Nueva sección «La máxima de la semana» en la pantalla «Hoy»: una máxima de Delfos para pensar en ella de lunes a domingo. Puedes elegirla al azar o según el momento, por grupos (calma, días difíciles, estudiar y aprender...), y pedir otra cuando quieras.",
+    "Con el botón «Escribir en mi diario lo que significa para mí» puedes apuntar en tu diario de hoy lo que te dice la máxima. Sale en su propio apartado del diario, «La máxima de la semana»: lo puedes corregir, releer y buscar, y va también en el archivo del diario cuando lo descargas.",
+    "La copia de seguridad de tus datos guarda también tu máxima de la semana.",
+    "En el móvil, al pulsar «Menú», ahora pasas directamente a la primera opción, «Portada». Así, con VoiceOver o TalkBack, se nota enseguida que el menú se ha abierto."
+   ]
+  },
+  {
+   "fecha": "2026-11-06",
+   "fechaTexto": "6 de noviembre de 2026",
+   "cambios": [
+    "Nueva pantalla «Ajustes», con cinco partes: Lectura, Calendario y lugar, Audios, Tus datos y Acerca de Jaris. Está en el menú y en el pie de todas las páginas.",
+    "Ajustes de lectura: tamaño de la letra (normal, grande o muy grande), tema (automático, claro u oscuro), alto contraste, espacio entre líneas, ancho del texto y las pronunciaciones «se dice», que puedes mostrar u ocultar. También hay un botón para volver a los valores de siempre.",
+    "Calendario y lugar: elige tu ciudad o país, y si estás en el hemisferio sur, cómo quieres ver las fiestas. Cambia lo mismo que en la pantalla del calendario.",
+    "Audios: elige la velocidad con la que se oyen, mira cuánto ocupan los audios guardados en tu dispositivo y bórralos si quieres, con un aviso antes.",
+    "Tus datos: guarda una copia de tu diario, tus favoritos y tus ajustes, envíala, recupérala en otro dispositivo o bórralo todo, con un aviso antes. Y puedes descargar tu diario en un archivo de texto para leerlo con calma.",
+    "Acerca de Jaris: la versión, los enlaces a Novedades, Buzón y Descargas, y cómo cuidamos tu privacidad.",
+    "Nueva pantalla «Descargas», para bajarte los libros: uno a uno o todos juntos, en EPUB y en PDF, normales y de bolsillo.",
+    "Textos más claros en toda la aplicación: ahora dice «dispositivo» y «sin conexión».",
+    "Seis salmos del Cancionero, más pulidos: Hestia, Apolo, Noumenia, Hermes, «Antes de dormir» y Atenea. Las melodías se compondrán más adelante.",
+    "En pantallas estrechas o con la letra muy grande, el menú de arriba se pliega y sale un botón «Menú» que dice si está contraído o expandido. Se cierra con Escape.",
+    "Los avisos de borrado tienen ahora un recuadro y los botones están más separados, para no pulsar uno por error.",
+    "Con alto contraste, las casillas y los botones de opción se ven mucho mejor, y los selectores son más altos.",
+    "Los símbolos de algunos botones (♪, ☆) tienen más espacio alrededor."
+   ]
+  },
+  {
+   "fecha": "2026-11-04",
+   "fechaTexto": "4 de noviembre de 2026",
+   "cambios": [
+    "Jaris ya está en internet: khairelyra.github.io/Jaris",
+    "Diario: el cumpleaños se guarda con el botón \"Guardar el cumpleaños\", y debajo se ve lo que hay guardado.",
+    "Presentación: si el móvil no deja sonar al abrir Jaris, sale el botón \"Empezar la presentación con sonido\".",
+    "El botón \"Ver otra vez la presentación\" está ahora en la portada, junto a \"Empezar a leer\".",
+    "Cancionero nuevo: 16 salmos hechos con lo mejor de los himnos y oraciones del libro. Los 6 de antes, rehechos; 4 nuevos para los días del mes (Agathos Daimon, Poseidón, las Musas y el Deipnon); y 6 para momentos de la vida (al despertar, antes de dormir, cuando hay miedo, en una mala época, por alguien enfermo y para dar las gracias). Cada salmo enlaza todos los himnos de los que sale.",
+    "El Cancionero está también en el libro, como apéndice A8, y en el libro de bolsillo. Desde \"Qué leer en cada momento\", los días del mes y las fichas de los dioses se llega a cada salmo.",
+    "El libro, más libre: vale cualquier bebida y cualquier vela, y ya no se repite a cada paso. La oración \"Por un amigo o una amiga\" se llama ahora \"Por una amistad\".",
+    "Nuevo en el Libro de ritos: un guion para la amiga o el familiar que dirige una boda helénica, con lo que hace falta, la ropa y las palabras de cada paso. Y en las preguntas frecuentes: ¿hay sacerdotes helenistas hoy?"
+   ]
+  },
+  {
+   "fecha": "2026-11-03",
+   "fechaTexto": "3 de noviembre de 2026",
+   "cambios": [
+    "Primera edición de Jaris, con todo el libro dentro: funciona sin internet y se puede instalar.",
+    "Hoy: el día del mes griego, lo que se celebra, qué se hace y un texto para leer cada día.",
+    "Calendario ático calculado para tu ciudad, también en el hemisferio sur, con cada día y sus ritos.",
+    "Audios de los himnos, oraciones, frases en griego y música, para escucharlos o descargarlos por bloques.",
+    "Buscador en todo el libro y por dios.",
+    "Favoritos con listas propias, y el modo \"Aprender de memoria\".",
+    "Oráculo del alfabeto y oráculo de las tabas.",
+    "Jaris avisa siempre que hay una edición nueva, y esta pantalla cuenta qué ha cambiado.",
+    "Buzón de sugerencias y erratas, al final de cada capítulo y de cada página.",
+    "Mi diario helénico: escribe tu práctica de cada día con las preguntas del libro, y reléelo por meses, busca en él o mira lo que escribiste tal día como hoy. Se guarda solo en tu dispositivo.",
+    "El rincón de la noche: una oración para cada noche, un repaso amable del día que puedes guardar en tu diario, los himnos de la noche y un temporizador para que el audio se pare solo.",
+    "Cancionero: salmos para cantar o recitar, con la antífona marcada y un modo para cantarlos verso a verso con letra grande. Salen también en el día que les toca y al buscar por dios.",
+    "Al abrir Jaris por primera vez, una presentación corta: las letras de Jaris caen sobre el templo, cada una con una nota de lira. Se puede saltar y volver a ver desde la portada.",
+    "Esta pantalla de novedades tiene un botón para cerrarla (también con Escape) y volver a donde estabas.",
+    "Audios: botón para descargarlos todos de una vez, y cada bloque dice si ya está descargado (sin botón de descargar cuando está entero).",
+    "El oráculo se llama ahora «Tu pequeño Delfos», con la ilustración de Apolo. Y un fondo con greca y ramas de olivo.",
+    "Jaris solo avisa de una edición nueva cuando trae novedades; los arreglos pequeños se ponen solos, sin avisos.",
+    "En «Tu pequeño Delfos», también la Pitia, la sacerdotisa de Delfos, sentada en su trípode."
+   ]
+  }
+ ],
+ "oraculoImagenes": [
+  {
+   "src": "img/oraculo-apolo.jpg",
+   "alt": "Apolo, joven imberbe con corona de laurel, sostiene una lira griega; a su espalda lleva arco y aljaba, con un gran sol radiante al fondo.",
+   "pie": "Apolo, el dios del oráculo de Delfos.",
+   "ancho": 604,
+   "alto": 900
+  },
+  {
+   "src": "img/oraculo-pitia.jpg",
+   "alt": "La Pitia, sacerdotisa de Delfos, sentada en lo alto de un trípode de bronce con una rama de laurel en una mano y un cuenco en la otra.",
+   "pie": "La Pitia, la sacerdotisa que daba las respuestas de Apolo.",
+   "ancho": 604,
+   "alto": 900
+  }
+ ],
+ "correo": "khairelyra@gmail.com",
+ "notasPresentacion": [
+  329.63,
+  392.0,
+  440.0,
+  493.88,
+  659.26
+ ],
+ "notasLira": [],
+ "version": "5759a3ace500"
+}
