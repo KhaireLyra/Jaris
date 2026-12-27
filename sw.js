@@ -3,7 +3,7 @@
    Cuando cambia la versión, el navegador baja la edición nueva sola y avisa en la página.
    Los audios descargados van en otra caché aparte, «audios-jaris», que esto no borra (parte 3c). */
 'use strict';
-const VERSION = '5759a3ace500';
+const VERSION = '07729fe49f73';
 const CACHE = 'jaris-' + VERSION;
 const ARCHIVOS = [
 "./",

@@ -3,8 +3,8 @@
  "subtitulo": "Antología del helenismo",
  "autora": "Khaire Lyra",
  "edicion": "Segunda edición, 2026",
- "fecha": "2026-12-26",
- "fechaTexto": "26 de diciembre de 2026",
+ "fecha": "2026-12-27",
+ "fechaTexto": "27 de diciembre de 2026",
  "portada": {
   "imagen": "img/file179.jpg",
   "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
@@ -2160,6 +2160,10 @@
    "fecha": "2026-12-26",
    "fechaTexto": "26 de diciembre de 2026",
    "cambios": [
+    "Ocho preguntas nuevas en las Preguntas frecuentes: si se te rompe una figura, si no has podido cumplir una promesa a un dios, si se puede bromear con los dioses, soñar con un dios, rezar en la cama, dejar de honrar a un dios, convivir con quien no cree, y los nombres de mascotas y los tatuajes.",
+    "Y qué contestar cuando alguien dice que el helenismo «es solo mitología».",
+    "En las Preguntas frecuentes, «¿Y si me cuesta creer en el miasma?». Y en el capítulo 3, cómo cuidar una joya de plata.",
+    "Otra pregunta nueva en el capítulo 4: «¿Hay normas para llevar puesta una joya de un dios? ¿Y al baño?».",
     "Las fiestas menores del Libro de ritos (ritos 24 a 51) están ahora completas: qué necesitas, los pasos, qué decir, qué ofrecer y una versión corta para los días con prisa. La Heliogenna, el solsticio de invierno, tiene un rito entero para el atardecer, la noche y el amanecer.",
     "Revisados también las grandes fiestas y los ritos de la vida: ahora dicen qué ofrecer y qué decir en cada paso. Y siete ritos nuevos (62 a 68): el domingo al Sol, la luna llena, antes de empezar algo nuevo, purificar la casa después de una mala época, la Thalysia, la Prometheia y la Herakleia.",
     "Una pregunta nueva en el capítulo 4: «¿Los dioses lo hacen todo por mí si se lo pido?». Y en la ficha de Hermes, por qué es dios del deporte.",
@@ -2427,5 +2431,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "5759a3ace500"
+ "version": "07729fe49f73"
 }
