@@ -2,28 +2,28 @@
  {
   "titulo": "El libro entero, en EPUB",
   "texto": "Para el móvil, la tableta o un lector de libros electrónicos. Es el más cómodo con lector de pantalla.",
-  "bytes": 22377509,
+  "bytes": 22379528,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro.epub",
   "nombre": "Jaris-libro.epub"
  },
  {
   "titulo": "El libro entero, en PDF para leer en pantalla",
   "texto": "Para leerlo en el ordenador o en la tableta.",
-  "bytes": 27736626,
+  "bytes": 27804540,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-para-leer-en-pantalla.pdf",
   "nombre": "Jaris-libro-para-leer-en-pantalla.pdf"
  },
  {
   "titulo": "El libro entero, en PDF para imprimir",
   "texto": "En A4 y a doble cara, para imprimirlo en casa.",
-  "bytes": 41890462,
+  "bytes": 41951871,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-para-imprimir.pdf",
   "nombre": "Jaris-libro-para-imprimir.pdf"
  },
  {
   "titulo": "El libro de bolsillo, en EPUB",
   "texto": "Las oraciones cortas y los ritos de cada día, con los cantos a los dioses al final.",
-  "bytes": 1162112,
+  "bytes": 1162114,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-libro-de-bolsillo.epub",
   "nombre": "Jaris-libro-de-bolsillo.epub"
  },
@@ -44,7 +44,7 @@
  {
   "titulo": "Todos los libros juntos, en un ZIP",
   "texto": "Los seis libros de arriba en un solo archivo. En el iPhone se abre tocándolo en la app Archivos; en Android, con Files de Google.",
-  "bytes": 94129190,
+  "bytes": 94260534,
   "url": "https://github.com/KhaireLyra/Jaris/releases/download/libros/Jaris-todos-los-libros.zip",
   "nombre": "Jaris-todos-los-libros.zip"
  }

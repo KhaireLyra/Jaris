@@ -3,8 +3,8 @@
  "subtitulo": "Antología del helenismo",
  "autora": "Khaire Lyra",
  "edicion": "Segunda edición, 2026",
- "fecha": "2026-12-27",
- "fechaTexto": "27 de diciembre de 2026",
+ "fecha": "2026-12-31",
+ "fechaTexto": "31 de diciembre de 2026",
  "portada": {
   "imagen": "img/file179.jpg",
   "descripcion": "Portada del libro «Jaris. Antología del helenismo», de Khaire Lyra: el título, en letras grandes de color terracota con un filo dorado y una greca griega debajo. Ilustración de un templo griego de columnas sobre un promontorio junto al mar, con un olivo delante. Al fondo, el sol sale sobre el mar en calma, bajo un cielo claro y despejado.",
@@ -2157,6 +2157,21 @@
  ],
  "novedades": [
   {
+   "fecha": "2026-12-31",
+   "fechaTexto": "31 de diciembre de 2026",
+   "cambios": [
+    "Jaris se pone al día mucho más rápido, porque solo descarga lo que ha cambiado. Y avisa mejor de que hay una edición nueva al abrirla.",
+    "En el capítulo 27, «¿Cuándo sube un alma y cuándo vuelve a nacer?»: lo que decían Píndaro, Platón y Plutarco."
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "fechaTexto": "30 de diciembre de 2026",
+   "cambios": [
+    "Una pregunta nueva en el capítulo 4, en «Ética y valores»: «¿Les importa a los dioses si somos buenas o malas personas?»."
+   ]
+  },
+  {
    "fecha": "2026-12-26",
    "fechaTexto": "26 de diciembre de 2026",
    "cambios": [
@@ -2431,5 +2446,5 @@
   659.26
  ],
  "notasLira": [],
- "version": "07729fe49f73"
+ "version": "007ceb923949"
 }

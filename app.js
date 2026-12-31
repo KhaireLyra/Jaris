@@ -2023,7 +2023,7 @@
   /* Las novedades de una edición, como lista de frases (para saber si una edición nueva trae novedades o no). */
   function cambiosDe(l) { return ((l && l.novedades) || []).reduce(function (s, n) { return s.concat(n.cambios || []); }, []); }
   /* ¿La edición nueva que espera (ya descargada) trae novedades? Se mira su libro.json en su caché. */
-  async function hayNovedadesEnEspera() {
+  async function hayNovedadesEnEspera(siNoSeSabe) {
     try {
       const actual = 'jaris-' + libro.version;
       let mirada = false;
@@ -2037,30 +2037,49 @@
       }
       if (mirada) return false;
     } catch (e) { /* si no se puede mirar, se avisa por si acaso */ }
-    return true;
+    return siNoSeSabe === undefined ? true : siNoSeSabe;
   }
   let estadoEdicion = '';   // '', 'bajando', 'lista', 'puesta'
   let abriendoEdicion = false;
+  /* 31 dic 2026: al abrir Jaris, el lector de pantalla está leyendo la página y el aviso se perdía. Se espera a que
+     pasen unos segundos desde que se abrió (o se volvió a) Jaris para decirlo. */
+  let abiertaDesde = Date.now(), esperaAviso = 0;
+  function avisarEdicion(texto) {
+    clearTimeout(esperaAviso);
+    esperaAviso = setTimeout(function () { avisar(texto); }, Math.max(0, 4000 - (Date.now() - abiertaDesde)));
+  }
+  function avisarEdicionLista() {
+    avisarEdicion('La edición nueva de Jaris está lista. El botón «Abrir la edición nueva» está al principio de la página.');
+  }
   function mostrarEdicion(estado) {
     if (estado === estadoEdicion) return;
     estadoEdicion = estado;
-    if (!estado) { avisoEdicion.hidden = true; return; }
+    if (!estado) { clearTimeout(esperaAviso); avisoEdicion.hidden = true; return; }
     avisoEdicion.hidden = false;
     botonEdicion.hidden = estado !== 'lista';
     enlaceNovedades.hidden = estado !== 'puesta';
     if (estado === 'bajando') {
       textoEdicion.textContent = 'Descargando la edición nueva de Jaris… Puedes seguir leyendo.';
-      avisar('Descargando la edición nueva de Jaris. Puedes seguir leyendo; te avisaré cuando esté lista.');
+      avisarEdicion('Descargando la edición nueva de Jaris. Puedes seguir leyendo; te avisaré cuando esté lista.');
     } else if (estado === 'lista') {
       textoEdicion.textContent = 'La edición nueva de Jaris está lista.';
-      avisar('La edición nueva de Jaris está lista. El botón «Abrir la edición nueva» está al principio de la página.');
+      avisarEdicionLista();
     } else if (estado === 'puesta') {
       textoEdicion.textContent = 'Ya tienes la edición nueva de Jaris, con novedades.';
     }
     cerrarAvisoEdicion.hidden = estado !== 'puesta';
   }
-  function seguirInstalacion(trabajador) {
-    if (!trabajador || !navigator.serviceWorker.controller) return;   // la primera instalación no es una edición nueva
+  function seguirInstalacion(trabajador, registro) {
+    if (!trabajador || !registro.active) return;   // la primera instalación no es una edición nueva
+    /* Mientras se descarga: en cuanto se sabe que trae novedades (libro.json se baja lo primero), se dice «Descargando…». */
+    const mirarDescarga = function () {
+      if (trabajador.state !== 'installing') return;
+      hayNovedadesEnEspera(false).then(function (si) {
+        if (trabajador.state !== 'installing') return;
+        if (si) mostrarEdicion('bajando'); else setTimeout(mirarDescarga, 1500);
+      });
+    };
+    setTimeout(mirarDescarga, 1500);
     let estabaBajando = trabajador.state === 'installing';
     const mirar = function () {
       // Solo se avisa si la edición nueva trae novedades; si no, se pone sola la próxima vez que se abra Jaris, sin decir nada.
@@ -2101,7 +2120,7 @@
       try {
         registro = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
       } catch (e) { return; /* sin servicio: se lee con internet */ }
-      if (registro.waiting && navigator.serviceWorker.controller) {
+      if (registro.waiting && registro.active) {
         /* Sesión C12: en el iPhone, Jaris casi nunca se cierra del todo, así que una edición sin novedades
            que esperaba a «la próxima vez que se abra» se quedaba esperando para siempre. Ahora, al abrir
            Jaris, se pone enseguida (una vez por sesión, para no entrar en un bucle si algo falla). */
@@ -2113,13 +2132,18 @@
           setTimeout(function () { location.reload(); }, 4000);
           return;
         }
-        seguirInstalacion(registro.waiting);
+        seguirInstalacion(registro.waiting, registro);
       }
-      if (registro.installing) seguirInstalacion(registro.installing);
-      registro.addEventListener('updatefound', function () { seguirInstalacion(registro.installing); });
+      if (registro.installing) seguirInstalacion(registro.installing, registro);
+      registro.addEventListener('updatefound', function () { seguirInstalacion(registro.installing, registro); });
       comprobar(true);
     });
-    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') comprobar(false); });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState !== 'visible') return;
+      abiertaDesde = Date.now();
+      if (estadoEdicion === 'lista') avisarEdicionLista();   // al volver a Jaris, se recuerda que está esperando
+      comprobar(false);
+    });
     window.addEventListener('focus', function () { comprobar(false); });
     window.addEventListener('online', function () { comprobar(true); });
     setInterval(function () { comprobar(true); }, 30 * 60000);
@@ -2156,7 +2180,7 @@
     guardar('jaris.novedadesAntes', Array.isArray(vista.cambios) ? vista.cambios : null);
     if (pidioNovedades) return true;   // ha pulsado «Abrir la edición nueva»: se abre «Novedades»
     mostrarEdicion('puesta');
-    avisar('Ya tienes la edición nueva de Jaris, con novedades. Al principio de la página están el enlace «Ver qué hay de nuevo» y el botón «Cerrar este aviso».');
+    avisarEdicion('Ya tienes la edición nueva de Jaris, con novedades. Al principio de la página están el enlace «Ver qué hay de nuevo» y el botón «Cerrar este aviso».');
     return false;
   }
   enlaceNovedades.addEventListener('click', function () { mostrarEdicion(''); });
